@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-28T05:13:01.582206+00:00",
+  "generatedAt": "2026-12-01T12:16:43.108285+00:00",
   "record": {
     "security": {
       "ticker": "DUKU",
@@ -10,9 +10,9 @@
       "sector": "Unknown"
     },
     "derived": {
-      "latestPrice": 51.97,
-      "dailyChangePercent": -0.1345,
-      "marketCapBillions": 40.5156,
+      "latestPrice": 51.87,
+      "dailyChangePercent": -0.1924,
+      "marketCapBillions": 40.4377,
       "liabilitiesToAssets": null,
       "latestRevenueBillions": 19.624,
       "grossMarginPercent": null,
@@ -310,7 +310,7 @@
       "shortTermDebtShare": 0.084157,
       "bookValue": 54457000000.0,
       "bookValuePerShare": 69.852827,
-      "priceToBook": 0.743993,
+      "priceToBook": 0.742561,
       "retainedEarnings": 5761000000.0
     },
     "balanceSheetScoringShadow": {
@@ -525,53 +525,55 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "DUKU",
-      "generatedAt": "2026-11-28T04:52:47.119288+00:00",
-      "marketDataAsOf": "2026-11-27",
-      "status": "detected",
-      "growthSpurtScore": 82.2,
+      "generatedAt": "2026-12-01T11:59:55.875015+00:00",
+      "marketDataAsOf": "2026-11-30",
+      "status": "not_detected",
+      "growthSpurtScore": 54.0,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
-        "return21d": 0.03649784,
-        "return63d": 0.06010281,
-        "trendSlope21d": 0.00097189,
-        "trendSlope63d": 0.00132358,
-        "trendAnnualizedReturn63d": 0.39590273,
-        "trendFitR2_63d": 0.55786148,
-        "positiveWeekRatio63d": 0.75,
-        "trendResidualVolatility63d": 0.0196134,
+        "return21d": 0.02348064,
+        "return63d": 0.0679133,
+        "trendSlope21d": 0.00091731,
+        "trendSlope63d": 0.00137175,
+        "trendAnnualizedReturn63d": 0.41295066,
+        "trendFitR2_63d": 0.5830717,
+        "positiveWeekRatio63d": 0.66666667,
+        "trendResidualVolatility63d": 0.0194228,
         "maxDrawdown63d": -0.05532331,
-        "downsideVolatility63d": 0.0106002,
-        "excessReturnVsSpy21d": 0.09345682,
-        "excessReturnVsSpy63d": 0.11108276,
-        "trendAcceleration": 0.00056106,
-        "largestOneDayContribution63d": 0.09163317,
+        "downsideVolatility63d": 0.01047961,
+        "excessReturnVsSpy21d": 0.07084468,
+        "excessReturnVsSpy63d": 0.11003574,
+        "trendAcceleration": 0.00029089,
+        "largestOneDayContribution63d": 0.09290989,
         "percentAboveTrendLine63d": 0.50793651
       },
       "scoreBreakdown": {
-        "directionScore": 82.53,
-        "consistencyScore": 63.0293,
+        "directionScore": 80.4618,
+        "consistencyScore": 57.7204,
         "relativeStrengthScore": 100.0,
         "drawdownControlScore": 81.5589,
-        "confirmationScore": 94.4862
+        "confirmationScore": 80.9088
       },
-      "benchmarkPercentile": 0.974439,
+      "benchmarkPercentile": 0.84914,
       "metricPercentiles": {
-        "trendSlope63d": 0.825248,
-        "trendFitR2_63d": 0.520083,
-        "excessReturnVsSpy63d": 0.834728,
-        "drawdownControlScore": 0.931142,
-        "growthSpurtScore": 0.974439
+        "trendSlope63d": 0.815529,
+        "trendFitR2_63d": 0.526316,
+        "excessReturnVsSpy63d": 0.835423,
+        "drawdownControlScore": 0.928609,
+        "growthSpurtScore": 0.84914
       },
       "reasonCodes": [
-        "GROWTH_SPURT_DETECTED",
         "TREND_SLOPE_STRONG",
         "TREND_CONSISTENCY_STRONG",
         "MARKET_RELATIVE_STRENGTH",
         "LOW_TREND_DRAWDOWN",
-        "RECENT_TREND_CONFIRMED"
+        "RECENT_TREND_CONFIRMED",
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
       {
@@ -1420,6 +1422,17 @@
         "volume": 12500,
         "source": "yahoo-chart",
         "adjusted_close": 51.970001220703125
+      },
+      {
+        "ticker": "DUKU",
+        "date": "2026-11-30",
+        "open": 52.18000030517578,
+        "high": 52.18000030517578,
+        "low": 51.61000061035156,
+        "close": 51.869998931884766,
+        "volume": 950400,
+        "source": "yahoo-chart",
+        "adjusted_close": 51.869998931884766
       }
     ],
     "dataStatus": {
@@ -1459,13 +1472,13 @@
       "officialSignal": "value-trap-risk",
       "insufficientEvidenceReason": "Insufficient scoring inputs",
       "latestFilingDate": "2026-05-05",
-      "latestScoringDate": "2026-11-27",
+      "latestScoringDate": "2026-11-30",
       "growthSpurtAvailable": true,
-      "growthSpurtStatus": "detected",
-      "growthSpurtScore": 82.2,
-      "growthSpurtBenchmarkPercentile": 0.974439,
-      "growthSpurtMarketDataAsOf": "2026-11-27",
-      "lastPipelineRun": "2026-11-28T04:52:47.119288+00:00",
+      "growthSpurtStatus": "not_detected",
+      "growthSpurtScore": 54.0,
+      "growthSpurtBenchmarkPercentile": 0.84914,
+      "growthSpurtMarketDataAsOf": "2026-11-30",
+      "lastPipelineRun": "2026-12-01T11:59:55.875015+00:00",
       "balanceSheetExperimentalSignal": "value-trap-risk",
       "balanceSheetWouldChangeSignal": true
     }
