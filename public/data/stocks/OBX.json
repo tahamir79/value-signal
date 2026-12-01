@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-28T12:21:37.609146+00:00",
+  "generatedAt": "2026-12-01T21:56:23.233320+00:00",
   "record": {
     "security": {
       "ticker": "OBX",
@@ -10,9 +10,9 @@
       "sector": "Unknown"
     },
     "derived": {
-      "latestPrice": 14.68,
-      "dailyChangePercent": 2.7292,
-      "marketCapBillions": 0.9068,
+      "latestPrice": 17.06,
+      "dailyChangePercent": 5.6347,
+      "marketCapBillions": 1.0539,
       "liabilitiesToAssets": 0.059173,
       "latestRevenueBillions": null,
       "grossMarginPercent": null,
@@ -249,7 +249,7 @@
       "shortTermDebtShare": null,
       "bookValue": 320581000.0,
       "bookValuePerShare": 5.189574,
-      "priceToBook": 2.828748,
+      "priceToBook": 3.28736,
       "retainedEarnings": -392088000.0
     },
     "balanceSheetScoringShadow": {
@@ -468,49 +468,53 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "OBX",
-      "generatedAt": "2026-11-28T12:05:45.117652+00:00",
-      "marketDataAsOf": "2026-11-27",
+      "generatedAt": "2026-12-01T21:33:22.365482+00:00",
+      "marketDataAsOf": "2026-12-01",
       "status": "not_detected",
-      "growthSpurtScore": 18.35,
+      "growthSpurtScore": 34.91,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
-        "return21d": 0.00616862,
-        "return63d": -0.09938644,
-        "trendSlope21d": -0.00560564,
-        "trendSlope63d": -0.00589139,
-        "trendAnnualizedReturn63d": -0.77341365,
-        "trendFitR2_63d": 0.47854205,
-        "positiveWeekRatio63d": 0.41666667,
-        "trendResidualVolatility63d": 0.10503456,
+        "return21d": 0.15348205,
+        "return63d": 0.00117362,
+        "trendSlope21d": 0.00572072,
+        "trendSlope63d": -0.00516907,
+        "trendAnnualizedReturn63d": -0.72817709,
+        "trendFitR2_63d": 0.31783704,
+        "positiveWeekRatio63d": 0.5,
+        "trendResidualVolatility63d": 0.12038896,
         "maxDrawdown63d": -0.48745325,
-        "downsideVolatility63d": 0.04468452,
-        "excessReturnVsSpy21d": 0.0631276,
-        "excessReturnVsSpy63d": -0.0484065,
-        "trendAcceleration": 0.00387857,
-        "largestOneDayContribution63d": 0.15952366,
+        "downsideVolatility63d": 0.04536402,
+        "excessReturnVsSpy21d": 0.17554046,
+        "excessReturnVsSpy63d": 0.02860259,
+        "trendAcceleration": 0.01425198,
+        "largestOneDayContribution63d": 0.15255879,
         "percentAboveTrendLine63d": 0.50793651
       },
       "scoreBreakdown": {
-        "directionScore": 4.1124,
-        "consistencyScore": 18.8948,
-        "relativeStrengthScore": 47.8349,
+        "directionScore": 20.3423,
+        "consistencyScore": 11.9311,
+        "relativeStrengthScore": 79.1198,
         "drawdownControlScore": 0.0,
-        "confirmationScore": 28.2248
+        "confirmationScore": 100.0
       },
-      "benchmarkPercentile": 0.452219,
+      "benchmarkPercentile": 0.676578,
       "metricPercentiles": {
-        "trendSlope63d": 0.280418,
-        "trendFitR2_63d": 0.454308,
-        "excessReturnVsSpy63d": 0.527778,
-        "drawdownControlScore": 0.221671,
-        "growthSpurtScore": 0.452219
+        "trendSlope63d": 0.313511,
+        "trendFitR2_63d": 0.321857,
+        "excessReturnVsSpy63d": 0.695812,
+        "drawdownControlScore": 0.221179,
+        "growthSpurtScore": 0.676578
       },
       "reasonCodes": [
-        "TREND_WEAK_RELATIVE_TO_MARKET",
-        "TREND_TOO_VOLATILE"
+        "MARKET_RELATIVE_STRENGTH",
+        "RECENT_TREND_CONFIRMED",
+        "TREND_TOO_VOLATILE",
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
       {
@@ -1480,6 +1484,28 @@
         "volume": 462900,
         "source": "yahoo-chart",
         "adjusted_close": 14.680000305175781
+      },
+      {
+        "ticker": "OBX",
+        "date": "2026-11-30",
+        "open": 14.640000343322754,
+        "high": 16.34000015258789,
+        "low": 14.380000114440918,
+        "close": 16.149999618530273,
+        "volume": 688000,
+        "source": "yahoo-chart",
+        "adjusted_close": 16.149999618530273
+      },
+      {
+        "ticker": "OBX",
+        "date": "2026-12-01",
+        "open": 15.979999542236328,
+        "high": 17.90999984741211,
+        "low": 15.25,
+        "close": 17.059999465942383,
+        "volume": 1157750,
+        "source": "yahoo-chart",
+        "adjusted_close": 17.059999465942383
       }
     ],
     "dataStatus": {
@@ -1517,13 +1543,13 @@
       "officialSignal": "insufficient-evidence",
       "insufficientEvidenceReason": "Insufficient scoring inputs",
       "latestFilingDate": "2026-11-12",
-      "latestScoringDate": "2026-11-27",
+      "latestScoringDate": "2026-12-01",
       "growthSpurtAvailable": true,
       "growthSpurtStatus": "not_detected",
-      "growthSpurtScore": 18.35,
-      "growthSpurtBenchmarkPercentile": 0.452219,
-      "growthSpurtMarketDataAsOf": "2026-11-27",
-      "lastPipelineRun": "2026-11-28T12:05:45.117652+00:00",
+      "growthSpurtScore": 34.91,
+      "growthSpurtBenchmarkPercentile": 0.676578,
+      "growthSpurtMarketDataAsOf": "2026-12-01",
+      "lastPipelineRun": "2026-12-01T21:33:22.365482+00:00",
       "balanceSheetExperimentalSignal": "insufficient-evidence",
       "balanceSheetWouldChangeSignal": false
     }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-28T12:21:37.609146+00:00",
+  "generatedAt": "2026-12-01T21:56:23.233320+00:00",
   "record": {
     "security": {
       "ticker": "NXTT",
@@ -10,9 +10,9 @@
       "sector": "Unknown"
     },
     "derived": {
-      "latestPrice": 4.31,
-      "dailyChangePercent": 19.3906,
-      "marketCapBillions": 0.0122,
+      "latestPrice": 5.73,
+      "dailyChangePercent": 9.1429,
+      "marketCapBillions": 0.0162,
       "liabilitiesToAssets": 0.08829,
       "latestRevenueBillions": 0.0116,
       "grossMarginPercent": 15.1238,
@@ -287,7 +287,7 @@
       "shortTermDebtShare": 1.0,
       "bookValue": 596523417.0,
       "bookValuePerShare": 211.462114,
-      "priceToBook": 0.020382,
+      "priceToBook": 0.027097,
       "retainedEarnings": 119881038.0
     },
     "balanceSheetScoringShadow": {
@@ -502,49 +502,52 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "NXTT",
-      "generatedAt": "2026-11-28T12:05:45.117652+00:00",
-      "marketDataAsOf": "2026-11-27",
+      "generatedAt": "2026-12-01T21:33:22.365482+00:00",
+      "marketDataAsOf": "2026-12-01",
       "status": "not_detected",
-      "growthSpurtScore": 6.93,
+      "growthSpurtScore": 40.15,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
-        "return21d": -0.08492571,
-        "return63d": -0.28405316,
-        "trendSlope21d": -0.02212455,
-        "trendSlope63d": -0.00467181,
-        "trendAnnualizedReturn63d": -0.69188967,
-        "trendFitR2_63d": 0.48295976,
-        "positiveWeekRatio63d": 0.5,
-        "trendResidualVolatility63d": 0.10265542,
+        "return21d": 0.08113204,
+        "return63d": 0.07706764,
+        "trendSlope21d": -0.01857911,
+        "trendSlope63d": -0.00437968,
+        "trendAnnualizedReturn63d": -0.66835166,
+        "trendFitR2_63d": 0.4032341,
+        "positiveWeekRatio63d": 0.41666667,
+        "trendResidualVolatility63d": 0.11176029,
         "maxDrawdown63d": -0.5081361,
-        "downsideVolatility63d": 0.03938306,
-        "excessReturnVsSpy21d": -0.02796673,
-        "excessReturnVsSpy63d": -0.23307322,
-        "trendAcceleration": -0.02013966,
-        "largestOneDayContribution63d": 0.07043229,
+        "downsideVolatility63d": 0.03955143,
+        "excessReturnVsSpy21d": 0.10319045,
+        "excessReturnVsSpy63d": 0.1044966,
+        "trendAcceleration": -0.01641799,
+        "largestOneDayContribution63d": 0.0667242,
         "percentAboveTrendLine63d": 0.50793651
       },
       "scoreBreakdown": {
-        "directionScore": 0.0,
-        "consistencyScore": 23.4897,
-        "relativeStrengthScore": 5.2646,
+        "directionScore": 42.4781,
+        "consistencyScore": 13.6232,
+        "relativeStrengthScore": 100.0,
         "drawdownControlScore": 0.0,
-        "confirmationScore": 0.0
+        "confirmationScore": 40.0
       },
-      "benchmarkPercentile": 0.103916,
+      "benchmarkPercentile": 0.72483,
       "metricPercentiles": {
-        "trendSlope63d": 0.323238,
-        "trendFitR2_63d": 0.461097,
-        "excessReturnVsSpy63d": 0.286688,
-        "drawdownControlScore": 0.221671,
-        "growthSpurtScore": 0.103916
+        "trendSlope63d": 0.353678,
+        "trendFitR2_63d": 0.382368,
+        "excessReturnVsSpy63d": 0.846597,
+        "drawdownControlScore": 0.221179,
+        "growthSpurtScore": 0.72483
       },
       "reasonCodes": [
-        "TREND_WEAK_RELATIVE_TO_MARKET",
-        "TREND_TOO_VOLATILE"
+        "MARKET_RELATIVE_STRENGTH",
+        "TREND_TOO_VOLATILE",
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
       {
@@ -12602,6 +12605,28 @@
         "volume": 24900,
         "source": "yahoo-chart",
         "adjusted_close": 4.309999942779541
+      },
+      {
+        "ticker": "NXTT",
+        "date": "2026-11-30",
+        "open": 4.5,
+        "high": 5.25,
+        "low": 4.199999809265137,
+        "close": 5.25,
+        "volume": 40800,
+        "source": "yahoo-chart",
+        "adjusted_close": 5.25
+      },
+      {
+        "ticker": "NXTT",
+        "date": "2026-12-01",
+        "open": 5.199999809265137,
+        "high": 6.199999809265137,
+        "low": 5.199999809265137,
+        "close": 5.730000019073486,
+        "volume": 49645,
+        "source": "yahoo-chart",
+        "adjusted_close": 5.730000019073486
       }
     ],
     "dataStatus": {
@@ -12634,17 +12659,17 @@
       "triggeredBalanceSheetGates": [],
       "scoringInputsAvailable": true,
       "scoringAvailable": true,
-      "officialSignal": "momentum-risk",
+      "officialSignal": "quality-watchlist",
       "insufficientEvidenceReason": null,
       "latestFilingDate": "2026-11-06",
-      "latestScoringDate": "2026-11-27",
+      "latestScoringDate": "2026-12-01",
       "growthSpurtAvailable": true,
       "growthSpurtStatus": "not_detected",
-      "growthSpurtScore": 6.93,
-      "growthSpurtBenchmarkPercentile": 0.103916,
-      "growthSpurtMarketDataAsOf": "2026-11-27",
-      "lastPipelineRun": "2026-11-28T12:05:45.117652+00:00",
-      "balanceSheetExperimentalSignal": "momentum-risk",
+      "growthSpurtScore": 40.15,
+      "growthSpurtBenchmarkPercentile": 0.72483,
+      "growthSpurtMarketDataAsOf": "2026-12-01",
+      "lastPipelineRun": "2026-12-01T21:33:22.365482+00:00",
+      "balanceSheetExperimentalSignal": "quality-watchlist",
       "balanceSheetWouldChangeSignal": false
     }
   }
