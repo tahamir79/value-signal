@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-28T16:47:32.298874+00:00",
+  "generatedAt": "2026-12-02T05:09:03.889580+00:00",
   "record": {
     "security": {
       "ticker": "SGP",
@@ -10,9 +10,9 @@
       "sector": "Unknown"
     },
     "derived": {
-      "latestPrice": 33.59,
-      "dailyChangePercent": -0.4741,
-      "marketCapBillions": 1.124,
+      "latestPrice": 31.64,
+      "dailyChangePercent": -1.1559,
+      "marketCapBillions": 1.0587,
       "liabilitiesToAssets": 0.070272,
       "latestRevenueBillions": null,
       "grossMarginPercent": null,
@@ -225,7 +225,7 @@
       "shortTermDebtShare": null,
       "bookValue": 210443000.0,
       "bookValuePerShare": 6.289118,
-      "priceToBook": 5.340972,
+      "priceToBook": 5.030912,
       "retainedEarnings": -162665000.0
     },
     "balanceSheetScoringShadow": {
@@ -445,51 +445,53 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "SGP",
-      "generatedAt": "2026-11-28T16:24:36.329415+00:00",
-      "marketDataAsOf": "2026-11-27",
-      "status": "emerging",
-      "growthSpurtScore": 57.66,
+      "generatedAt": "2026-12-02T04:52:11.939337+00:00",
+      "marketDataAsOf": "2026-12-01",
+      "status": "not_detected",
+      "growthSpurtScore": 47.15,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
-        "return21d": 0.02221545,
-        "return63d": 0.27138532,
-        "trendSlope21d": -0.00359826,
-        "trendSlope63d": 0.00353096,
-        "trendAnnualizedReturn63d": 1.43464648,
-        "trendFitR2_63d": 0.29492763,
+        "return21d": -0.01861049,
+        "return63d": 0.17795974,
+        "trendSlope21d": -0.0055148,
+        "trendSlope63d": 0.00339122,
+        "trendAnnualizedReturn63d": 1.35040335,
+        "trendFitR2_63d": 0.30009829,
         "positiveWeekRatio63d": 0.5,
-        "trendResidualVolatility63d": 0.09941397,
+        "trendResidualVolatility63d": 0.09962204,
         "maxDrawdown63d": -0.22647899,
-        "downsideVolatility63d": 0.02373634,
-        "excessReturnVsSpy21d": 0.07917443,
-        "excessReturnVsSpy63d": 0.32236526,
-        "trendAcceleration": -0.00108399,
-        "largestOneDayContribution63d": 0.05929805,
+        "downsideVolatility63d": 0.02345623,
+        "excessReturnVsSpy21d": 0.00344792,
+        "excessReturnVsSpy63d": 0.2053887,
+        "trendAcceleration": -0.00341207,
+        "largestOneDayContribution63d": 0.06006087,
         "percentAboveTrendLine63d": 0.50793651
       },
       "scoreBreakdown": {
-        "directionScore": 94.8103,
-        "consistencyScore": 10.3275,
-        "relativeStrengthScore": 100.0,
+        "directionScore": 80.0,
+        "consistencyScore": 10.6894,
+        "relativeStrengthScore": 84.0085,
         "drawdownControlScore": 24.507,
-        "confirmationScore": 29.6206
+        "confirmationScore": 0.0
       },
-      "benchmarkPercentile": 0.878851,
+      "benchmarkPercentile": 0.744375,
       "metricPercentiles": {
-        "trendSlope63d": 0.92376,
-        "trendFitR2_63d": 0.327937,
-        "excessReturnVsSpy63d": 0.946513,
-        "drawdownControlScore": 0.551436,
-        "growthSpurtScore": 0.878851
+        "trendSlope63d": 0.915751,
+        "trendFitR2_63d": 0.333857,
+        "excessReturnVsSpy63d": 0.899213,
+        "drawdownControlScore": 0.543171,
+        "growthSpurtScore": 0.744375
       },
       "reasonCodes": [
-        "GROWTH_SPURT_EMERGING",
         "TREND_SLOPE_STRONG",
         "MARKET_RELATIVE_STRENGTH",
-        "TREND_TOO_VOLATILE"
+        "TREND_TOO_VOLATILE",
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
       {
@@ -2735,6 +2737,28 @@
         "volume": 57300,
         "source": "yahoo-chart",
         "adjusted_close": 33.59000015258789
+      },
+      {
+        "ticker": "SGP",
+        "date": "2026-11-30",
+        "open": 33.79999923706055,
+        "high": 35.40999984741211,
+        "low": 31.860000610351562,
+        "close": 32.0099983215332,
+        "volume": 113000,
+        "source": "yahoo-chart",
+        "adjusted_close": 32.0099983215332
+      },
+      {
+        "ticker": "SGP",
+        "date": "2026-12-01",
+        "open": 31.770000457763672,
+        "high": 32.70000076293945,
+        "low": 29.780000686645508,
+        "close": 31.639999389648438,
+        "volume": 264000,
+        "source": "yahoo-chart",
+        "adjusted_close": 31.639999389648438
       }
     ],
     "dataStatus": {
@@ -2772,13 +2796,13 @@
       "officialSignal": "insufficient-evidence",
       "insufficientEvidenceReason": "Insufficient scoring inputs",
       "latestFilingDate": "2026-11-12",
-      "latestScoringDate": "2026-11-27",
+      "latestScoringDate": "2026-12-01",
       "growthSpurtAvailable": true,
-      "growthSpurtStatus": "emerging",
-      "growthSpurtScore": 57.66,
-      "growthSpurtBenchmarkPercentile": 0.878851,
-      "growthSpurtMarketDataAsOf": "2026-11-27",
-      "lastPipelineRun": "2026-11-28T16:24:36.329415+00:00",
+      "growthSpurtStatus": "not_detected",
+      "growthSpurtScore": 47.15,
+      "growthSpurtBenchmarkPercentile": 0.744375,
+      "growthSpurtMarketDataAsOf": "2026-12-01",
+      "lastPipelineRun": "2026-12-02T04:52:11.939337+00:00",
       "balanceSheetExperimentalSignal": "neutral",
       "balanceSheetWouldChangeSignal": false
     }
