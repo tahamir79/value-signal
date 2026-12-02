@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "ticker": "BIPC",
   "companyName": "Brookfield Infrastructure Corp",
-  "generatedAt": "2026-12-02T05:10:16.533181+00:00",
+  "generatedAt": "2026-12-02T18:56:17.391597+00:00",
   "marketDataAsOf": "2026-11-20",
   "currentPrice": 42.82,
   "analystTarget": {
@@ -20,7 +20,7 @@
     "targetHorizonLabel": null,
     "provider": "unsupported",
     "sourceAsOf": null,
-    "collectedAt": "2026-12-02T05:10:16.533181+00:00",
+    "collectedAt": "2026-12-02T18:56:17.391597+00:00",
     "status": "unsupported",
     "warnings": [
       "Current project artifacts do not include analyst consensus target fields from a contracted market-data provider."
@@ -44,40 +44,42 @@
   },
   "conservativeScenario": {
     "methodology": "valuesignal_conservative_historical_scenario_v1",
-    "generatedAt": "2026-12-02T05:10:16.533181+00:00",
+    "generatedAt": "2026-12-02T18:56:17.391597+00:00",
     "marketDataAsOf": "2026-11-20",
     "currentPrice": 42.82,
     "horizon30Day": {
-      "returnEstimate": 0.00484589,
-      "lowerReturn": -0.04726208,
-      "upperReturn": 0.05575523,
-      "estimatedPrice": 43.0275,
-      "lowerEstimatedPrice": 40.7962,
-      "upperEstimatedPrice": 45.2074,
-      "sampleCount": 104,
-      "status": "available",
-      "usableObservationCount": 104,
+      "returnEstimate": null,
+      "lowerReturn": null,
+      "upperReturn": null,
+      "estimatedPrice": null,
+      "lowerEstimatedPrice": null,
+      "upperEstimatedPrice": null,
+      "sampleCount": 14,
+      "status": "insufficient_data",
+      "usableObservationCount": 14,
       "requiredObservationCount": 24,
-      "unavailableReason": null
+      "unavailableReason": "Not enough 30-day history: 14 of 24 required observations."
     },
     "horizon90Day": {
-      "returnEstimate": -0.01707785,
-      "lowerReturn": -0.07738271,
-      "upperReturn": 0.0772997,
-      "estimatedPrice": 42.0887,
-      "lowerEstimatedPrice": 39.5065,
-      "upperEstimatedPrice": 46.13,
-      "sampleCount": 96,
-      "status": "available",
-      "usableObservationCount": 96,
+      "returnEstimate": null,
+      "lowerReturn": null,
+      "upperReturn": null,
+      "estimatedPrice": null,
+      "lowerEstimatedPrice": null,
+      "upperEstimatedPrice": null,
+      "sampleCount": 6,
+      "status": "insufficient_data",
+      "usableObservationCount": 6,
       "requiredObservationCount": 12,
-      "unavailableReason": null
+      "unavailableReason": "Not enough 90-day history: 6 of 12 required observations."
     },
     "status": "stale",
     "sampleStepSessions": 5,
     "warnings": [
       "Scaled-fast scenario uses 5-session sampling because the current scaled price checkpoint contains shorter price history.",
-      "Market data as of 2026-11-20 is older than 10 days."
+      "Market data as of 2026-11-20 is older than 10 days.",
+      "Not enough 30-day history: 14 of 24 required observations.",
+      "Not enough 90-day history: 6 of 12 required observations."
     ]
   },
   "displayProjectionSource": "unavailable",
