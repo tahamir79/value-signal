@@ -1,12 +1,12 @@
 {
   "schemaVersion": "3.0.0",
-  "generatedAt": "2026-12-02T18:55:47.091426+00:00",
-  "corpusHash": "2e91a361ea6cd5828021e71278494a9f015c501283a49e31cc558ea10110d1a3",
+  "generatedAt": "2026-12-03T03:04:43.340614+00:00",
+  "corpusHash": "1dac3b6d98e108fde13bc3c2193a49709a464097b39e5aa8278b7a99f83280f3",
   "status": "partial_success",
   "indexMode": "per_ticker",
-  "documentCount": 1220906,
-  "termCount": 19155722,
-  "tickerCount": 4762,
+  "documentCount": 1221460,
+  "termCount": 19164636,
+  "tickerCount": 4766,
   "tickers": {
     "A": {
       "path": "public/data/search/A.json",
@@ -28579,6 +28579,30 @@
       "documentCount": 361,
       "termCount": 4831,
       "latestFilingDate": "2026-11-10"
+    },
+    "AGXI": {
+      "path": "public/data/search/AGXI.json",
+      "documentCount": 310,
+      "termCount": 3642,
+      "latestFilingDate": "2026-11-25"
+    },
+    "FII": {
+      "path": "public/data/search/FII.json",
+      "documentCount": 218,
+      "termCount": 4591,
+      "latestFilingDate": "2026-10-30"
+    },
+    "NLST": {
+      "path": "public/data/search/NLST.json",
+      "documentCount": 8,
+      "termCount": 44,
+      "latestFilingDate": "2026-11-10"
+    },
+    "PBT": {
+      "path": "public/data/search/PBT.json",
+      "documentCount": 18,
+      "termCount": 637,
+      "latestFilingDate": "2026-11-20"
     }
   },
   "errors": [
@@ -34917,22 +34941,45 @@
     {
       "ticker": "TDHG",
       "message": "NO_SEARCHABLE_FILING_CHUNKS"
+    },
+    {
+      "ticker": "AGII",
+      "message": "NO_SEARCHABLE_FILING_CHUNKS"
+    },
+    {
+      "ticker": "ALZZ",
+      "message": "NO_SEARCHABLE_FILING_CHUNKS"
     }
   ],
   "batchAware": true,
   "lastBatch": {
-    "generatedAt": "2026-12-02T18:55:37.105508+00:00",
+    "generatedAt": "2026-12-03T03:04:33.415821+00:00",
     "universe": "data/universe/universe.json",
     "batchSize": 50,
     "batchIndex": null,
     "force": false,
-    "selectedTickers": [],
-    "indexedTickers": [],
-    "failedTickers": [],
-    "requested": 0,
-    "indexed": 0,
-    "failed": 0,
-    "remainingUnindexed": 1462,
+    "selectedTickers": [
+      "AGII",
+      "AGXI",
+      "ALZZ",
+      "FII",
+      "NLST",
+      "PBT"
+    ],
+    "indexedTickers": [
+      "AGXI",
+      "FII",
+      "NLST",
+      "PBT"
+    ],
+    "failedTickers": [
+      "AGII",
+      "ALZZ"
+    ],
+    "requested": 6,
+    "indexed": 4,
+    "failed": 2,
+    "remainingUnindexed": 1457,
     "remainingUnattempted": 0,
     "finished": true
   }
