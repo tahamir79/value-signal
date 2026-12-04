@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-03T09:36:36.241605+00:00",
+  "generatedAt": "2026-12-04T11:51:09.157592+00:00",
   "record": {
     "security": {
       "ticker": "KBON",
@@ -415,50 +415,54 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "KBON",
-      "generatedAt": "2026-12-03T09:21:30.502528+00:00",
-      "marketDataAsOf": "2026-12-02",
+      "generatedAt": "2026-12-04T11:36:34.885257+00:00",
+      "marketDataAsOf": "2026-12-03",
       "status": "not_detected",
-      "growthSpurtScore": 50.47,
+      "growthSpurtScore": 50.14,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
-        "return21d": 0.00790513,
+        "return21d": 0.00740739,
         "return63d": 0.00990093,
-        "trendSlope21d": 0.00039087,
-        "trendSlope63d": 0.00013032,
-        "trendAnnualizedReturn63d": 0.03338484,
-        "trendFitR2_63d": 0.48327086,
-        "positiveWeekRatio63d": 0.58333333,
-        "trendResidualVolatility63d": 0.00253334,
+        "trendSlope21d": 0.0004095,
+        "trendSlope63d": 0.00014123,
+        "trendAnnualizedReturn63d": 0.03623134,
+        "trendFitR2_63d": 0.51082015,
+        "positiveWeekRatio63d": 0.5,
+        "trendResidualVolatility63d": 0.00255457,
         "maxDrawdown63d": -0.00690342,
         "downsideVolatility63d": 0.00127527,
-        "excessReturnVsSpy21d": 0.02550916,
-        "excessReturnVsSpy63d": 0.04187498,
-        "trendAcceleration": 0.00039087,
-        "largestOneDayContribution63d": 0.09073778,
+        "excessReturnVsSpy21d": 0.0275174,
+        "excessReturnVsSpy63d": 0.05148878,
+        "trendAcceleration": 0.00039244,
+        "largestOneDayContribution63d": 0.09660477,
         "percentAboveTrendLine63d": 0.50793651
       },
       "scoreBreakdown": {
-        "directionScore": 12.4502,
-        "consistencyScore": 49.7331,
-        "relativeStrengthScore": 78.172,
+        "directionScore": 12.4843,
+        "consistencyScore": 44.511,
+        "relativeStrengthScore": 82.9562,
         "drawdownControlScore": 97.6989,
-        "confirmationScore": 40.0837
+        "confirmationScore": 40.1809
       },
-      "benchmarkPercentile": 0.820312,
+      "benchmarkPercentile": 0.805729,
       "metricPercentiles": {
-        "trendSlope63d": 0.722396,
-        "trendFitR2_63d": 0.438021,
-        "excessReturnVsSpy63d": 0.750392,
-        "drawdownControlScore": 0.966667,
-        "growthSpurtScore": 0.820312
+        "trendSlope63d": 0.71875,
+        "trendFitR2_63d": 0.458333,
+        "excessReturnVsSpy63d": 0.749478,
+        "drawdownControlScore": 0.965365,
+        "growthSpurtScore": 0.805729
       },
       "reasonCodes": [
         "MARKET_RELATIVE_STRENGTH",
         "LOW_TREND_DRAWDOWN",
-        "RECENT_TREND_CONFIRMED"
+        "RECENT_TREND_CONFIRMED",
+        "TREND_TOO_VOLATILE",
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
       {
@@ -2825,6 +2829,17 @@
         "volume": 0,
         "source": "yahoo-chart",
         "adjusted_close": 10.199999809265137
+      },
+      {
+        "ticker": "KBON",
+        "date": "2026-12-03",
+        "open": 10.199999809265137,
+        "high": 10.199999809265137,
+        "low": 10.199999809265137,
+        "close": 10.199999809265137,
+        "volume": 0,
+        "source": "yahoo-chart",
+        "adjusted_close": 10.199999809265137
       }
     ],
     "dataStatus": {
@@ -2864,13 +2879,13 @@
       "officialSignal": "insufficient-evidence",
       "insufficientEvidenceReason": "Insufficient scoring inputs",
       "latestFilingDate": "2026-11-13",
-      "latestScoringDate": "2026-12-02",
+      "latestScoringDate": "2026-12-03",
       "growthSpurtAvailable": true,
       "growthSpurtStatus": "not_detected",
-      "growthSpurtScore": 50.47,
-      "growthSpurtBenchmarkPercentile": 0.820312,
-      "growthSpurtMarketDataAsOf": "2026-12-02",
-      "lastPipelineRun": "2026-12-03T09:21:30.502528+00:00",
+      "growthSpurtScore": 50.14,
+      "growthSpurtBenchmarkPercentile": 0.805729,
+      "growthSpurtMarketDataAsOf": "2026-12-03",
+      "lastPipelineRun": "2026-12-04T11:36:34.885257+00:00",
       "balanceSheetExperimentalSignal": "neutral",
       "balanceSheetWouldChangeSignal": false
     }

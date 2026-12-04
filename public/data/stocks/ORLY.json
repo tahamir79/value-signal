@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-03T09:36:36.241605+00:00",
+  "generatedAt": "2026-12-04T11:51:09.157592+00:00",
   "record": {
     "security": {
       "ticker": "ORLY",
@@ -10,9 +10,9 @@
       "sector": "Unknown"
     },
     "derived": {
-      "latestPrice": 93.08,
-      "dailyChangePercent": 0.4641,
-      "marketCapBillions": 74.6547,
+      "latestPrice": 90.85,
+      "dailyChangePercent": -2.3958,
+      "marketCapBillions": 72.8661,
       "liabilitiesToAssets": null,
       "latestRevenueBillions": 17.782,
       "grossMarginPercent": 51.5923,
@@ -525,66 +525,56 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "ORLY",
-      "generatedAt": "2026-12-03T09:21:30.502528+00:00",
-      "marketDataAsOf": "2026-12-02",
-      "status": "detected",
-      "growthSpurtScore": 84.0,
+      "generatedAt": "2026-12-04T11:36:34.885257+00:00",
+      "marketDataAsOf": "2026-12-03",
+      "status": "not_detected",
+      "growthSpurtScore": 54.0,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
-        "return21d": 0.02624041,
-        "return63d": 0.07025412,
-        "trendSlope21d": 0.00280009,
-        "trendSlope63d": 0.00190708,
-        "trendAnnualizedReturn63d": 0.6170177,
-        "trendFitR2_63d": 0.76897073,
-        "positiveWeekRatio63d": 0.66666667,
-        "trendResidualVolatility63d": 0.01830973,
-        "maxDrawdown63d": -0.0570031,
-        "downsideVolatility63d": 0.00813117,
-        "excessReturnVsSpy21d": 0.04384444,
-        "excessReturnVsSpy63d": 0.10222817,
-        "trendAcceleration": 0.0014106,
-        "largestOneDayContribution63d": 0.05243746,
+        "return21d": 0.00955662,
+        "return63d": 0.03971162,
+        "trendSlope21d": 0.0023764,
+        "trendSlope63d": 0.00190553,
+        "trendAnnualizedReturn63d": 0.61638812,
+        "trendFitR2_63d": 0.77374764,
+        "positiveWeekRatio63d": 0.5,
+        "trendResidualVolatility63d": 0.01803563,
+        "maxDrawdown63d": -0.06039925,
+        "downsideVolatility63d": 0.00837159,
+        "excessReturnVsSpy21d": 0.02966663,
+        "excessReturnVsSpy63d": 0.08129947,
+        "trendAcceleration": 0.00088887,
+        "largestOneDayContribution63d": 0.05106943,
         "percentAboveTrendLine63d": 0.50793651
       },
       "scoreBreakdown": {
-        "directionScore": 82.9844,
-        "consistencyScore": 69.8102,
-        "relativeStrengthScore": 100.0,
-        "drawdownControlScore": 80.999,
-        "confirmationScore": 94.9872
+        "directionScore": 62.9536,
+        "consistencyScore": 55.6241,
+        "relativeStrengthScore": 95.4792,
+        "drawdownControlScore": 79.8669,
+        "confirmationScore": 71.6309
       },
-      "benchmarkPercentile": 0.988542,
+      "benchmarkPercentile": 0.870052,
       "metricPercentiles": {
-        "trendSlope63d": 0.866146,
-        "trendFitR2_63d": 0.729167,
-        "excessReturnVsSpy63d": 0.839164,
-        "drawdownControlScore": 0.926042,
-        "growthSpurtScore": 0.988542
+        "trendSlope63d": 0.858333,
+        "trendFitR2_63d": 0.735938,
+        "excessReturnVsSpy63d": 0.809499,
+        "drawdownControlScore": 0.916146,
+        "growthSpurtScore": 0.870052
       },
       "reasonCodes": [
-        "GROWTH_SPURT_DETECTED",
         "TREND_SLOPE_STRONG",
-        "TREND_CONSISTENCY_STRONG",
         "MARKET_RELATIVE_STRENGTH",
         "LOW_TREND_DRAWDOWN",
-        "RECENT_TREND_CONFIRMED"
+        "RECENT_TREND_CONFIRMED",
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
-      {
-        "ticker": "ORLY",
-        "date": "2021-12-03",
-        "open": 44.13199996948242,
-        "high": 44.566001892089844,
-        "low": 43.69466781616211,
-        "close": 43.94533157348633,
-        "volume": 7006500,
-        "source": "yahoo-chart",
-        "adjusted_close": 43.94533157348633
-      },
       {
         "ticker": "ORLY",
         "date": "2021-12-06",
@@ -14367,6 +14357,17 @@
         "volume": 6087900,
         "source": "yahoo-chart",
         "adjusted_close": 93.08000183105469
+      },
+      {
+        "ticker": "ORLY",
+        "date": "2026-12-03",
+        "open": 92.12999725341797,
+        "high": 92.62000274658203,
+        "low": 90.62999725341797,
+        "close": 90.8499984741211,
+        "volume": 5686300,
+        "source": "yahoo-chart",
+        "adjusted_close": 90.8499984741211
       }
     ],
     "dataStatus": {
@@ -14407,13 +14408,13 @@
       "officialSignal": "neutral",
       "insufficientEvidenceReason": null,
       "latestFilingDate": "2026-11-06",
-      "latestScoringDate": "2026-12-02",
+      "latestScoringDate": "2026-12-03",
       "growthSpurtAvailable": true,
-      "growthSpurtStatus": "detected",
-      "growthSpurtScore": 84.0,
-      "growthSpurtBenchmarkPercentile": 0.988542,
-      "growthSpurtMarketDataAsOf": "2026-12-02",
-      "lastPipelineRun": "2026-12-03T09:21:30.502528+00:00",
+      "growthSpurtStatus": "not_detected",
+      "growthSpurtScore": 54.0,
+      "growthSpurtBenchmarkPercentile": 0.870052,
+      "growthSpurtMarketDataAsOf": "2026-12-03",
+      "lastPipelineRun": "2026-12-04T11:36:34.885257+00:00",
       "balanceSheetExperimentalSignal": "neutral",
       "balanceSheetWouldChangeSignal": false
     }
