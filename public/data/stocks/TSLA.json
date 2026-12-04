@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-03T22:34:44.661788+00:00",
+  "generatedAt": "2026-12-04T16:32:32.931481+00:00",
   "record": {
     "security": {
       "ticker": "TSLA",
@@ -10,9 +10,9 @@
       "sector": "Unknown"
     },
     "derived": {
-      "latestPrice": 424.76,
-      "dailyChangePercent": 0.04,
-      "marketCapBillions": 1678.9735,
+      "latestPrice": 413.06,
+      "dailyChangePercent": -2.7545,
+      "marketCapBillions": 1632.7262,
       "liabilitiesToAssets": 0.429338,
       "latestRevenueBillions": 94.827,
       "grossMarginPercent": 18.0265,
@@ -332,7 +332,7 @@
       "shortTermDebtShare": 0.00635,
       "bookValue": 89289000000.0,
       "bookValuePerShare": 22.589038,
-      "priceToBook": 18.803811,
+      "priceToBook": 18.28586,
       "retainedEarnings": 41381000000.0
     },
     "balanceSheetScoringShadow": {
@@ -545,52 +545,54 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "TSLA",
-      "generatedAt": "2026-12-03T22:18:00.907420+00:00",
-      "marketDataAsOf": "2026-12-03",
-      "status": "emerging",
-      "growthSpurtScore": 75.57,
+      "generatedAt": "2026-12-04T16:15:04.647000+00:00",
+      "marketDataAsOf": "2026-12-04",
+      "status": "not_detected",
+      "growthSpurtScore": 54.0,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
-        "return21d": 0.06589714,
-        "return63d": 0.12857033,
-        "trendSlope21d": 0.00592741,
-        "trendSlope63d": 0.00158309,
-        "trendAnnualizedReturn63d": 0.49024249,
-        "trendFitR2_63d": 0.34315245,
-        "positiveWeekRatio63d": 0.66666667,
-        "trendResidualVolatility63d": 0.03957722,
+        "return21d": 0.07235389,
+        "return63d": 0.16657256,
+        "trendSlope21d": 0.00688903,
+        "trendSlope63d": 0.00162829,
+        "trendAnnualizedReturn63d": 0.50731515,
+        "trendFitR2_63d": 0.34673587,
+        "positiveWeekRatio63d": 0.5,
+        "trendResidualVolatility63d": 0.03980941,
         "maxDrawdown63d": -0.15650614,
-        "downsideVolatility63d": 0.02335726,
-        "excessReturnVsSpy21d": 0.08600715,
-        "excessReturnVsSpy63d": 0.17015818,
-        "trendAcceleration": 0.00366113,
-        "largestOneDayContribution63d": 0.08376016,
+        "downsideVolatility63d": 0.02303083,
+        "excessReturnVsSpy21d": 0.1188387,
+        "excessReturnVsSpy63d": 0.21488456,
+        "trendAcceleration": 0.0047548,
+        "largestOneDayContribution63d": 0.08451484,
         "percentAboveTrendLine63d": 0.50793651
       },
       "scoreBreakdown": {
         "directionScore": 100.0,
-        "consistencyScore": 33.5972,
+        "consistencyScore": 19.4779,
         "relativeStrengthScore": 100.0,
         "drawdownControlScore": 47.8313,
         "confirmationScore": 100.0
       },
-      "benchmarkPercentile": 0.946625,
+      "benchmarkPercentile": 0.823837,
       "metricPercentiles": {
-        "trendSlope63d": 0.81371,
-        "trendFitR2_63d": 0.357405,
-        "excessReturnVsSpy63d": 0.864042,
-        "drawdownControlScore": 0.680795,
-        "growthSpurtScore": 0.946625
+        "trendSlope63d": 0.809723,
+        "trendFitR2_63d": 0.347622,
+        "excessReturnVsSpy63d": 0.88516,
+        "drawdownControlScore": 0.675379,
+        "growthSpurtScore": 0.823837
       },
       "reasonCodes": [
-        "GROWTH_SPURT_EMERGING",
         "TREND_SLOPE_STRONG",
         "MARKET_RELATIVE_STRENGTH",
         "RECENT_TREND_CONFIRMED",
-        "TREND_TOO_VOLATILE"
+        "TREND_TOO_VOLATILE",
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
       {
@@ -14379,13 +14381,24 @@
       {
         "ticker": "TSLA",
         "date": "2026-12-03",
-        "open": 420.0625,
-        "high": 430.4949951171875,
+        "open": 420.07000732421875,
+        "high": 430.5,
         "low": 418.0799865722656,
         "close": 424.760009765625,
-        "volume": 24072209,
+        "volume": 24901600,
         "source": "yahoo-chart",
         "adjusted_close": 424.760009765625
+      },
+      {
+        "ticker": "TSLA",
+        "date": "2026-12-04",
+        "open": 420.1199951171875,
+        "high": 424.57000732421875,
+        "low": 409.1405029296875,
+        "close": 413.05999755859375,
+        "volume": 12492524,
+        "source": "yahoo-chart",
+        "adjusted_close": 413.05999755859375
       }
     ],
     "dataStatus": {
@@ -14419,13 +14432,13 @@
       "officialSignal": "neutral",
       "insufficientEvidenceReason": null,
       "latestFilingDate": "2026-10-22",
-      "latestScoringDate": "2026-12-03",
+      "latestScoringDate": "2026-12-04",
       "growthSpurtAvailable": true,
-      "growthSpurtStatus": "emerging",
-      "growthSpurtScore": 75.57,
-      "growthSpurtBenchmarkPercentile": 0.946625,
-      "growthSpurtMarketDataAsOf": "2026-12-03",
-      "lastPipelineRun": "2026-12-03T22:18:00.907420+00:00",
+      "growthSpurtStatus": "not_detected",
+      "growthSpurtScore": 54.0,
+      "growthSpurtBenchmarkPercentile": 0.823837,
+      "growthSpurtMarketDataAsOf": "2026-12-04",
+      "lastPipelineRun": "2026-12-04T16:15:04.647000+00:00",
       "balanceSheetExperimentalSignal": "neutral",
       "balanceSheetWouldChangeSignal": false
     }
