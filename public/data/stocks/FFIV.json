@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-03T03:03:29.356375+00:00",
+  "generatedAt": "2026-12-04T04:53:04.307581+00:00",
   "record": {
     "security": {
       "ticker": "FFIV",
@@ -10,9 +10,9 @@
       "sector": "Unknown"
     },
     "derived": {
-      "latestPrice": 331.72,
-      "dailyChangePercent": -0.4711,
-      "marketCapBillions": 18.8868,
+      "latestPrice": 391.9,
+      "dailyChangePercent": 18.1418,
+      "marketCapBillions": 22.3133,
       "liabilitiesToAssets": 0.230636,
       "latestRevenueBillions": 3.4167,
       "grossMarginPercent": 81.8767,
@@ -331,7 +331,7 @@
       "shortTermDebtShare": null,
       "bookValue": 4005251000.0,
       "bookValuePerShare": 70.346436,
-      "priceToBook": 4.71552,
+      "priceToBook": 5.571,
       "retainedEarnings": 3973269000.0
     },
     "balanceSheetScoringShadow": {
@@ -544,63 +544,55 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "FFIV",
-      "generatedAt": "2026-12-03T02:44:51.209899+00:00",
-      "marketDataAsOf": "2026-12-02",
+      "generatedAt": "2026-12-04T04:35:52.784095+00:00",
+      "marketDataAsOf": "2026-12-03",
       "status": "not_detected",
-      "growthSpurtScore": 25.89,
+      "growthSpurtScore": 40.34,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
-        "return21d": 0.02209217,
-        "return63d": -0.15178477,
-        "trendSlope21d": 0.00131681,
-        "trendSlope63d": -0.00511823,
-        "trendAnnualizedReturn63d": -0.72467261,
-        "trendFitR2_63d": 0.47704015,
+        "return21d": 0.18345161,
+        "return63d": -0.00063751,
+        "trendSlope21d": 0.00270439,
+        "trendSlope63d": -0.00518347,
+        "trendAnnualizedReturn63d": -0.72916226,
+        "trendFitR2_63d": 0.49230269,
         "positiveWeekRatio63d": 0.58333333,
-        "trendResidualVolatility63d": 0.1157233,
+        "trendResidualVolatility63d": 0.11569348,
         "maxDrawdown63d": -0.36646312,
-        "downsideVolatility63d": 0.04070988,
-        "excessReturnVsSpy21d": 0.0396962,
-        "excessReturnVsSpy63d": -0.11981072,
-        "trendAcceleration": -0.00131584,
-        "largestOneDayContribution63d": 0.15425109,
+        "downsideVolatility63d": 0.04122089,
+        "excessReturnVsSpy21d": 0.20356162,
+        "excessReturnVsSpy63d": 0.04095034,
+        "trendAcceleration": 0.00069217,
+        "largestOneDayContribution63d": 0.13605212,
         "percentAboveTrendLine63d": 0.50793651
       },
       "scoreBreakdown": {
-        "directionScore": 14.7281,
-        "consistencyScore": 30.2182,
-        "relativeStrengthScore": 34.8671,
+        "directionScore": 20.0,
+        "consistencyScore": 31.2866,
+        "relativeStrengthScore": 84.1361,
         "drawdownControlScore": 0.0,
-        "confirmationScore": 69.4562
+        "confirmationScore": 96.9217
       },
-      "benchmarkPercentile": 0.519552,
+      "benchmarkPercentile": 0.700209,
       "metricPercentiles": {
-        "trendSlope63d": 0.315954,
-        "trendFitR2_63d": 0.425965,
-        "excessReturnVsSpy63d": 0.395191,
-        "drawdownControlScore": 0.214546,
-        "growthSpurtScore": 0.519552
+        "trendSlope63d": 0.313643,
+        "trendFitR2_63d": 0.435442,
+        "excessReturnVsSpy63d": 0.684321,
+        "drawdownControlScore": 0.214846,
+        "growthSpurtScore": 0.700209
       },
       "reasonCodes": [
-        "TREND_WEAK_RELATIVE_TO_MARKET",
+        "MARKET_RELATIVE_STRENGTH",
         "RECENT_TREND_CONFIRMED",
-        "TREND_TOO_VOLATILE"
+        "TREND_TOO_VOLATILE",
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
-      {
-        "ticker": "FFIV",
-        "date": "2021-12-03",
-        "open": 228.42999267578125,
-        "high": 228.9600067138672,
-        "low": 221.50999450683594,
-        "close": 223.67999267578125,
-        "volume": 396200,
-        "source": "yahoo-chart",
-        "adjusted_close": 223.67999267578125
-      },
       {
         "ticker": "FFIV",
         "date": "2021-12-06",
@@ -14383,6 +14375,17 @@
         "volume": 504100,
         "source": "yahoo-chart",
         "adjusted_close": 331.7200012207031
+      },
+      {
+        "ticker": "FFIV",
+        "date": "2026-12-03",
+        "open": 356.010009765625,
+        "high": 399.4800109863281,
+        "low": 355.0,
+        "close": 391.8999938964844,
+        "volume": 2852500,
+        "source": "yahoo-chart",
+        "adjusted_close": 391.8999938964844
       }
     ],
     "dataStatus": {
@@ -14413,17 +14416,17 @@
       "triggeredBalanceSheetGates": [],
       "scoringInputsAvailable": true,
       "scoringAvailable": true,
-      "officialSignal": "momentum-risk",
+      "officialSignal": "quality-watchlist",
       "insufficientEvidenceReason": null,
       "latestFilingDate": "2026-11-17",
-      "latestScoringDate": "2026-12-02",
+      "latestScoringDate": "2026-12-03",
       "growthSpurtAvailable": true,
       "growthSpurtStatus": "not_detected",
-      "growthSpurtScore": 25.89,
-      "growthSpurtBenchmarkPercentile": 0.519552,
-      "growthSpurtMarketDataAsOf": "2026-12-02",
-      "lastPipelineRun": "2026-12-03T02:44:51.209899+00:00",
-      "balanceSheetExperimentalSignal": "momentum-risk",
+      "growthSpurtScore": 40.34,
+      "growthSpurtBenchmarkPercentile": 0.700209,
+      "growthSpurtMarketDataAsOf": "2026-12-03",
+      "lastPipelineRun": "2026-12-04T04:35:52.784095+00:00",
+      "balanceSheetExperimentalSignal": "neutral",
       "balanceSheetWouldChangeSignal": false
     }
   }
