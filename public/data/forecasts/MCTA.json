@@ -2,8 +2,8 @@
   "schemaVersion": "1.0.0",
   "ticker": "MCTA",
   "companyName": "Charming Medical Ltd",
-  "generatedAt": "2026-12-05T04:55:33.126068+00:00",
-  "marketDataAsOf": "2026-11-20",
+  "generatedAt": "2026-12-05T12:37:04.286293+00:00",
+  "marketDataAsOf": "2026-12-04",
   "currentPrice": 29.355,
   "analystTarget": {
     "ticker": "MCTA",
@@ -20,7 +20,7 @@
     "targetHorizonLabel": null,
     "provider": "unsupported",
     "sourceAsOf": null,
-    "collectedAt": "2026-12-05T04:55:33.126068+00:00",
+    "collectedAt": "2026-12-05T12:37:04.286293+00:00",
     "status": "unsupported",
     "warnings": [
       "Current project artifacts do not include analyst consensus target fields from a contracted market-data provider."
@@ -44,40 +44,41 @@
   },
   "conservativeScenario": {
     "methodology": "valuesignal_conservative_historical_scenario_v1",
-    "generatedAt": "2026-12-05T04:55:33.126068+00:00",
-    "marketDataAsOf": "2026-11-20",
+    "generatedAt": "2026-12-05T12:37:04.286293+00:00",
+    "marketDataAsOf": "2026-12-04",
     "currentPrice": 29.355,
     "horizon30Day": {
-      "returnEstimate": 0.0,
-      "lowerReturn": 0.0,
-      "upperReturn": 0.0,
-      "estimatedPrice": 29.355,
-      "lowerEstimatedPrice": 29.355,
-      "upperEstimatedPrice": 29.355,
-      "sampleCount": 51,
-      "status": "available",
-      "usableObservationCount": 51,
+      "returnEstimate": null,
+      "lowerReturn": null,
+      "upperReturn": null,
+      "estimatedPrice": null,
+      "lowerEstimatedPrice": null,
+      "upperEstimatedPrice": null,
+      "sampleCount": 0,
+      "status": "insufficient_data",
+      "usableObservationCount": 0,
       "requiredObservationCount": 24,
-      "unavailableReason": null
+      "unavailableReason": "Not enough 30-day history: 0 of 24 required observations."
     },
     "horizon90Day": {
-      "returnEstimate": 0.0,
-      "lowerReturn": 0.0,
-      "upperReturn": 0.0,
-      "estimatedPrice": 29.355,
-      "lowerEstimatedPrice": 29.355,
-      "upperEstimatedPrice": 29.355,
-      "sampleCount": 42,
-      "status": "available",
-      "usableObservationCount": 42,
+      "returnEstimate": null,
+      "lowerReturn": null,
+      "upperReturn": null,
+      "estimatedPrice": null,
+      "lowerEstimatedPrice": null,
+      "upperEstimatedPrice": null,
+      "sampleCount": 0,
+      "status": "insufficient_data",
+      "usableObservationCount": 0,
       "requiredObservationCount": 12,
-      "unavailableReason": null
+      "unavailableReason": "Not enough 90-day history: 0 of 12 required observations."
     },
-    "status": "stale",
+    "status": "insufficient_data",
     "sampleStepSessions": 5,
     "warnings": [
       "Scaled-fast scenario uses 5-session sampling because the current scaled price checkpoint contains shorter price history.",
-      "Market data as of 2026-11-20 is older than 10 days."
+      "Not enough 30-day history: 0 of 24 required observations.",
+      "Not enough 90-day history: 0 of 12 required observations."
     ]
   },
   "displayProjectionSource": "unavailable",
