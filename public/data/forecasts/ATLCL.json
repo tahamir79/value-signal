@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "ticker": "ATLCL",
   "companyName": "Atlanticus Holdings Corp",
-  "generatedAt": "2026-12-05T16:54:58.422446+00:00",
+  "generatedAt": "2026-12-08T08:41:09.945316+00:00",
   "marketDataAsOf": "2026-11-27",
   "currentPrice": 24.985,
   "analystTarget": {
@@ -20,7 +20,7 @@
     "targetHorizonLabel": null,
     "provider": "unsupported",
     "sourceAsOf": null,
-    "collectedAt": "2026-12-05T16:54:58.422446+00:00",
+    "collectedAt": "2026-12-08T08:41:09.945316+00:00",
     "status": "unsupported",
     "warnings": [
       "Current project artifacts do not include analyst consensus target fields from a contracted market-data provider."
@@ -44,43 +44,46 @@
   },
   "conservativeScenario": {
     "methodology": "valuesignal_conservative_historical_scenario_v1",
-    "generatedAt": "2026-12-05T16:54:58.422446+00:00",
+    "generatedAt": "2026-12-08T08:41:09.945316+00:00",
     "marketDataAsOf": "2026-11-27",
     "currentPrice": 24.985,
     "horizon30Day": {
-      "returnEstimate": 0.005042,
-      "lowerReturn": 0.00242672,
-      "upperReturn": 0.01259563,
-      "estimatedPrice": 25.111,
-      "lowerEstimatedPrice": 25.0456,
-      "upperEstimatedPrice": 25.2997,
-      "sampleCount": 104,
-      "status": "available",
-      "usableObservationCount": 104,
+      "returnEstimate": null,
+      "lowerReturn": null,
+      "upperReturn": null,
+      "estimatedPrice": null,
+      "lowerEstimatedPrice": null,
+      "upperEstimatedPrice": null,
+      "sampleCount": 15,
+      "status": "insufficient_data",
+      "usableObservationCount": 15,
       "requiredObservationCount": 24,
-      "unavailableReason": null
+      "unavailableReason": "Not enough 30-day history: 15 of 24 required observations."
     },
     "horizon90Day": {
-      "returnEstimate": 0.01602098,
-      "lowerReturn": 0.01455005,
-      "upperReturn": 0.02603759,
-      "estimatedPrice": 25.3853,
-      "lowerEstimatedPrice": 25.3485,
-      "upperEstimatedPrice": 25.6355,
-      "sampleCount": 96,
-      "status": "available",
-      "usableObservationCount": 96,
+      "returnEstimate": null,
+      "lowerReturn": null,
+      "upperReturn": null,
+      "estimatedPrice": null,
+      "lowerEstimatedPrice": null,
+      "upperEstimatedPrice": null,
+      "sampleCount": 7,
+      "status": "insufficient_data",
+      "usableObservationCount": 7,
       "requiredObservationCount": 12,
-      "unavailableReason": null
+      "unavailableReason": "Not enough 90-day history: 7 of 12 required observations."
     },
-    "status": "available",
+    "status": "stale",
     "sampleStepSessions": 5,
     "warnings": [
-      "Scaled-fast scenario uses 5-session sampling because the current scaled price checkpoint contains shorter price history."
+      "Scaled-fast scenario uses 5-session sampling because the current scaled price checkpoint contains shorter price history.",
+      "Market data as of 2026-11-27 is older than 10 days.",
+      "Not enough 30-day history: 15 of 24 required observations.",
+      "Not enough 90-day history: 7 of 12 required observations."
     ]
   },
-  "displayProjectionSource": "conservative_historical_scenario",
-  "displayProjectionReason": "Selected forecast model is a baseline benchmark; displaying the conservative historical scenario.",
+  "displayProjectionSource": "unavailable",
+  "displayProjectionReason": "Scaled-fast scenario uses 5-session sampling because the current scaled price checkpoint contains shorter price history.",
   "model30Day": {
     "name": "zero-return baseline",
     "version": "1.0.0",
