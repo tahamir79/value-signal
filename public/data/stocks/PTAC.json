@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-05T16:52:56.157993+00:00",
+  "generatedAt": "2026-12-08T20:04:18.476097+00:00",
   "record": {
     "security": {
       "ticker": "PTAC",
@@ -415,50 +415,54 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "PTAC",
-      "generatedAt": "2026-12-05T16:34:18.589842+00:00",
-      "marketDataAsOf": "2026-12-04",
+      "generatedAt": "2026-12-08T19:41:38.839675+00:00",
+      "marketDataAsOf": "2026-12-07",
       "status": "not_detected",
-      "growthSpurtScore": 51.21,
+      "growthSpurtScore": 48.78,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
         "return21d": 0.00500002,
         "return63d": 0.01106646,
-        "trendSlope21d": 0.00028515,
+        "trendSlope21d": 0.00028486,
         "trendSlope63d": 0.00013835,
         "trendAnnualizedReturn63d": 0.03547807,
-        "trendFitR2_63d": 0.52996751,
-        "positiveWeekRatio63d": 0.5,
-        "trendResidualVolatility63d": 0.00195063,
+        "trendFitR2_63d": 0.5280701,
+        "positiveWeekRatio63d": 0.41666667,
+        "trendResidualVolatility63d": 0.00194892,
         "maxDrawdown63d": -0.00598807,
         "downsideVolatility63d": 0.00353661,
-        "excessReturnVsSpy21d": 0.05550794,
-        "excessReturnVsSpy63d": 0.06339386,
-        "trendAcceleration": 0.00019922,
-        "largestOneDayContribution63d": 0.24060487,
+        "excessReturnVsSpy21d": 0.02118008,
+        "excessReturnVsSpy63d": 0.06724335,
+        "trendAcceleration": 0.00020572,
+        "largestOneDayContribution63d": 0.26163063,
         "percentAboveTrendLine63d": 0.50793651
       },
       "scoreBreakdown": {
         "directionScore": 11.1225,
-        "consistencyScore": 46.0709,
-        "relativeStrengthScore": 93.2538,
+        "consistencyScore": 41.653,
+        "relativeStrengthScore": 86.5839,
         "drawdownControlScore": 98.004,
-        "confirmationScore": 30.0649
+        "confirmationScore": 30.1183
       },
-      "benchmarkPercentile": 0.763722,
+      "benchmarkPercentile": 0.742559,
       "metricPercentiles": {
-        "trendSlope63d": 0.680084,
-        "trendFitR2_63d": 0.483534,
-        "excessReturnVsSpy63d": 0.716833,
-        "drawdownControlScore": 0.967067,
-        "growthSpurtScore": 0.763722
+        "trendSlope63d": 0.669974,
+        "trendFitR2_63d": 0.476762,
+        "excessReturnVsSpy63d": 0.727225,
+        "drawdownControlScore": 0.967624,
+        "growthSpurtScore": 0.742559
       },
       "reasonCodes": [
         "MARKET_RELATIVE_STRENGTH",
         "LOW_TREND_DRAWDOWN",
-        "RECENT_TREND_CONFIRMED"
+        "RECENT_TREND_CONFIRMED",
+        "TREND_TOO_VOLATILE",
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
       {
@@ -1648,6 +1652,17 @@
         "volume": 0,
         "source": "yahoo-chart",
         "adjusted_close": 10.050000190734863
+      },
+      {
+        "ticker": "PTAC",
+        "date": "2026-12-07",
+        "open": 10.050000190734863,
+        "high": 10.050000190734863,
+        "low": 10.050000190734863,
+        "close": 10.050000190734863,
+        "volume": 0,
+        "source": "yahoo-chart",
+        "adjusted_close": 10.050000190734863
       }
     ],
     "dataStatus": {
@@ -1687,13 +1702,13 @@
       "officialSignal": "insufficient-evidence",
       "insufficientEvidenceReason": "Insufficient scoring inputs",
       "latestFilingDate": "2026-11-13",
-      "latestScoringDate": "2026-12-04",
+      "latestScoringDate": "2026-12-07",
       "growthSpurtAvailable": true,
       "growthSpurtStatus": "not_detected",
-      "growthSpurtScore": 51.21,
-      "growthSpurtBenchmarkPercentile": 0.763722,
-      "growthSpurtMarketDataAsOf": "2026-12-04",
-      "lastPipelineRun": "2026-12-05T16:34:18.589842+00:00",
+      "growthSpurtScore": 48.78,
+      "growthSpurtBenchmarkPercentile": 0.742559,
+      "growthSpurtMarketDataAsOf": "2026-12-07",
+      "lastPipelineRun": "2026-12-08T19:41:38.839675+00:00",
       "balanceSheetExperimentalSignal": "neutral",
       "balanceSheetWouldChangeSignal": false
     }

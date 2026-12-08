@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-05T16:52:56.157993+00:00",
+  "generatedAt": "2026-12-08T20:04:18.476097+00:00",
   "record": {
     "security": {
       "ticker": "RYDE",
@@ -10,8 +10,8 @@
       "sector": "Unknown"
     },
     "derived": {
-      "latestPrice": 0.283,
-      "dailyChangePercent": -10.443,
+      "latestPrice": 26.15,
+      "dailyChangePercent": -32.8454,
       "marketCapBillions": null,
       "liabilitiesToAssets": null,
       "latestRevenueBillions": null,
@@ -335,49 +335,53 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "RYDE",
-      "generatedAt": "2026-12-05T16:34:18.589842+00:00",
-      "marketDataAsOf": "2026-12-04",
+      "generatedAt": "2026-12-08T19:41:38.839675+00:00",
+      "marketDataAsOf": "2026-12-08",
       "status": "not_detected",
-      "growthSpurtScore": 3.58,
+      "growthSpurtScore": 54.0,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
-        "return21d": -0.59571429,
-        "return63d": -0.60639778,
-        "trendSlope21d": -0.04984802,
-        "trendSlope63d": -0.00012706,
-        "trendAnnualizedReturn63d": -0.03151259,
-        "trendFitR2_63d": 0.0,
-        "positiveWeekRatio63d": 0.58333333,
-        "trendResidualVolatility63d": 0.3316146,
+        "return21d": 34.3856547,
+        "return63d": 35.31944247,
+        "trendSlope21d": -0.02855464,
+        "trendSlope63d": 0.00138307,
+        "trendAnnualizedReturn63d": 0.41698935,
+        "trendFitR2_63d": 0.00193858,
+        "positiveWeekRatio63d": 0.5,
+        "trendResidualVolatility63d": 0.75534021,
         "maxDrawdown63d": -0.79576271,
-        "downsideVolatility63d": 0.14986009,
-        "excessReturnVsSpy21d": -0.54520637,
-        "excessReturnVsSpy63d": -0.55407038,
-        "trendAcceleration": -0.04730756,
-        "largestOneDayContribution63d": 0.13082274,
+        "downsideVolatility63d": 0.15938292,
+        "excessReturnVsSpy21d": 34.40090034,
+        "excessReturnVsSpy63d": 35.36734644,
+        "trendAcceleration": -0.02658542,
+        "largestOneDayContribution63d": 0.96748935,
         "percentAboveTrendLine63d": 0.50793651
       },
       "scoreBreakdown": {
-        "directionScore": 0.0,
-        "consistencyScore": 14.3254,
-        "relativeStrengthScore": 0.0,
+        "directionScore": 100.0,
+        "consistencyScore": 7.1825,
+        "relativeStrengthScore": 100.0,
         "drawdownControlScore": 0.0,
-        "confirmationScore": 0.0
+        "confirmationScore": 40.0
       },
-      "benchmarkPercentile": 0.03241,
+      "benchmarkPercentile": 0.816971,
       "metricPercentiles": {
-        "trendSlope63d": 0.62206,
-        "trendFitR2_63d": 0.047308,
-        "excessReturnVsSpy63d": 0.080231,
-        "drawdownControlScore": 0.213016,
-        "growthSpurtScore": 0.03241
+        "trendSlope63d": 0.786945,
+        "trendFitR2_63d": 0.098695,
+        "excessReturnVsSpy63d": 1.0,
+        "drawdownControlScore": 0.210966,
+        "growthSpurtScore": 0.816971
       },
       "reasonCodes": [
-        "TREND_WEAK_RELATIVE_TO_MARKET",
-        "TREND_TOO_VOLATILE"
+        "TREND_SLOPE_STRONG",
+        "MARKET_RELATIVE_STRENGTH",
+        "TREND_TOO_VOLATILE",
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
       {
@@ -7977,9 +7981,31 @@
         "high": 0.31700000166893005,
         "low": 0.2800000011920929,
         "close": 0.28299999237060547,
-        "volume": 185400,
+        "volume": 195900,
         "source": "yahoo-chart",
         "adjusted_close": 0.28299999237060547
+      },
+      {
+        "ticker": "RYDE",
+        "date": "2026-12-07",
+        "open": 30.8799991607666,
+        "high": 39.720001220703125,
+        "low": 30.8799991607666,
+        "close": 38.939998626708984,
+        "volume": 4800,
+        "source": "yahoo-chart",
+        "adjusted_close": 38.939998626708984
+      },
+      {
+        "ticker": "RYDE",
+        "date": "2026-12-08",
+        "open": 32.0,
+        "high": 32.0,
+        "low": 21.860000610351562,
+        "close": 26.149999618530273,
+        "volume": 4831,
+        "source": "yahoo-chart",
+        "adjusted_close": 26.149999618530273
       }
     ],
     "dataStatus": {
@@ -8019,13 +8045,13 @@
       "officialSignal": "insufficient-evidence",
       "insufficientEvidenceReason": "Insufficient scoring inputs",
       "latestFilingDate": null,
-      "latestScoringDate": "2026-12-04",
+      "latestScoringDate": "2026-12-08",
       "growthSpurtAvailable": true,
       "growthSpurtStatus": "not_detected",
-      "growthSpurtScore": 3.58,
-      "growthSpurtBenchmarkPercentile": 0.03241,
-      "growthSpurtMarketDataAsOf": "2026-12-04",
-      "lastPipelineRun": "2026-12-05T16:34:18.589842+00:00",
+      "growthSpurtScore": 54.0,
+      "growthSpurtBenchmarkPercentile": 0.816971,
+      "growthSpurtMarketDataAsOf": "2026-12-08",
+      "lastPipelineRun": "2026-12-08T19:41:38.839675+00:00",
       "balanceSheetExperimentalSignal": "insufficient-evidence",
       "balanceSheetWouldChangeSignal": false
     }
