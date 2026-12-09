@@ -1,12 +1,12 @@
 {
   "schemaVersion": "3.0.0",
-  "generatedAt": "2026-12-08T20:05:06.978137+00:00",
-  "corpusHash": "9ce1fd2fc6b7dc1ba97739e8550dfecab30f321498dad229c1cfbd96595485ac",
+  "generatedAt": "2026-12-09T08:10:25.108364+00:00",
+  "corpusHash": "ac61820ff0018ffce4ed8004ee799b3faa0395492b408255121295f179b51cf3",
   "status": "partial_success",
   "indexMode": "per_ticker",
-  "documentCount": 1222799,
-  "termCount": 19186645,
-  "tickerCount": 4772,
+  "documentCount": 1223502,
+  "termCount": 19197584,
+  "tickerCount": 4774,
   "tickers": {
     "A": {
       "path": "public/data/search/A.json",
@@ -28639,6 +28639,18 @@
       "documentCount": 304,
       "termCount": 4444,
       "latestFilingDate": "2026-11-16"
+    },
+    "EVFM": {
+      "path": "public/data/search/EVFM.json",
+      "documentCount": 374,
+      "termCount": 6010,
+      "latestFilingDate": "2026-11-13"
+    },
+    "TSGB": {
+      "path": "public/data/search/TSGB.json",
+      "documentCount": 329,
+      "termCount": 4929,
+      "latestFilingDate": "2026-11-16"
     }
   },
   "errors": [
@@ -34997,22 +35009,41 @@
     {
       "ticker": "RACV",
       "message": "NO_SEARCHABLE_FILING_CHUNKS"
+    },
+    {
+      "ticker": "CALD",
+      "message": "NO_SEARCHABLE_FILING_CHUNKS"
+    },
+    {
+      "ticker": "OMSW",
+      "message": "NO_SEARCHABLE_FILING_CHUNKS"
     }
   ],
   "batchAware": true,
   "lastBatch": {
-    "generatedAt": "2026-12-08T20:04:59.798242+00:00",
+    "generatedAt": "2026-12-09T08:10:14.991629+00:00",
     "universe": "data/universe/universe.json",
     "batchSize": 50,
     "batchIndex": null,
     "force": false,
-    "selectedTickers": [],
-    "indexedTickers": [],
-    "failedTickers": [],
-    "requested": 0,
-    "indexed": 0,
-    "failed": 0,
-    "remainingUnindexed": 1453,
+    "selectedTickers": [
+      "CALD",
+      "EVFM",
+      "OMSW",
+      "TSGB"
+    ],
+    "indexedTickers": [
+      "EVFM",
+      "TSGB"
+    ],
+    "failedTickers": [
+      "CALD",
+      "OMSW"
+    ],
+    "requested": 4,
+    "indexed": 2,
+    "failed": 2,
+    "remainingUnindexed": 1455,
     "remainingUnattempted": 0,
     "finished": true
   }
