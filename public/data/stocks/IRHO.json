@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-09T17:22:45.159178+00:00",
+  "generatedAt": "2026-12-10T19:01:48.430682+00:00",
   "record": {
     "security": {
       "ticker": "IRHO",
@@ -10,9 +10,9 @@
       "sector": "Unknown"
     },
     "derived": {
-      "latestPrice": 10.15,
-      "dailyChangePercent": 0.0,
-      "marketCapBillions": 0.2976,
+      "latestPrice": 10.145,
+      "dailyChangePercent": -0.2458,
+      "marketCapBillions": 0.2975,
       "liabilitiesToAssets": 0.049075,
       "latestRevenueBillions": null,
       "grossMarginPercent": null,
@@ -427,50 +427,53 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "IRHO",
-      "generatedAt": "2026-12-09T17:04:55.032685+00:00",
-      "marketDataAsOf": "2026-12-08",
+      "generatedAt": "2026-12-10T18:39:09.830138+00:00",
+      "marketDataAsOf": "2026-12-10",
       "status": "not_detected",
-      "growthSpurtScore": 52.66,
+      "growthSpurtScore": 54.0,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
-        "return21d": 0.00794438,
-        "return63d": 0.00894624,
-        "trendSlope21d": 0.0003289,
-        "trendSlope63d": 0.00013214,
-        "trendAnnualizedReturn63d": 0.03386075,
-        "trendFitR2_63d": 0.72799654,
-        "positiveWeekRatio63d": 0.41666667,
-        "trendResidualVolatility63d": 0.00159699,
-        "maxDrawdown63d": -0.00392541,
-        "downsideVolatility63d": 0.00093007,
-        "excessReturnVsSpy21d": 0.02280926,
-        "excessReturnVsSpy63d": 0.05648208,
-        "trendAcceleration": 0.00027922,
-        "largestOneDayContribution63d": 0.14234234,
+        "return21d": 0.00744794,
+        "return63d": 0.00844931,
+        "trendSlope21d": 0.00024676,
+        "trendSlope63d": 0.00014261,
+        "trendAnnualizedReturn63d": 0.0365905,
+        "trendFitR2_63d": 0.74984437,
+        "positiveWeekRatio63d": 0.5,
+        "trendResidualVolatility63d": 0.00162603,
+        "maxDrawdown63d": -0.00441601,
+        "downsideVolatility63d": 0.00095082,
+        "excessReturnVsSpy21d": 0.06629406,
+        "excessReturnVsSpy63d": 0.08269764,
+        "trendAcceleration": 0.00021251,
+        "largestOneDayContribution63d": 0.12950207,
         "percentAboveTrendLine63d": 0.50793651
       },
       "scoreBreakdown": {
-        "directionScore": 12.2591,
-        "consistencyScore": 55.7759,
-        "relativeStrengthScore": 82.9249,
-        "drawdownControlScore": 98.6915,
-        "confirmationScore": 36.5407
+        "directionScore": 12.1342,
+        "consistencyScore": 61.5804,
+        "relativeStrengthScore": 100.0,
+        "drawdownControlScore": 98.528,
+        "confirmationScore": 31.9261
       },
-      "benchmarkPercentile": 0.812826,
+      "benchmarkPercentile": 0.858076,
       "metricPercentiles": {
-        "trendSlope63d": 0.713243,
-        "trendFitR2_63d": 0.656934,
-        "excessReturnVsSpy63d": 0.723849,
-        "drawdownControlScore": 0.986966,
-        "growthSpurtScore": 0.812826
+        "trendSlope63d": 0.711448,
+        "trendFitR2_63d": 0.682175,
+        "excessReturnVsSpy63d": 0.752096,
+        "drawdownControlScore": 0.97909,
+        "growthSpurtScore": 0.858076
       },
       "reasonCodes": [
         "MARKET_RELATIVE_STRENGTH",
         "LOW_TREND_DRAWDOWN",
-        "RECENT_TREND_CONFIRMED"
+        "RECENT_TREND_CONFIRMED",
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
       {
@@ -2793,6 +2796,28 @@
         "volume": 0,
         "source": "yahoo-chart",
         "adjusted_close": 10.149999618530273
+      },
+      {
+        "ticker": "IRHO",
+        "date": "2026-12-09",
+        "open": 10.170000076293945,
+        "high": 10.170000076293945,
+        "low": 10.170000076293945,
+        "close": 10.170000076293945,
+        "volume": 100,
+        "source": "yahoo-chart",
+        "adjusted_close": 10.170000076293945
+      },
+      {
+        "ticker": "IRHO",
+        "date": "2026-12-10",
+        "open": 10.180000305175781,
+        "high": 10.180000305175781,
+        "low": 10.145000457763672,
+        "close": 10.145000457763672,
+        "volume": 5208,
+        "source": "yahoo-chart",
+        "adjusted_close": 10.145000457763672
       }
     ],
     "dataStatus": {
@@ -2833,13 +2858,13 @@
       "officialSignal": "insufficient-evidence",
       "insufficientEvidenceReason": "Insufficient scoring inputs",
       "latestFilingDate": "2026-10-09",
-      "latestScoringDate": "2026-12-08",
+      "latestScoringDate": "2026-12-10",
       "growthSpurtAvailable": true,
       "growthSpurtStatus": "not_detected",
-      "growthSpurtScore": 52.66,
-      "growthSpurtBenchmarkPercentile": 0.812826,
-      "growthSpurtMarketDataAsOf": "2026-12-08",
-      "lastPipelineRun": "2026-12-09T17:04:55.032685+00:00",
+      "growthSpurtScore": 54.0,
+      "growthSpurtBenchmarkPercentile": 0.858076,
+      "growthSpurtMarketDataAsOf": "2026-12-10",
+      "lastPipelineRun": "2026-12-10T18:39:09.830138+00:00",
       "balanceSheetExperimentalSignal": "neutral",
       "balanceSheetWouldChangeSignal": false
     }

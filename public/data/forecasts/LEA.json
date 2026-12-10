@@ -2,8 +2,8 @@
   "schemaVersion": "1.0.0",
   "ticker": "LEA",
   "companyName": "LEAR CORP",
-  "generatedAt": "2026-12-10T11:47:46.093466+00:00",
-  "marketDataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T19:03:24.084444+00:00",
+  "marketDataAsOf": "2026-12-10",
   "currentPrice": 99.78,
   "analystTarget": {
     "ticker": "LEA",
@@ -20,7 +20,7 @@
     "targetHorizonLabel": null,
     "provider": "unsupported",
     "sourceAsOf": null,
-    "collectedAt": "2026-12-10T11:47:46.093466+00:00",
+    "collectedAt": "2026-12-10T19:03:24.084444+00:00",
     "status": "unsupported",
     "warnings": [
       "Current project artifacts do not include analyst consensus target fields from a contracted market-data provider."
@@ -44,16 +44,16 @@
   },
   "conservativeScenario": {
     "methodology": "valuesignal_conservative_historical_scenario_v1",
-    "generatedAt": "2026-12-10T11:47:46.093466+00:00",
-    "marketDataAsOf": "2026-12-09",
+    "generatedAt": "2026-12-10T19:03:24.084444+00:00",
+    "marketDataAsOf": "2026-12-10",
     "currentPrice": 99.78,
     "horizon30Day": {
-      "returnEstimate": 0.01035265,
-      "lowerReturn": -0.06245727,
-      "upperReturn": 0.06386841,
-      "estimatedPrice": 100.813,
-      "lowerEstimatedPrice": 93.548,
-      "upperEstimatedPrice": 106.1528,
+      "returnEstimate": 0.00616801,
+      "lowerReturn": -0.06739431,
+      "upperReturn": 0.08,
+      "estimatedPrice": 100.3954,
+      "lowerEstimatedPrice": 93.0554,
+      "upperEstimatedPrice": 107.7624,
       "sampleCount": 104,
       "status": "available",
       "usableObservationCount": 104,
@@ -61,12 +61,12 @@
       "unavailableReason": null
     },
     "horizon90Day": {
-      "returnEstimate": 0.00342785,
-      "lowerReturn": -0.06491871,
-      "upperReturn": 0.13635843,
-      "estimatedPrice": 100.122,
-      "lowerEstimatedPrice": 93.3024,
-      "upperEstimatedPrice": 113.3858,
+      "returnEstimate": 0.00168421,
+      "lowerReturn": -0.06824053,
+      "upperReturn": 0.12323085,
+      "estimatedPrice": 99.948,
+      "lowerEstimatedPrice": 92.971,
+      "upperEstimatedPrice": 112.076,
       "sampleCount": 96,
       "status": "available",
       "usableObservationCount": 96,
@@ -76,7 +76,8 @@
     "status": "available",
     "sampleStepSessions": 5,
     "warnings": [
-      "Scaled-fast scenario uses 5-session sampling because the current scaled price checkpoint contains shorter price history."
+      "Scaled-fast scenario uses 5-session sampling because the current scaled price checkpoint contains shorter price history.",
+      "30-day scenario: upper return clipped to +/-8%"
     ]
   },
   "displayProjectionSource": "conservative_historical_scenario",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-09T17:22:45.159178+00:00",
+  "generatedAt": "2026-12-10T19:01:48.430682+00:00",
   "record": {
     "security": {
       "ticker": "KRMN",
@@ -10,9 +10,9 @@
       "sector": "Unknown"
     },
     "derived": {
-      "latestPrice": 33.26,
-      "dailyChangePercent": 8.8707,
-      "marketCapBillions": 4.4081,
+      "latestPrice": 35.54,
+      "dailyChangePercent": 4.284,
+      "marketCapBillions": 4.7102,
       "liabilitiesToAssets": 0.731159,
       "latestRevenueBillions": 0.4715,
       "grossMarginPercent": 40.3024,
@@ -318,7 +318,7 @@
       "shortTermDebtShare": 0.008514,
       "bookValue": 441760000.0,
       "bookValuePerShare": 3.33319,
-      "priceToBook": 9.978429,
+      "priceToBook": 10.662459,
       "retainedEarnings": 51763000.0
     },
     "balanceSheetScoringShadow": {
@@ -528,49 +528,52 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "KRMN",
-      "generatedAt": "2026-12-09T17:04:55.032685+00:00",
-      "marketDataAsOf": "2026-12-09",
+      "generatedAt": "2026-12-10T18:39:09.830138+00:00",
+      "marketDataAsOf": "2026-12-10",
       "status": "not_detected",
-      "growthSpurtScore": 9.18,
+      "growthSpurtScore": 15.44,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
-        "return21d": -0.27538132,
-        "return63d": -0.03285842,
-        "trendSlope21d": -0.015485,
-        "trendSlope63d": -0.00095087,
-        "trendAnnualizedReturn63d": -0.21307329,
+        "return21d": -0.19061715,
+        "return63d": 0.00736968,
+        "trendSlope21d": -0.00979649,
+        "trendSlope63d": -0.0007763,
+        "trendAnnualizedReturn63d": -0.17768227,
         "trendFitR2_63d": 0.0,
         "positiveWeekRatio63d": 0.5,
-        "trendResidualVolatility63d": 0.10952467,
+        "trendResidualVolatility63d": 0.1094992,
         "maxDrawdown63d": -0.36819174,
-        "downsideVolatility63d": 0.03244601,
-        "excessReturnVsSpy21d": -0.23580331,
-        "excessReturnVsSpy63d": 0.01086494,
-        "trendAcceleration": -0.01807805,
-        "largestOneDayContribution63d": 0.14950385,
+        "downsideVolatility63d": 0.03258627,
+        "excessReturnVsSpy21d": -0.13177103,
+        "excessReturnVsSpy63d": 0.08161801,
+        "trendAcceleration": -0.01325299,
+        "largestOneDayContribution63d": 0.14667375,
         "percentAboveTrendLine63d": 0.50793651
       },
       "scoreBreakdown": {
-        "directionScore": 0.0,
+        "directionScore": 2.1495,
         "consistencyScore": 7.1825,
-        "relativeStrengthScore": 36.9139,
+        "relativeStrengthScore": 65.0,
         "drawdownControlScore": 0.0,
         "confirmationScore": 0.0
       },
-      "benchmarkPercentile": 0.101147,
+      "benchmarkPercentile": 0.36827,
       "metricPercentiles": {
-        "trendSlope63d": 0.578206,
-        "trendFitR2_63d": 0.044317,
-        "excessReturnVsSpy63d": 0.624477,
-        "drawdownControlScore": 0.212982,
-        "growthSpurtScore": 0.101147
+        "trendSlope63d": 0.5839,
+        "trendFitR2_63d": 0.044956,
+        "excessReturnVsSpy63d": 0.748952,
+        "drawdownControlScore": 0.211971,
+        "growthSpurtScore": 0.36827
       },
       "reasonCodes": [
-        "TREND_WEAK_RELATIVE_TO_MARKET",
-        "TREND_TOO_VOLATILE"
+        "MARKET_RELATIVE_STRENGTH",
+        "TREND_TOO_VOLATILE",
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
       {
@@ -5596,7 +5599,7 @@
         "high": 30.975000381469727,
         "low": 29.360000610351562,
         "close": 30.549999237060547,
-        "volume": 2017300,
+        "volume": 2028800,
         "source": "yahoo-chart",
         "adjusted_close": 30.549999237060547
       },
@@ -5605,11 +5608,22 @@
         "date": "2026-12-09",
         "open": 32.0,
         "high": 35.20000076293945,
-        "low": 32.15999984741211,
-        "close": 33.2599983215332,
-        "volume": 1478154,
+        "low": 32.0,
+        "close": 34.08000183105469,
+        "volume": 3220900,
         "source": "yahoo-chart",
-        "adjusted_close": 33.2599983215332
+        "adjusted_close": 34.08000183105469
+      },
+      {
+        "ticker": "KRMN",
+        "date": "2026-12-10",
+        "open": 34.61000061035156,
+        "high": 36.525001525878906,
+        "low": 34.22999954223633,
+        "close": 35.540000915527344,
+        "volume": 2712972,
+        "source": "yahoo-chart",
+        "adjusted_close": 35.540000915527344
       }
     ],
     "dataStatus": {
@@ -5639,17 +5653,17 @@
       ],
       "scoringInputsAvailable": true,
       "scoringAvailable": true,
-      "officialSignal": "momentum-risk",
+      "officialSignal": "neutral",
       "insufficientEvidenceReason": null,
       "latestFilingDate": "2026-11-06",
-      "latestScoringDate": "2026-12-09",
+      "latestScoringDate": "2026-12-10",
       "growthSpurtAvailable": true,
       "growthSpurtStatus": "not_detected",
-      "growthSpurtScore": 9.18,
-      "growthSpurtBenchmarkPercentile": 0.101147,
-      "growthSpurtMarketDataAsOf": "2026-12-09",
-      "lastPipelineRun": "2026-12-09T17:04:55.032685+00:00",
-      "balanceSheetExperimentalSignal": "momentum-risk",
+      "growthSpurtScore": 15.44,
+      "growthSpurtBenchmarkPercentile": 0.36827,
+      "growthSpurtMarketDataAsOf": "2026-12-10",
+      "lastPipelineRun": "2026-12-10T18:39:09.830138+00:00",
+      "balanceSheetExperimentalSignal": "neutral",
       "balanceSheetWouldChangeSignal": false
     }
   }
