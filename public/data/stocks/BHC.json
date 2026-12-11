@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-10T11:46:08.708335+00:00",
+  "generatedAt": "2026-12-11T12:25:47.266773+00:00",
   "record": {
     "security": {
       "ticker": "BHC",
@@ -10,9 +10,9 @@
       "sector": "Unknown"
     },
     "derived": {
-      "latestPrice": 9.17,
-      "dailyChangePercent": 3.733,
-      "marketCapBillions": 3.432,
+      "latestPrice": 8.46,
+      "dailyChangePercent": -7.7426,
+      "marketCapBillions": 3.1663,
       "liabilitiesToAssets": 1.013381,
       "latestRevenueBillions": 10.266,
       "grossMarginPercent": null,
@@ -522,65 +522,56 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "BHC",
-      "generatedAt": "2026-12-10T11:28:24.951174+00:00",
-      "marketDataAsOf": "2026-12-09",
-      "status": "detected",
-      "growthSpurtScore": 83.57,
+      "generatedAt": "2026-12-11T12:10:46.468438+00:00",
+      "marketDataAsOf": "2026-12-10",
+      "status": "not_detected",
+      "growthSpurtScore": 54.0,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
-        "return21d": 0.09166673,
-        "return63d": 0.51070837,
-        "trendSlope21d": 0.00431743,
-        "trendSlope63d": 0.0087454,
-        "trendAnnualizedReturn63d": 8.05973635,
-        "trendFitR2_63d": 0.87652567,
-        "positiveWeekRatio63d": 0.75,
-        "trendResidualVolatility63d": 0.06353898,
+        "return21d": 0.02050664,
+        "return63d": 0.44368598,
+        "trendSlope21d": 0.00404535,
+        "trendSlope63d": 0.00873413,
+        "trendAnnualizedReturn63d": 8.03404868,
+        "trendFitR2_63d": 0.87674937,
+        "positiveWeekRatio63d": 0.83333333,
+        "trendResidualVolatility63d": 0.06371025,
         "maxDrawdown63d": -0.10662175,
-        "downsideVolatility63d": 0.01753206,
-        "excessReturnVsSpy21d": 0.12878692,
-        "excessReturnVsSpy63d": 0.55198452,
-        "trendAcceleration": -0.00232145,
-        "largestOneDayContribution63d": 0.19156429,
+        "downsideVolatility63d": 0.0208573,
+        "excessReturnVsSpy21d": 0.08240656,
+        "excessReturnVsSpy63d": 0.52093813,
+        "trendAcceleration": -0.00305257,
+        "largestOneDayContribution63d": 0.18335783,
         "percentAboveTrendLine63d": 0.50793651
       },
       "scoreBreakdown": {
-        "directionScore": 100.0,
-        "consistencyScore": 63.6111,
+        "directionScore": 93.6711,
+        "consistencyScore": 67.8968,
         "relativeStrengthScore": 100.0,
         "drawdownControlScore": 64.4594,
-        "confirmationScore": 80.0
+        "confirmationScore": 67.3422
       },
-      "benchmarkPercentile": 0.975431,
+      "benchmarkPercentile": 0.844369,
       "metricPercentiles": {
-        "trendSlope63d": 0.990068,
-        "trendFitR2_63d": 0.892838,
-        "excessReturnVsSpy63d": 0.978523,
-        "drawdownControlScore": 0.796654,
-        "growthSpurtScore": 0.975431
+        "trendSlope63d": 0.990094,
+        "trendFitR2_63d": 0.892596,
+        "excessReturnVsSpy63d": 0.973354,
+        "drawdownControlScore": 0.807091,
+        "growthSpurtScore": 0.844369
       },
       "reasonCodes": [
-        "GROWTH_SPURT_DETECTED",
         "TREND_SLOPE_STRONG",
         "TREND_CONSISTENCY_STRONG",
         "MARKET_RELATIVE_STRENGTH",
-        "RECENT_TREND_CONFIRMED"
+        "RECENT_TREND_CONFIRMED",
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
-      {
-        "ticker": "BHC",
-        "date": "2021-12-10",
-        "open": 24.90999984741211,
-        "high": 24.940000534057617,
-        "low": 24.190000534057617,
-        "close": 24.3799991607666,
-        "volume": 1466800,
-        "source": "yahoo-chart",
-        "adjusted_close": 24.3799991607666
-      },
       {
         "ticker": "BHC",
         "date": "2021-12-13",
@@ -14363,6 +14354,17 @@
         "volume": 3682500,
         "source": "yahoo-chart",
         "adjusted_close": 9.170000076293945
+      },
+      {
+        "ticker": "BHC",
+        "date": "2026-12-10",
+        "open": 9.149999618530273,
+        "high": 9.199999809265137,
+        "low": 8.449999809265137,
+        "close": 8.460000038146973,
+        "volume": 3682700,
+        "source": "yahoo-chart",
+        "adjusted_close": 8.460000038146973
       }
     ],
     "dataStatus": {
@@ -14402,13 +14404,13 @@
       "officialSignal": "value-trap-risk",
       "insufficientEvidenceReason": "Insufficient scoring inputs",
       "latestFilingDate": "2026-10-29",
-      "latestScoringDate": "2026-12-09",
+      "latestScoringDate": "2026-12-10",
       "growthSpurtAvailable": true,
-      "growthSpurtStatus": "detected",
-      "growthSpurtScore": 83.57,
-      "growthSpurtBenchmarkPercentile": 0.975431,
-      "growthSpurtMarketDataAsOf": "2026-12-09",
-      "lastPipelineRun": "2026-12-10T11:28:24.951174+00:00",
+      "growthSpurtStatus": "not_detected",
+      "growthSpurtScore": 54.0,
+      "growthSpurtBenchmarkPercentile": 0.844369,
+      "growthSpurtMarketDataAsOf": "2026-12-10",
+      "lastPipelineRun": "2026-12-11T12:10:46.468438+00:00",
       "balanceSheetExperimentalSignal": "value-trap-risk",
       "balanceSheetWouldChangeSignal": false
     }
