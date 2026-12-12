@@ -2,8 +2,8 @@
   "schemaVersion": "1.0.0",
   "ticker": "EEIQ",
   "companyName": "EpicQuest Education Group International Ltd",
-  "generatedAt": "2026-12-12T01:08:44.809992+00:00",
-  "marketDataAsOf": "2026-12-10",
+  "generatedAt": "2026-12-12T12:49:42.408344+00:00",
+  "marketDataAsOf": "2026-12-11",
   "currentPrice": 3.065,
   "analystTarget": {
     "ticker": "EEIQ",
@@ -20,7 +20,7 @@
     "targetHorizonLabel": null,
     "provider": "unsupported",
     "sourceAsOf": null,
-    "collectedAt": "2026-12-12T01:08:44.809992+00:00",
+    "collectedAt": "2026-12-12T12:49:42.408344+00:00",
     "status": "unsupported",
     "warnings": [
       "Current project artifacts do not include analyst consensus target fields from a contracted market-data provider."
@@ -44,16 +44,16 @@
   },
   "conservativeScenario": {
     "methodology": "valuesignal_conservative_historical_scenario_v1",
-    "generatedAt": "2026-12-12T01:08:44.809992+00:00",
-    "marketDataAsOf": "2026-12-10",
+    "generatedAt": "2026-12-12T12:49:42.408344+00:00",
+    "marketDataAsOf": "2026-12-11",
     "currentPrice": 3.065,
     "horizon30Day": {
-      "returnEstimate": -0.07040098,
+      "returnEstimate": -0.07352568,
       "lowerReturn": -0.08,
-      "upperReturn": 0.06634142,
-      "estimatedPrice": 2.8492,
+      "upperReturn": 0.08,
+      "estimatedPrice": 2.8396,
       "lowerEstimatedPrice": 2.8198,
-      "upperEstimatedPrice": 3.2683,
+      "upperEstimatedPrice": 3.3102,
       "sampleCount": 104,
       "status": "available",
       "usableObservationCount": 104,
@@ -61,12 +61,12 @@
       "unavailableReason": null
     },
     "horizon90Day": {
-      "returnEstimate": -0.14436648,
+      "returnEstimate": -0.15,
       "lowerReturn": -0.15,
-      "upperReturn": -0.00458995,
-      "estimatedPrice": 2.6225,
+      "upperReturn": 0.04740572,
+      "estimatedPrice": 2.6053,
       "lowerEstimatedPrice": 2.6053,
-      "upperEstimatedPrice": 3.0509,
+      "upperEstimatedPrice": 3.2103,
       "sampleCount": 96,
       "status": "available",
       "usableObservationCount": 96,
@@ -78,7 +78,9 @@
     "warnings": [
       "Scaled-fast scenario uses 5-session sampling because the current scaled price checkpoint contains shorter price history.",
       "30-day scenario: lower return clipped to +/-8%",
-      "90-day scenario: lower return clipped to +/-15%"
+      "30-day scenario: upper return clipped to +/-8%",
+      "90-day scenario: lower return clipped to +/-15%",
+      "90-day scenario: base return clipped to +/-15%"
     ]
   },
   "displayProjectionSource": "conservative_historical_scenario",

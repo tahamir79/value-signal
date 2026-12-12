@@ -2,8 +2,8 @@
   "schemaVersion": "1.0.0",
   "ticker": "ASUR",
   "companyName": "ASURE SOFTWARE INC",
-  "generatedAt": "2026-12-12T01:08:44.809992+00:00",
-  "marketDataAsOf": "2026-12-10",
+  "generatedAt": "2026-12-12T12:49:42.408344+00:00",
+  "marketDataAsOf": "2026-12-11",
   "currentPrice": 11.28,
   "analystTarget": {
     "ticker": "ASUR",
@@ -20,7 +20,7 @@
     "targetHorizonLabel": null,
     "provider": "unsupported",
     "sourceAsOf": null,
-    "collectedAt": "2026-12-12T01:08:44.809992+00:00",
+    "collectedAt": "2026-12-12T12:49:42.408344+00:00",
     "status": "unsupported",
     "warnings": [
       "Current project artifacts do not include analyst consensus target fields from a contracted market-data provider."
@@ -44,16 +44,16 @@
   },
   "conservativeScenario": {
     "methodology": "valuesignal_conservative_historical_scenario_v1",
-    "generatedAt": "2026-12-12T01:08:44.809992+00:00",
-    "marketDataAsOf": "2026-12-10",
+    "generatedAt": "2026-12-12T12:49:42.408344+00:00",
+    "marketDataAsOf": "2026-12-11",
     "currentPrice": 11.28,
     "horizon30Day": {
-      "returnEstimate": 0.00810054,
-      "lowerReturn": -0.06203063,
-      "upperReturn": 0.07113023,
-      "estimatedPrice": 11.3714,
-      "lowerEstimatedPrice": 10.5803,
-      "upperEstimatedPrice": 12.0823,
+      "returnEstimate": -0.0092194,
+      "lowerReturn": -0.08,
+      "upperReturn": 0.07904949,
+      "estimatedPrice": 11.176,
+      "lowerEstimatedPrice": 10.3776,
+      "upperEstimatedPrice": 12.1717,
       "sampleCount": 104,
       "status": "available",
       "usableObservationCount": 104,
@@ -61,12 +61,12 @@
       "unavailableReason": null
     },
     "horizon90Day": {
-      "returnEstimate": -0.01547212,
-      "lowerReturn": -0.10150326,
-      "upperReturn": 0.12802037,
-      "estimatedPrice": 11.1055,
-      "lowerEstimatedPrice": 10.135,
-      "upperEstimatedPrice": 12.7241,
+      "returnEstimate": -0.02109613,
+      "lowerReturn": -0.12503922,
+      "upperReturn": 0.12022499,
+      "estimatedPrice": 11.042,
+      "lowerEstimatedPrice": 9.8696,
+      "upperEstimatedPrice": 12.6361,
       "sampleCount": 96,
       "status": "available",
       "usableObservationCount": 96,
@@ -76,7 +76,8 @@
     "status": "available",
     "sampleStepSessions": 5,
     "warnings": [
-      "Scaled-fast scenario uses 5-session sampling because the current scaled price checkpoint contains shorter price history."
+      "Scaled-fast scenario uses 5-session sampling because the current scaled price checkpoint contains shorter price history.",
+      "30-day scenario: lower return clipped to +/-8%"
     ]
   },
   "displayProjectionSource": "conservative_historical_scenario",

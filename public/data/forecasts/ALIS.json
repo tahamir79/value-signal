@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "ticker": "ALIS",
   "companyName": "Calisa Acquisition Corp",
-  "generatedAt": "2026-12-12T01:08:44.809992+00:00",
+  "generatedAt": "2026-12-12T12:49:42.408344+00:00",
   "marketDataAsOf": "2026-12-10",
   "currentPrice": 5.2,
   "analystTarget": {
@@ -20,7 +20,7 @@
     "targetHorizonLabel": null,
     "provider": "unsupported",
     "sourceAsOf": null,
-    "collectedAt": "2026-12-12T01:08:44.809992+00:00",
+    "collectedAt": "2026-12-12T12:49:42.408344+00:00",
     "status": "unsupported",
     "warnings": [
       "Current project artifacts do not include analyst consensus target fields from a contracted market-data provider."
@@ -44,43 +44,45 @@
   },
   "conservativeScenario": {
     "methodology": "valuesignal_conservative_historical_scenario_v1",
-    "generatedAt": "2026-12-12T01:08:44.809992+00:00",
+    "generatedAt": "2026-12-12T12:49:42.408344+00:00",
     "marketDataAsOf": "2026-12-10",
     "currentPrice": 5.2,
     "horizon30Day": {
-      "returnEstimate": 0.00264005,
-      "lowerReturn": 0.0,
-      "upperReturn": 0.00694441,
-      "estimatedPrice": 5.2137,
-      "lowerEstimatedPrice": 5.2,
-      "upperEstimatedPrice": 5.2361,
-      "sampleCount": 49,
-      "status": "available",
-      "usableObservationCount": 49,
+      "returnEstimate": null,
+      "lowerReturn": null,
+      "upperReturn": null,
+      "estimatedPrice": null,
+      "lowerEstimatedPrice": null,
+      "upperEstimatedPrice": null,
+      "sampleCount": 0,
+      "status": "insufficient_data",
+      "usableObservationCount": 0,
       "requiredObservationCount": 24,
-      "unavailableReason": null
+      "unavailableReason": "Not enough 30-day history: 0 of 24 required observations."
     },
     "horizon90Day": {
-      "returnEstimate": 0.00696311,
-      "lowerReturn": 0.00402414,
-      "upperReturn": 0.01390272,
-      "estimatedPrice": 5.2362,
-      "lowerEstimatedPrice": 5.2209,
-      "upperEstimatedPrice": 5.2723,
-      "sampleCount": 41,
-      "status": "available",
-      "usableObservationCount": 41,
+      "returnEstimate": null,
+      "lowerReturn": null,
+      "upperReturn": null,
+      "estimatedPrice": null,
+      "lowerEstimatedPrice": null,
+      "upperEstimatedPrice": null,
+      "sampleCount": 0,
+      "status": "insufficient_data",
+      "usableObservationCount": 0,
       "requiredObservationCount": 12,
-      "unavailableReason": null
+      "unavailableReason": "Not enough 90-day history: 0 of 12 required observations."
     },
-    "status": "available",
+    "status": "insufficient_data",
     "sampleStepSessions": 5,
     "warnings": [
-      "Scaled-fast scenario uses 5-session sampling because the current scaled price checkpoint contains shorter price history."
+      "Scaled-fast scenario uses 5-session sampling because the current scaled price checkpoint contains shorter price history.",
+      "Not enough 30-day history: 0 of 24 required observations.",
+      "Not enough 90-day history: 0 of 12 required observations."
     ]
   },
-  "displayProjectionSource": "conservative_historical_scenario",
-  "displayProjectionReason": "Selected forecast model is a baseline benchmark; displaying the conservative historical scenario.",
+  "displayProjectionSource": "unavailable",
+  "displayProjectionReason": "Scaled-fast scenario uses 5-session sampling because the current scaled price checkpoint contains shorter price history.",
   "model30Day": {
     "name": "zero-return baseline",
     "version": "1.0.0",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-11T12:25:47.266773+00:00",
+  "generatedAt": "2026-12-12T12:48:14.013864+00:00",
   "record": {
     "security": {
       "ticker": "CHYM",
@@ -10,8 +10,8 @@
       "sector": "Unknown"
     },
     "derived": {
-      "latestPrice": 33.43,
-      "dailyChangePercent": -9.0093,
+      "latestPrice": 33.84,
+      "dailyChangePercent": 1.2264,
       "marketCapBillions": null,
       "liabilitiesToAssets": 0.301378,
       "latestRevenueBillions": 2.1868,
@@ -493,52 +493,54 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "CHYM",
-      "generatedAt": "2026-12-11T12:10:46.468438+00:00",
-      "marketDataAsOf": "2026-12-10",
-      "status": "emerging",
-      "growthSpurtScore": 58.8,
+      "generatedAt": "2026-12-12T12:27:27.262657+00:00",
+      "marketDataAsOf": "2026-12-11",
+      "status": "not_detected",
+      "growthSpurtScore": 54.0,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
-        "return21d": 0.02735093,
-        "return63d": 0.01303031,
-        "trendSlope21d": 0.0058414,
-        "trendSlope63d": 0.00422958,
-        "trendAnnualizedReturn63d": 1.90331662,
-        "trendFitR2_63d": 0.44999971,
-        "positiveWeekRatio63d": 0.5,
-        "trendResidualVolatility63d": 0.06584565,
-        "maxDrawdown63d": -0.22107748,
-        "downsideVolatility63d": 0.02389604,
-        "excessReturnVsSpy21d": 0.08925085,
-        "excessReturnVsSpy63d": 0.09028246,
-        "trendAcceleration": 0.00442662,
-        "largestOneDayContribution63d": 0.06652823,
-        "percentAboveTrendLine63d": 0.49206349
+        "return21d": 0.02297456,
+        "return63d": -0.00382694,
+        "trendSlope21d": 0.00598015,
+        "trendSlope63d": 0.00433009,
+        "trendAnnualizedReturn63d": 1.97779443,
+        "trendFitR2_63d": 0.55558281,
+        "positiveWeekRatio63d": 0.58333333,
+        "trendResidualVolatility63d": 0.05912847,
+        "maxDrawdown63d": -0.21273435,
+        "downsideVolatility63d": 0.02419222,
+        "excessReturnVsSpy21d": 0.09472936,
+        "excessReturnVsSpy63d": 0.06693143,
+        "trendAcceleration": 0.00369675,
+        "largestOneDayContribution63d": 0.06644644,
+        "percentAboveTrendLine63d": 0.50793651
       },
       "scoreBreakdown": {
-        "directionScore": 67.0345,
-        "consistencyScore": 20.3889,
-        "relativeStrengthScore": 100.0,
-        "drawdownControlScore": 26.3075,
-        "confirmationScore": 96.4679
+        "directionScore": 60.3164,
+        "consistencyScore": 35.7162,
+        "relativeStrengthScore": 94.6909,
+        "drawdownControlScore": 29.0886,
+        "confirmationScore": 90.6327
       },
-      "benchmarkPercentile": 0.896246,
+      "benchmarkPercentile": 0.836719,
       "metricPercentiles": {
-        "trendSlope63d": 0.933785,
-        "trendFitR2_63d": 0.389468,
-        "excessReturnVsSpy63d": 0.761755,
-        "drawdownControlScore": 0.541189,
-        "growthSpurtScore": 0.896246
+        "trendSlope63d": 0.936979,
+        "trendFitR2_63d": 0.466146,
+        "excessReturnVsSpy63d": 0.698852,
+        "drawdownControlScore": 0.551042,
+        "growthSpurtScore": 0.836719
       },
       "reasonCodes": [
-        "GROWTH_SPURT_EMERGING",
         "TREND_SLOPE_STRONG",
         "MARKET_RELATIVE_STRENGTH",
         "RECENT_TREND_CONFIRMED",
-        "TREND_TOO_VOLATILE"
+        "TREND_TOO_VOLATILE",
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
       {
@@ -4684,9 +4686,20 @@
         "high": 36.584999084472656,
         "low": 33.08000183105469,
         "close": 33.43000030517578,
-        "volume": 10731200,
+        "volume": 10745900,
         "source": "yahoo-chart",
         "adjusted_close": 33.43000030517578
+      },
+      {
+        "ticker": "CHYM",
+        "date": "2026-12-11",
+        "open": 33.43000030517578,
+        "high": 34.7599983215332,
+        "low": 33.20500183105469,
+        "close": 33.84000015258789,
+        "volume": 6203300,
+        "source": "yahoo-chart",
+        "adjusted_close": 33.84000015258789
       }
     ],
     "dataStatus": {
@@ -4724,13 +4737,13 @@
       "officialSignal": "neutral",
       "insufficientEvidenceReason": null,
       "latestFilingDate": "2026-11-05",
-      "latestScoringDate": "2026-12-10",
+      "latestScoringDate": "2026-12-11",
       "growthSpurtAvailable": true,
-      "growthSpurtStatus": "emerging",
-      "growthSpurtScore": 58.8,
-      "growthSpurtBenchmarkPercentile": 0.896246,
-      "growthSpurtMarketDataAsOf": "2026-12-10",
-      "lastPipelineRun": "2026-12-11T12:10:46.468438+00:00",
+      "growthSpurtStatus": "not_detected",
+      "growthSpurtScore": 54.0,
+      "growthSpurtBenchmarkPercentile": 0.836719,
+      "growthSpurtMarketDataAsOf": "2026-12-11",
+      "lastPipelineRun": "2026-12-12T12:27:27.262657+00:00",
       "balanceSheetExperimentalSignal": "neutral",
       "balanceSheetWouldChangeSignal": false
     }

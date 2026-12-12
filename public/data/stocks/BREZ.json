@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-11T12:25:47.266773+00:00",
+  "generatedAt": "2026-12-12T12:48:14.013864+00:00",
   "record": {
     "security": {
       "ticker": "BREZ",
@@ -10,9 +10,9 @@
       "sector": "Unknown"
     },
     "derived": {
-      "latestPrice": 10.15,
-      "dailyChangePercent": 0.0,
-      "marketCapBillions": 0.2004,
+      "latestPrice": 10.16,
+      "dailyChangePercent": 0.0985,
+      "marketCapBillions": 0.2005,
       "liabilitiesToAssets": 0.001269,
       "latestRevenueBillions": null,
       "grossMarginPercent": null,
@@ -203,7 +203,7 @@
       "shortTermDebtShare": null,
       "bookValue": 343773.0,
       "bookValuePerShare": 0.017416,
-      "priceToBook": 582.797428,
+      "priceToBook": 583.371626,
       "retainedEarnings": 133576.0
     },
     "balanceSheetScoringShadow": {
@@ -428,52 +428,53 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "BREZ",
-      "generatedAt": "2026-12-11T12:10:46.468438+00:00",
-      "marketDataAsOf": "2026-12-10",
-      "status": "emerging",
-      "growthSpurtScore": 60.45,
+      "generatedAt": "2026-12-12T12:27:27.262657+00:00",
+      "marketDataAsOf": "2026-12-11",
+      "status": "not_detected",
+      "growthSpurtScore": 54.0,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
-        "return21d": 0.00594643,
-        "return63d": 0.01297397,
+        "return21d": 0.00693753,
+        "return63d": 0.01397199,
         "trendSlope21d": 0.00021959,
-        "trendSlope63d": 0.00020824,
-        "trendAnnualizedReturn63d": 0.05387666,
-        "trendFitR2_63d": 0.74065905,
-        "positiveWeekRatio63d": 0.66666667,
-        "trendResidualVolatility63d": 0.00197485,
+        "trendSlope63d": 0.0002128,
+        "trendAnnualizedReturn63d": 0.05508909,
+        "trendFitR2_63d": 0.73738411,
+        "positiveWeekRatio63d": 0.5,
+        "trendResidualVolatility63d": 0.0019932,
         "maxDrawdown63d": -0.00887575,
         "downsideVolatility63d": 0.0029514,
-        "excessReturnVsSpy21d": 0.06784634,
-        "excessReturnVsSpy63d": 0.09022612,
-        "trendAcceleration": 4.374e-05,
-        "largestOneDayContribution63d": 0.1334984,
+        "excessReturnVsSpy21d": 0.07869234,
+        "excessReturnVsSpy63d": 0.08473036,
+        "trendAcceleration": 3.904e-05,
+        "largestOneDayContribution63d": 0.14205492,
         "percentAboveTrendLine63d": 0.50793651
       },
       "scoreBreakdown": {
-        "directionScore": 14.6754,
-        "consistencyScore": 75.0963,
+        "directionScore": 15.7831,
+        "consistencyScore": 60.5746,
         "relativeStrengthScore": 100.0,
         "drawdownControlScore": 97.0414,
-        "confirmationScore": 27.1496
+        "confirmationScore": 28.424
       },
-      "benchmarkPercentile": 0.903545,
+      "benchmarkPercentile": 0.836719,
       "metricPercentiles": {
-        "trendSlope63d": 0.709072,
-        "trendFitR2_63d": 0.685089,
-        "excessReturnVsSpy63d": 0.760711,
-        "drawdownControlScore": 0.969239,
-        "growthSpurtScore": 0.903545
+        "trendSlope63d": 0.708333,
+        "trendFitR2_63d": 0.674479,
+        "excessReturnVsSpy63d": 0.762004,
+        "drawdownControlScore": 0.96875,
+        "growthSpurtScore": 0.836719
       },
       "reasonCodes": [
-        "GROWTH_SPURT_EMERGING",
-        "TREND_CONSISTENCY_STRONG",
         "MARKET_RELATIVE_STRENGTH",
         "LOW_TREND_DRAWDOWN",
-        "RECENT_TREND_CONFIRMED"
+        "RECENT_TREND_CONFIRMED",
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
       {
@@ -1872,6 +1873,17 @@
         "volume": 6000,
         "source": "yahoo-chart",
         "adjusted_close": 10.149999618530273
+      },
+      {
+        "ticker": "BREZ",
+        "date": "2026-12-11",
+        "open": 10.15999984741211,
+        "high": 10.15999984741211,
+        "low": 10.15999984741211,
+        "close": 10.15999984741211,
+        "volume": 43700,
+        "source": "yahoo-chart",
+        "adjusted_close": 10.15999984741211
       }
     ],
     "dataStatus": {
@@ -1911,13 +1923,13 @@
       "officialSignal": "insufficient-evidence",
       "insufficientEvidenceReason": "Insufficient scoring inputs",
       "latestFilingDate": "2026-10-16",
-      "latestScoringDate": "2026-12-10",
+      "latestScoringDate": "2026-12-11",
       "growthSpurtAvailable": true,
-      "growthSpurtStatus": "emerging",
-      "growthSpurtScore": 60.45,
-      "growthSpurtBenchmarkPercentile": 0.903545,
-      "growthSpurtMarketDataAsOf": "2026-12-10",
-      "lastPipelineRun": "2026-12-11T12:10:46.468438+00:00",
+      "growthSpurtStatus": "not_detected",
+      "growthSpurtScore": 54.0,
+      "growthSpurtBenchmarkPercentile": 0.836719,
+      "growthSpurtMarketDataAsOf": "2026-12-11",
+      "lastPipelineRun": "2026-12-12T12:27:27.262657+00:00",
       "balanceSheetExperimentalSignal": "neutral",
       "balanceSheetWouldChangeSignal": false
     }
