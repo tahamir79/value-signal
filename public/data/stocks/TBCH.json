@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-11T01:00:09.541794+00:00",
+  "generatedAt": "2026-12-12T01:07:34.271962+00:00",
   "record": {
     "security": {
       "ticker": "TBCH",
@@ -10,9 +10,9 @@
       "sector": "Unknown"
     },
     "derived": {
-      "latestPrice": 14.72,
-      "dailyChangePercent": -4.3535,
-      "marketCapBillions": 0.2641,
+      "latestPrice": 14.64,
+      "dailyChangePercent": -0.5435,
+      "marketCapBillions": 0.2626,
       "liabilitiesToAssets": 0.657008,
       "latestRevenueBillions": 0.3199,
       "grossMarginPercent": 37.286,
@@ -318,7 +318,7 @@
       "shortTermDebtShare": 0.053183,
       "bookValue": 86353000.0,
       "bookValuePerShare": 4.813361,
-      "priceToBook": 3.058154,
+      "priceToBook": 3.041534,
       "retainedEarnings": -120494000.0
     },
     "balanceSheetScoringShadow": {
@@ -528,50 +528,53 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "TBCH",
-      "generatedAt": "2026-12-11T00:34:10.794269+00:00",
-      "marketDataAsOf": "2026-12-10",
+      "generatedAt": "2026-12-12T00:45:14.988287+00:00",
+      "marketDataAsOf": "2026-12-11",
       "status": "not_detected",
-      "growthSpurtScore": 53.46,
+      "growthSpurtScore": 52.42,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
-        "return21d": -0.11325302,
-        "return63d": 0.14910225,
-        "trendSlope21d": -0.00315866,
-        "trendSlope63d": 0.00453857,
-        "trendAnnualizedReturn63d": 2.13841786,
-        "trendFitR2_63d": 0.61923098,
+        "return21d": -0.12492524,
+        "return63d": 0.18446608,
+        "trendSlope21d": -0.00352194,
+        "trendSlope63d": 0.00408956,
+        "trendAnnualizedReturn63d": 1.8026576,
+        "trendFitR2_63d": 0.57257071,
         "positiveWeekRatio63d": 0.58333333,
-        "trendResidualVolatility63d": 0.06733412,
-        "maxDrawdown63d": -0.1716376,
-        "downsideVolatility63d": 0.02133395,
-        "excessReturnVsSpy21d": -0.0513531,
-        "excessReturnVsSpy63d": 0.22635439,
-        "trendAcceleration": -0.01157391,
-        "largestOneDayContribution63d": 0.07398073,
+        "trendResidualVolatility63d": 0.07054217,
+        "maxDrawdown63d": -0.17613956,
+        "downsideVolatility63d": 0.02123397,
+        "excessReturnVsSpy21d": -0.05317043,
+        "excessReturnVsSpy63d": 0.25522444,
+        "trendAcceleration": -0.01189215,
+        "largestOneDayContribution63d": 0.07449887,
         "percentAboveTrendLine63d": 0.50793651
       },
       "scoreBreakdown": {
         "directionScore": 80.0,
-        "consistencyScore": 40.1716,
+        "consistencyScore": 36.9053,
         "relativeStrengthScore": 65.0,
-        "drawdownControlScore": 42.7875,
+        "drawdownControlScore": 41.2868,
         "confirmationScore": 0.0
       },
-      "benchmarkPercentile": 0.793121,
+      "benchmarkPercentile": 0.779927,
       "metricPercentiles": {
-        "trendSlope63d": 0.931735,
-        "trendFitR2_63d": 0.554455,
-        "excessReturnVsSpy63d": 0.879707,
-        "drawdownControlScore": 0.644607,
-        "growthSpurtScore": 0.793121
+        "trendSlope63d": 0.914271,
+        "trendFitR2_63d": 0.50758,
+        "excessReturnVsSpy63d": 0.897692,
+        "drawdownControlScore": 0.638265,
+        "growthSpurtScore": 0.779927
       },
       "reasonCodes": [
         "TREND_SLOPE_STRONG",
         "MARKET_RELATIVE_STRENGTH",
-        "TREND_TOO_VOLATILE"
+        "TREND_TOO_VOLATILE",
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
       {
@@ -14364,9 +14367,20 @@
         "high": 15.399999618530273,
         "low": 14.600000381469727,
         "close": 14.720000267028809,
-        "volume": 472155,
+        "volume": 472200,
         "source": "yahoo-chart",
         "adjusted_close": 14.720000267028809
+      },
+      {
+        "ticker": "TBCH",
+        "date": "2026-12-11",
+        "open": 14.819999694824219,
+        "high": 15.079999923706055,
+        "low": 14.555000305175781,
+        "close": 14.640000343322754,
+        "volume": 259821,
+        "source": "yahoo-chart",
+        "adjusted_close": 14.640000343322754
       }
     ],
     "dataStatus": {
@@ -14397,13 +14411,13 @@
       "officialSignal": "neutral",
       "insufficientEvidenceReason": null,
       "latestFilingDate": "2026-11-05",
-      "latestScoringDate": "2026-12-10",
+      "latestScoringDate": "2026-12-11",
       "growthSpurtAvailable": true,
       "growthSpurtStatus": "not_detected",
-      "growthSpurtScore": 53.46,
-      "growthSpurtBenchmarkPercentile": 0.793121,
-      "growthSpurtMarketDataAsOf": "2026-12-10",
-      "lastPipelineRun": "2026-12-11T00:34:10.794269+00:00",
+      "growthSpurtScore": 52.42,
+      "growthSpurtBenchmarkPercentile": 0.779927,
+      "growthSpurtMarketDataAsOf": "2026-12-11",
+      "lastPipelineRun": "2026-12-12T00:45:14.988287+00:00",
       "balanceSheetExperimentalSignal": "neutral",
       "balanceSheetWouldChangeSignal": false
     }

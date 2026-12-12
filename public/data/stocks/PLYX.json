@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-11T01:00:09.541794+00:00",
+  "generatedAt": "2026-12-12T01:07:34.271962+00:00",
   "record": {
     "security": {
       "ticker": "PLYX",
@@ -10,9 +10,9 @@
       "sector": "Unknown"
     },
     "derived": {
-      "latestPrice": 1.6,
-      "dailyChangePercent": -12.5683,
-      "marketCapBillions": 0.0798,
+      "latestPrice": 2.06,
+      "dailyChangePercent": 28.75,
+      "marketCapBillions": 0.1027,
       "liabilitiesToAssets": 0.116028,
       "latestRevenueBillions": null,
       "grossMarginPercent": null,
@@ -214,7 +214,7 @@
       "shortTermDebtShare": null,
       "bookValue": 7611000.0,
       "bookValuePerShare": 0.15269,
-      "priceToBook": 10.478727,
+      "priceToBook": 13.49136,
       "retainedEarnings": -106887000.0
     },
     "balanceSheetScoringShadow": {
@@ -435,49 +435,52 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "PLYX",
-      "generatedAt": "2026-12-11T00:34:10.794269+00:00",
-      "marketDataAsOf": "2026-12-10",
+      "generatedAt": "2026-12-12T00:45:14.988287+00:00",
+      "marketDataAsOf": "2026-12-11",
       "status": "not_detected",
-      "growthSpurtScore": 7.77,
+      "growthSpurtScore": 39.95,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
-        "return21d": -0.14438502,
-        "return63d": -0.20398008,
-        "trendSlope21d": -0.01662406,
-        "trendSlope63d": -0.00632945,
-        "trendAnnualizedReturn63d": -0.7970956,
-        "trendFitR2_63d": 0.65268403,
+        "return21d": 0.0564102,
+        "return63d": 0.01980196,
+        "trendSlope21d": -0.00425087,
+        "trendSlope63d": -0.00624238,
+        "trendAnnualizedReturn63d": -0.7925948,
+        "trendFitR2_63d": 0.58866752,
         "positiveWeekRatio63d": 0.33333333,
-        "trendResidualVolatility63d": 0.09573083,
+        "trendResidualVolatility63d": 0.10472106,
         "maxDrawdown63d": -0.455814,
         "downsideVolatility63d": 0.03275904,
-        "excessReturnVsSpy21d": -0.0824851,
-        "excessReturnVsSpy63d": -0.12672794,
-        "trendAcceleration": -0.01181022,
-        "largestOneDayContribution63d": 0.05880503,
+        "excessReturnVsSpy21d": 0.12816501,
+        "excessReturnVsSpy63d": 0.09056033,
+        "trendAcceleration": 0.00056297,
+        "largestOneDayContribution63d": 0.11542768,
         "percentAboveTrendLine63d": 0.50793651
       },
       "scoreBreakdown": {
-        "directionScore": 0.0,
-        "consistencyScore": 31.0847,
-        "relativeStrengthScore": 0.0,
+        "directionScore": 25.7756,
+        "consistencyScore": 26.6036,
+        "relativeStrengthScore": 100.0,
         "drawdownControlScore": 0.0,
-        "confirmationScore": 0.0
+        "confirmationScore": 55.6297
       },
-      "benchmarkPercentile": 0.078166,
+      "benchmarkPercentile": 0.667277,
       "metricPercentiles": {
-        "trendSlope63d": 0.2642,
-        "trendFitR2_63d": 0.583637,
-        "excessReturnVsSpy63d": 0.378138,
-        "drawdownControlScore": 0.211569,
-        "growthSpurtScore": 0.078166
+        "trendSlope63d": 0.26712,
+        "trendFitR2_63d": 0.524307,
+        "excessReturnVsSpy63d": 0.74554,
+        "drawdownControlScore": 0.211448,
+        "growthSpurtScore": 0.667277
       },
       "reasonCodes": [
-        "TREND_WEAK_RELATIVE_TO_MARKET",
-        "TREND_TOO_VOLATILE"
+        "MARKET_RELATIVE_STRENGTH",
+        "TREND_TOO_VOLATILE",
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
       {
@@ -2859,13 +2862,24 @@
       {
         "ticker": "PLYX",
         "date": "2026-12-10",
-        "open": 1.75,
+        "open": 1.7899999618530273,
         "high": 1.9600000381469727,
         "low": 1.590000033378601,
         "close": 1.600000023841858,
-        "volume": 83114,
+        "volume": 83100,
         "source": "yahoo-chart",
         "adjusted_close": 1.600000023841858
+      },
+      {
+        "ticker": "PLYX",
+        "date": "2026-12-11",
+        "open": 1.6349999904632568,
+        "high": 2.094099998474121,
+        "low": 1.6349999904632568,
+        "close": 2.059999942779541,
+        "volume": 150760,
+        "source": "yahoo-chart",
+        "adjusted_close": 2.059999942779541
       }
     ],
     "dataStatus": {
@@ -2903,13 +2917,13 @@
       "officialSignal": "insufficient-evidence",
       "insufficientEvidenceReason": "Insufficient scoring inputs",
       "latestFilingDate": "2026-11-12",
-      "latestScoringDate": "2026-12-10",
+      "latestScoringDate": "2026-12-11",
       "growthSpurtAvailable": true,
       "growthSpurtStatus": "not_detected",
-      "growthSpurtScore": 7.77,
-      "growthSpurtBenchmarkPercentile": 0.078166,
-      "growthSpurtMarketDataAsOf": "2026-12-10",
-      "lastPipelineRun": "2026-12-11T00:34:10.794269+00:00",
+      "growthSpurtScore": 39.95,
+      "growthSpurtBenchmarkPercentile": 0.667277,
+      "growthSpurtMarketDataAsOf": "2026-12-11",
+      "lastPipelineRun": "2026-12-12T00:45:14.988287+00:00",
       "balanceSheetExperimentalSignal": "neutral",
       "balanceSheetWouldChangeSignal": false
     }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-11T01:00:09.541794+00:00",
+  "generatedAt": "2026-12-12T01:07:34.271962+00:00",
   "record": {
     "security": {
       "ticker": "PFLA",
@@ -10,9 +10,9 @@
       "sector": "Unknown"
     },
     "derived": {
-      "latestPrice": 24.12,
-      "dailyChangePercent": -0.7407,
-      "marketCapBillions": 2.3931,
+      "latestPrice": 24.6,
+      "dailyChangePercent": 1.99,
+      "marketCapBillions": 2.4408,
       "liabilitiesToAssets": 0.606301,
       "latestRevenueBillions": null,
       "grossMarginPercent": null,
@@ -181,7 +181,7 @@
       "shortTermDebtShare": null,
       "bookValue": 1007288000.0,
       "bookValuePerShare": 10.152281,
-      "priceToBook": 2.375821,
+      "priceToBook": 2.423101,
       "retainedEarnings": -210915000.0
     },
     "balanceSheetScoringShadow": {
@@ -408,50 +408,54 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "PFLA",
-      "generatedAt": "2026-12-11T00:34:10.794269+00:00",
-      "marketDataAsOf": "2026-12-10",
+      "generatedAt": "2026-12-12T00:45:14.988287+00:00",
+      "marketDataAsOf": "2026-12-11",
       "status": "not_detected",
-      "growthSpurtScore": 39.82,
+      "growthSpurtScore": 46.56,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
-        "return21d": -0.00843625,
-        "return63d": -0.01676208,
-        "trendSlope21d": 1.603e-05,
-        "trendSlope63d": -0.00032921,
-        "trendAnnualizedReturn63d": -0.0796135,
-        "trendFitR2_63d": 0.35732534,
-        "positiveWeekRatio63d": 0.5,
-        "trendResidualVolatility63d": 0.00957555,
+        "return21d": 0.01333932,
+        "return63d": 0.00561939,
+        "trendSlope21d": 0.00050405,
+        "trendSlope63d": -0.00032013,
+        "trendAnnualizedReturn63d": -0.07750398,
+        "trendFitR2_63d": 0.32012499,
+        "positiveWeekRatio63d": 0.41666667,
+        "trendResidualVolatility63d": 0.00997612,
         "maxDrawdown63d": -0.05346531,
         "downsideVolatility63d": 0.00449163,
-        "excessReturnVsSpy21d": 0.05346367,
-        "excessReturnVsSpy63d": 0.06049007,
-        "trendAcceleration": 1.603e-05,
-        "largestOneDayContribution63d": 0.07054909,
-        "percentAboveTrendLine63d": 0.52380952
+        "excessReturnVsSpy21d": 0.08509413,
+        "excessReturnVsSpy63d": 0.07637775,
+        "trendAcceleration": 0.00052625,
+        "largestOneDayContribution63d": 0.06619087,
+        "percentAboveTrendLine63d": 0.50793651
       },
       "scoreBreakdown": {
-        "directionScore": 0.0,
-        "consistencyScore": 32.0069,
-        "relativeStrengthScore": 92.0741,
+        "directionScore": 10.5319,
+        "consistencyScore": 24.1779,
+        "relativeStrengthScore": 98.5285,
         "drawdownControlScore": 82.1782,
-        "confirmationScore": 10.8015
+        "confirmationScore": 53.2103
       },
-      "benchmarkPercentile": 0.666493,
+      "benchmarkPercentile": 0.72713,
       "metricPercentiles": {
-        "trendSlope63d": 0.60396,
-        "trendFitR2_63d": 0.346014,
-        "excessReturnVsSpy63d": 0.670502,
-        "drawdownControlScore": 0.921834,
-        "growthSpurtScore": 0.666493
+        "trendSlope63d": 0.605855,
+        "trendFitR2_63d": 0.316257,
+        "excessReturnVsSpy63d": 0.688353,
+        "drawdownControlScore": 0.922112,
+        "growthSpurtScore": 0.72713
       },
       "reasonCodes": [
         "MARKET_RELATIVE_STRENGTH",
         "LOW_TREND_DRAWDOWN",
-        "TREND_TOO_VOLATILE"
+        "RECENT_TREND_CONFIRMED",
+        "TREND_TOO_VOLATILE",
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
       {
@@ -1913,9 +1917,20 @@
         "high": 25.030000686645508,
         "low": 24.1200008392334,
         "close": 24.1200008392334,
-        "volume": 8005,
+        "volume": 8000,
         "source": "yahoo-chart",
         "adjusted_close": 24.1200008392334
+      },
+      {
+        "ticker": "PFLA",
+        "date": "2026-12-11",
+        "open": 24.299999237060547,
+        "high": 25.0,
+        "low": 24.299999237060547,
+        "close": 24.600000381469727,
+        "volume": 4848,
+        "source": "yahoo-chart",
+        "adjusted_close": 24.600000381469727
       }
     ],
     "dataStatus": {
@@ -1955,13 +1970,13 @@
       "officialSignal": "insufficient-evidence",
       "insufficientEvidenceReason": "Insufficient scoring inputs",
       "latestFilingDate": "2026-11-23",
-      "latestScoringDate": "2026-12-10",
+      "latestScoringDate": "2026-12-11",
       "growthSpurtAvailable": true,
       "growthSpurtStatus": "not_detected",
-      "growthSpurtScore": 39.82,
-      "growthSpurtBenchmarkPercentile": 0.666493,
-      "growthSpurtMarketDataAsOf": "2026-12-10",
-      "lastPipelineRun": "2026-12-11T00:34:10.794269+00:00",
+      "growthSpurtScore": 46.56,
+      "growthSpurtBenchmarkPercentile": 0.72713,
+      "growthSpurtMarketDataAsOf": "2026-12-11",
+      "lastPipelineRun": "2026-12-12T00:45:14.988287+00:00",
       "balanceSheetExperimentalSignal": "neutral",
       "balanceSheetWouldChangeSignal": false
     }

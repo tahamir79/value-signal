@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-11T01:00:09.541794+00:00",
+  "generatedAt": "2026-12-12T01:07:34.271962+00:00",
   "record": {
     "security": {
       "ticker": "SAX",
@@ -10,9 +10,9 @@
       "sector": "Unknown"
     },
     "derived": {
-      "latestPrice": 24.3,
-      "dailyChangePercent": 0.0412,
-      "marketCapBillions": 0.3781,
+      "latestPrice": 24.4,
+      "dailyChangePercent": 0.4115,
+      "marketCapBillions": 0.3797,
       "liabilitiesToAssets": 0.719345,
       "latestRevenueBillions": null,
       "grossMarginPercent": null,
@@ -204,7 +204,7 @@
       "shortTermDebtShare": null,
       "bookValue": 352576823.0,
       "bookValuePerShare": 22.659706,
-      "priceToBook": 1.072388,
+      "priceToBook": 1.076801,
       "retainedEarnings": -80968845.0
     },
     "balanceSheetScoringShadow": {
@@ -425,50 +425,53 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "SAX",
-      "generatedAt": "2026-12-11T00:34:10.794269+00:00",
-      "marketDataAsOf": "2026-12-10",
+      "generatedAt": "2026-12-12T00:45:14.988287+00:00",
+      "marketDataAsOf": "2026-12-11",
       "status": "not_detected",
-      "growthSpurtScore": 37.25,
+      "growthSpurtScore": 37.27,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
-        "return21d": -0.01450207,
-        "return63d": -0.00621387,
-        "trendSlope21d": -0.00092324,
-        "trendSlope63d": -0.00020117,
-        "trendAnnualizedReturn63d": -0.04943052,
-        "trendFitR2_63d": 0.10437059,
+        "return21d": -0.01318976,
+        "return63d": -0.0009239,
+        "trendSlope21d": -0.00081816,
+        "trendSlope63d": -0.0002285,
+        "trendAnnualizedReturn63d": -0.05595601,
+        "trendFitR2_63d": 0.14489371,
         "positiveWeekRatio63d": 0.41666667,
-        "trendResidualVolatility63d": 0.00831659,
+        "trendResidualVolatility63d": 0.00814637,
         "maxDrawdown63d": -0.03988618,
-        "downsideVolatility63d": 0.00442163,
-        "excessReturnVsSpy21d": 0.04739785,
-        "excessReturnVsSpy63d": 0.07103827,
-        "trendAcceleration": -0.0010122,
-        "largestOneDayContribution63d": 0.0801526,
+        "downsideVolatility63d": 0.00446414,
+        "excessReturnVsSpy21d": 0.05856504,
+        "excessReturnVsSpy63d": 0.06983447,
+        "trendAcceleration": -0.00089238,
+        "largestOneDayContribution63d": 0.07939261,
         "percentAboveTrendLine63d": 0.50793651
       },
       "scoreBreakdown": {
         "directionScore": 0.0,
-        "consistencyScore": 19.8726,
-        "relativeStrengthScore": 96.3593,
+        "consistencyScore": 19.9345,
+        "relativeStrengthScore": 95.8703,
         "drawdownControlScore": 86.7046,
-        "confirmationScore": 0.0
+        "confirmationScore": 1.0762
       },
-      "benchmarkPercentile": 0.645909,
+      "benchmarkPercentile": 0.642446,
       "metricPercentiles": {
-        "trendSlope63d": 0.614904,
-        "trendFitR2_63d": 0.182387,
-        "excessReturnVsSpy63d": 0.683577,
-        "drawdownControlScore": 0.936946,
-        "growthSpurtScore": 0.645909
+        "trendSlope63d": 0.61265,
+        "trendFitR2_63d": 0.203868,
+        "excessReturnVsSpy63d": 0.675236,
+        "drawdownControlScore": 0.937794,
+        "growthSpurtScore": 0.642446
       },
       "reasonCodes": [
         "MARKET_RELATIVE_STRENGTH",
         "LOW_TREND_DRAWDOWN",
-        "TREND_TOO_VOLATILE"
+        "TREND_TOO_VOLATILE",
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
       {
@@ -1278,12 +1281,23 @@
         "ticker": "SAX",
         "date": "2026-12-10",
         "open": 24.219999313354492,
-        "high": 24.489999771118164,
+        "high": 24.5,
         "low": 24.200000762939453,
         "close": 24.299999237060547,
-        "volume": 14130,
+        "volume": 14100,
         "source": "yahoo-chart",
         "adjusted_close": 24.299999237060547
+      },
+      {
+        "ticker": "SAX",
+        "date": "2026-12-11",
+        "open": 24.399999618530273,
+        "high": 24.549999237060547,
+        "low": 24.18000030517578,
+        "close": 24.399999618530273,
+        "volume": 16457,
+        "source": "yahoo-chart",
+        "adjusted_close": 24.399999618530273
       }
     ],
     "dataStatus": {
@@ -1326,13 +1340,13 @@
       "officialSignal": "value-trap-risk",
       "insufficientEvidenceReason": "Insufficient scoring inputs",
       "latestFilingDate": "2026-10-06",
-      "latestScoringDate": "2026-12-10",
+      "latestScoringDate": "2026-12-11",
       "growthSpurtAvailable": true,
       "growthSpurtStatus": "not_detected",
-      "growthSpurtScore": 37.25,
-      "growthSpurtBenchmarkPercentile": 0.645909,
-      "growthSpurtMarketDataAsOf": "2026-12-10",
-      "lastPipelineRun": "2026-12-11T00:34:10.794269+00:00",
+      "growthSpurtScore": 37.27,
+      "growthSpurtBenchmarkPercentile": 0.642446,
+      "growthSpurtMarketDataAsOf": "2026-12-11",
+      "lastPipelineRun": "2026-12-12T00:45:14.988287+00:00",
       "balanceSheetExperimentalSignal": "value-trap-risk",
       "balanceSheetWouldChangeSignal": true
     }

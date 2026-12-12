@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-11T01:00:09.541794+00:00",
+  "generatedAt": "2026-12-12T01:07:34.271962+00:00",
   "record": {
     "security": {
       "ticker": "SPNT",
@@ -10,9 +10,9 @@
       "sector": "Unknown"
     },
     "derived": {
-      "latestPrice": 26.37,
-      "dailyChangePercent": -3.1938,
-      "marketCapBillions": 3.0334,
+      "latestPrice": 25.56,
+      "dailyChangePercent": -3.0717,
+      "marketCapBillions": 2.9402,
       "liabilitiesToAssets": 0.823376,
       "latestRevenueBillions": 3.2051,
       "grossMarginPercent": null,
@@ -228,7 +228,7 @@
       "shortTermDebtShare": null,
       "bookValue": 2228300000.0,
       "bookValuePerShare": 19.371121,
-      "priceToBook": 1.361305,
+      "priceToBook": 1.31949,
       "retainedEarnings": 1483500000.0
     },
     "balanceSheetScoringShadow": {
@@ -449,52 +449,53 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "SPNT",
-      "generatedAt": "2026-12-11T00:34:10.794269+00:00",
-      "marketDataAsOf": "2026-12-10",
-      "status": "emerging",
-      "growthSpurtScore": 71.21,
+      "generatedAt": "2026-12-12T00:45:14.988287+00:00",
+      "marketDataAsOf": "2026-12-11",
+      "status": "not_detected",
+      "growthSpurtScore": 54.0,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
-        "return21d": -0.03688818,
-        "return63d": 0.08966942,
+        "return21d": -0.05508317,
+        "return63d": 0.03818028,
         "trendSlope21d": 0.00045195,
-        "trendSlope63d": 0.00158446,
-        "trendAnnualizedReturn63d": 0.49075681,
-        "trendFitR2_63d": 0.73657019,
-        "positiveWeekRatio63d": 0.66666667,
-        "trendResidualVolatility63d": 0.01661206,
-        "maxDrawdown63d": -0.06007749,
-        "downsideVolatility63d": 0.00812177,
-        "excessReturnVsSpy21d": 0.02501174,
-        "excessReturnVsSpy63d": 0.16692157,
-        "trendAcceleration": -0.00132732,
-        "largestOneDayContribution63d": 0.05869738,
+        "trendSlope63d": 0.00155725,
+        "trendAnnualizedReturn63d": 0.48056999,
+        "trendFitR2_63d": 0.68386447,
+        "positiveWeekRatio63d": 0.58333333,
+        "trendResidualVolatility63d": 0.01801239,
+        "maxDrawdown63d": -0.06647187,
+        "downsideVolatility63d": 0.0088651,
+        "excessReturnVsSpy21d": 0.01667163,
+        "excessReturnVsSpy63d": 0.10893865,
+        "trendAcceleration": -0.00147424,
+        "largestOneDayContribution63d": 0.0561244,
         "percentAboveTrendLine63d": 0.50793651
       },
       "scoreBreakdown": {
-        "directionScore": 71.1536,
-        "consistencyScore": 69.4874,
-        "relativeStrengthScore": 93.4426,
-        "drawdownControlScore": 79.9742,
+        "directionScore": 56.1359,
+        "consistencyScore": 58.1459,
+        "relativeStrengthScore": 89.7938,
+        "drawdownControlScore": 77.8427,
         "confirmationScore": 18.078
       },
-      "benchmarkPercentile": 0.941115,
+      "benchmarkPercentile": 0.826189,
       "metricPercentiles": {
-        "trendSlope63d": 0.803544,
-        "trendFitR2_63d": 0.685253,
-        "excessReturnVsSpy63d": 0.832636,
-        "drawdownControlScore": 0.911412,
-        "growthSpurtScore": 0.941115
+        "trendSlope63d": 0.801359,
+        "trendFitR2_63d": 0.61265,
+        "excessReturnVsSpy63d": 0.778069,
+        "drawdownControlScore": 0.899111,
+        "growthSpurtScore": 0.826189
       },
       "reasonCodes": [
-        "GROWTH_SPURT_EMERGING",
         "TREND_SLOPE_STRONG",
-        "TREND_CONSISTENCY_STRONG",
         "MARKET_RELATIVE_STRENGTH",
-        "LOW_TREND_DRAWDOWN"
+        "LOW_TREND_DRAWDOWN",
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
       {
@@ -14287,9 +14288,20 @@
         "high": 27.25,
         "low": 26.100000381469727,
         "close": 26.3700008392334,
-        "volume": 765276,
+        "volume": 765300,
         "source": "yahoo-chart",
         "adjusted_close": 26.3700008392334
+      },
+      {
+        "ticker": "SPNT",
+        "date": "2026-12-11",
+        "open": 26.170000076293945,
+        "high": 26.280000686645508,
+        "low": 25.170000076293945,
+        "close": 25.559999465942383,
+        "volume": 1323198,
+        "source": "yahoo-chart",
+        "adjusted_close": 25.559999465942383
       }
     ],
     "dataStatus": {
@@ -14329,13 +14341,13 @@
       "officialSignal": "value-trap-risk",
       "insufficientEvidenceReason": null,
       "latestFilingDate": "2026-11-05",
-      "latestScoringDate": "2026-12-10",
+      "latestScoringDate": "2026-12-11",
       "growthSpurtAvailable": true,
-      "growthSpurtStatus": "emerging",
-      "growthSpurtScore": 71.21,
-      "growthSpurtBenchmarkPercentile": 0.941115,
-      "growthSpurtMarketDataAsOf": "2026-12-10",
-      "lastPipelineRun": "2026-12-11T00:34:10.794269+00:00",
+      "growthSpurtStatus": "not_detected",
+      "growthSpurtScore": 54.0,
+      "growthSpurtBenchmarkPercentile": 0.826189,
+      "growthSpurtMarketDataAsOf": "2026-12-11",
+      "lastPipelineRun": "2026-12-12T00:45:14.988287+00:00",
       "balanceSheetExperimentalSignal": "value-trap-risk",
       "balanceSheetWouldChangeSignal": false
     }
