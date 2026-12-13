@@ -1,12 +1,11 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-12T23:38:49.387663+00:00",
-  "mode": "scaled_fast_current_only",
+  "generatedAt": "2026-12-13T03:48:07.533113+00:00",
   "horizonDays": 30,
   "split": {
-    "train": 0,
-    "validation": 0,
-    "test": 0
+    "train": 1657523,
+    "validation": 407330,
+    "test": 543225
   },
   "selectedModel": "zero-return baseline",
   "leaderboard": [
@@ -15,30 +14,69 @@
       "model": "zero-return baseline",
       "status": "available",
       "validation": {
-        "mae": null
+        "mae": 0.14543083322672828,
+        "rmse": 0.27606868081048413,
+        "medianAbsoluteError": 0.08313308820651881,
+        "directionalAccuracy": 0.009864237841553531,
+        "spearmanRankCorrelation": null,
+        "predictionBias": 0.014124478599417886
       },
       "test": {
-        "mae": null,
-        "directionalAccuracy": null
+        "mae": 0.16160058304239583,
+        "rmse": 0.33298300649400636,
+        "medianAbsoluteError": 0.08438550449293696,
+        "directionalAccuracy": 0.010124718118643287,
+        "spearmanRankCorrelation": null,
+        "predictionBias": 0.07291414575231855
       }
     },
     {
       "horizonDays": 30,
       "model": "historical-mean baseline",
-      "status": "unavailable",
-      "reason": "Scaled fast mode does not train/evaluate historical-mean baseline."
+      "status": "available",
+      "validation": {
+        "mae": 0.14683284122626272,
+        "rmse": 0.27570784725194586,
+        "medianAbsoluteError": 0.08511342417258211,
+        "directionalAccuracy": 0.48123634399626836,
+        "spearmanRankCorrelation": null,
+        "predictionBias": -0.000633567334031814
+      },
+      "test": {
+        "mae": 0.15999093777052936,
+        "rmse": 0.3300656630265248,
+        "medianAbsoluteError": 0.0830260134448677,
+        "directionalAccuracy": 0.5852841824290119,
+        "spearmanRankCorrelation": null,
+        "predictionBias": 0.05815609981886884
+      }
     },
     {
       "horizonDays": 30,
       "model": "market-return baseline",
-      "status": "unavailable",
-      "reason": "Scaled fast mode does not train/evaluate market-return baseline."
+      "status": "available",
+      "validation": {
+        "mae": 0.14683284122626272,
+        "rmse": 0.27570784725194586,
+        "medianAbsoluteError": 0.08511342417258211,
+        "directionalAccuracy": 0.48123634399626836,
+        "spearmanRankCorrelation": null,
+        "predictionBias": -0.000633567334031814
+      },
+      "test": {
+        "mae": 0.15999093777052936,
+        "rmse": 0.3300656630265248,
+        "medianAbsoluteError": 0.0830260134448677,
+        "directionalAccuracy": 0.5852841824290119,
+        "spearmanRankCorrelation": null,
+        "predictionBias": 0.05815609981886884
+      }
     },
     {
       "horizonDays": 30,
-      "model": "sklearn challengers",
+      "model": "sklearn candidates",
       "status": "unavailable",
-      "reason": "Disabled by scaled fast mode."
+      "reason": "scikit-learn unavailable or no train rows"
     }
   ]
 }
