@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-12T12:48:14.013864+00:00",
+  "generatedAt": "2026-12-15T17:17:05.700807+00:00",
   "record": {
     "security": {
       "ticker": "FBDT",
@@ -10,9 +10,9 @@
       "sector": "Unknown"
     },
     "derived": {
-      "latestPrice": 0.94,
-      "dailyChangePercent": -5.0505,
-      "marketCapBillions": 0.0452,
+      "latestPrice": 0.8875,
+      "dailyChangePercent": -10.3485,
+      "marketCapBillions": 0.0427,
       "liabilitiesToAssets": 0.662315,
       "latestRevenueBillions": 0.0009,
       "grossMarginPercent": -125.2169,
@@ -262,7 +262,7 @@
       "shortTermDebtShare": null,
       "bookValue": 5878609.0,
       "bookValuePerShare": 0.122276,
-      "priceToBook": 7.687554,
+      "priceToBook": 7.258605,
       "retainedEarnings": -89089325.0
     },
     "balanceSheetScoringShadow": {
@@ -483,49 +483,52 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "FBDT",
-      "generatedAt": "2026-12-12T12:27:27.262657+00:00",
-      "marketDataAsOf": "2026-12-11",
+      "generatedAt": "2026-12-15T16:57:18.957982+00:00",
+      "marketDataAsOf": "2026-12-15",
       "status": "not_detected",
-      "growthSpurtScore": 30.46,
+      "growthSpurtScore": 23.87,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
-        "return21d": -0.06,
-        "return63d": 0.46875003,
-        "trendSlope21d": -0.00107235,
-        "trendSlope63d": -0.00122584,
-        "trendAnnualizedReturn63d": -0.26575487,
-        "trendFitR2_63d": 0.02285629,
+        "return21d": -0.10348486,
+        "return63d": 0.03203486,
+        "trendSlope21d": 0.00508772,
+        "trendSlope63d": -0.00098542,
+        "trendAnnualizedReturn63d": -0.2198943,
+        "trendFitR2_63d": 0.01532913,
         "positiveWeekRatio63d": 0.41666667,
-        "trendResidualVolatility63d": 0.09100902,
+        "trendResidualVolatility63d": 0.09174401,
         "maxDrawdown63d": -0.35087718,
-        "downsideVolatility63d": 0.03823082,
-        "excessReturnVsSpy21d": 0.0117548,
-        "excessReturnVsSpy63d": 0.53950839,
-        "trendAcceleration": 0.00070299,
-        "largestOneDayContribution63d": 0.06273198,
+        "downsideVolatility63d": 0.03517305,
+        "excessReturnVsSpy21d": -0.02459783,
+        "excessReturnVsSpy63d": 0.10824274,
+        "trendAcceleration": 0.00595691,
+        "largestOneDayContribution63d": 0.06286316,
         "percentAboveTrendLine63d": 0.50793651
       },
       "scoreBreakdown": {
-        "directionScore": 35.0,
+        "directionScore": 9.3435,
         "consistencyScore": 2.8968,
-        "relativeStrengthScore": 87.6427,
+        "relativeStrengthScore": 71.7384,
         "drawdownControlScore": 0.0,
-        "confirmationScore": 17.0299
+        "confirmationScore": 60.0
       },
-      "benchmarkPercentile": 0.600521,
+      "benchmarkPercentile": 0.49974,
       "metricPercentiles": {
-        "trendSlope63d": 0.531771,
-        "trendFitR2_63d": 0.1125,
-        "excessReturnVsSpy63d": 0.978079,
-        "drawdownControlScore": 0.21276,
-        "growthSpurtScore": 0.600521
+        "trendSlope63d": 0.561558,
+        "trendFitR2_63d": 0.100779,
+        "excessReturnVsSpy63d": 0.792708,
+        "drawdownControlScore": 0.214286,
+        "growthSpurtScore": 0.49974
       },
       "reasonCodes": [
         "MARKET_RELATIVE_STRENGTH",
-        "TREND_TOO_VOLATILE"
+        "TREND_TOO_VOLATILE",
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
       {
@@ -1407,6 +1410,28 @@
         "volume": 146400,
         "source": "yahoo-chart",
         "adjusted_close": 0.9399999976158142
+      },
+      {
+        "ticker": "FBDT",
+        "date": "2026-12-14",
+        "open": 0.9700000286102295,
+        "high": 0.9900000095367432,
+        "low": 0.9200000166893005,
+        "close": 0.9900000095367432,
+        "volume": 144400,
+        "source": "yahoo-chart",
+        "adjusted_close": 0.9900000095367432
+      },
+      {
+        "ticker": "FBDT",
+        "date": "2026-12-15",
+        "open": 1.0,
+        "high": 1.0,
+        "low": 0.8797000050544739,
+        "close": 0.8875499963760376,
+        "volume": 248907,
+        "source": "yahoo-chart",
+        "adjusted_close": 0.8875499963760376
       }
     ],
     "dataStatus": {
@@ -1446,13 +1471,13 @@
       "officialSignal": "insufficient-evidence",
       "insufficientEvidenceReason": "Insufficient scoring inputs",
       "latestFilingDate": "2026-11-16",
-      "latestScoringDate": "2026-12-11",
+      "latestScoringDate": "2026-12-15",
       "growthSpurtAvailable": true,
       "growthSpurtStatus": "not_detected",
-      "growthSpurtScore": 30.46,
-      "growthSpurtBenchmarkPercentile": 0.600521,
-      "growthSpurtMarketDataAsOf": "2026-12-11",
-      "lastPipelineRun": "2026-12-12T12:27:27.262657+00:00",
+      "growthSpurtScore": 23.87,
+      "growthSpurtBenchmarkPercentile": 0.49974,
+      "growthSpurtMarketDataAsOf": "2026-12-15",
+      "lastPipelineRun": "2026-12-15T16:57:18.957982+00:00",
       "balanceSheetExperimentalSignal": "insufficient-evidence",
       "balanceSheetWouldChangeSignal": false
     }

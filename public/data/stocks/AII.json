@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-12T23:37:37.579237+00:00",
+  "generatedAt": "2026-12-15T17:17:05.700807+00:00",
   "record": {
     "security": {
       "ticker": "AII",
@@ -10,9 +10,9 @@
       "sector": "Unknown"
     },
     "derived": {
-      "latestPrice": 28.8,
-      "dailyChangePercent": -0.9288,
-      "marketCapBillions": 0.5643,
+      "latestPrice": 27.92,
+      "dailyChangePercent": -1.8974,
+      "marketCapBillions": 0.5471,
       "liabilitiesToAssets": 0.759092,
       "latestRevenueBillions": 0.2765,
       "grossMarginPercent": null,
@@ -240,7 +240,7 @@
       "shortTermDebtShare": 1.0,
       "bookValue": 391158000.0,
       "bookValuePerShare": 19.961963,
-      "priceToBook": 1.442744,
+      "priceToBook": 1.39866,
       "retainedEarnings": 291617000.0
     },
     "balanceSheetScoringShadow": {
@@ -460,50 +460,53 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "AII",
-      "generatedAt": "2026-12-12T23:17:15.243395+00:00",
-      "marketDataAsOf": "2026-12-11",
-      "status": "emerging",
-      "growthSpurtScore": 69.64,
+      "generatedAt": "2026-12-15T16:57:18.957982+00:00",
+      "marketDataAsOf": "2026-12-15",
+      "status": "not_detected",
+      "growthSpurtScore": 54.0,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
-        "return21d": -0.02074127,
-        "return63d": 0.0872027,
-        "trendSlope21d": 0.00225426,
-        "trendSlope63d": 0.00263084,
-        "trendAnnualizedReturn63d": 0.94054868,
-        "trendFitR2_63d": 0.71081915,
+        "return21d": 0.0,
+        "return63d": 0.0672783,
+        "trendSlope21d": 0.00025969,
+        "trendSlope63d": 0.0025146,
+        "trendAnnualizedReturn63d": 0.88453005,
+        "trendFitR2_63d": 0.64834277,
         "positiveWeekRatio63d": 0.58333333,
-        "trendResidualVolatility63d": 0.03062004,
+        "trendResidualVolatility63d": 0.03298021,
         "maxDrawdown63d": -0.08705961,
-        "downsideVolatility63d": 0.01556605,
-        "excessReturnVsSpy21d": 0.05101354,
-        "excessReturnVsSpy63d": 0.15796106,
-        "trendAcceleration": -0.00154981,
-        "largestOneDayContribution63d": 0.06703747,
+        "downsideVolatility63d": 0.01512927,
+        "excessReturnVsSpy21d": 0.07888703,
+        "excessReturnVsSpy63d": 0.14348617,
+        "trendAcceleration": -0.00353686,
+        "largestOneDayContribution63d": 0.06678092,
         "percentAboveTrendLine63d": 0.50793651
       },
       "scoreBreakdown": {
-        "directionScore": 70.4341,
-        "consistencyScore": 55.4482,
+        "directionScore": 64.6228,
+        "consistencyScore": 50.2166,
         "relativeStrengthScore": 100.0,
         "drawdownControlScore": 70.9801,
-        "confirmationScore": 40.0
+        "confirmationScore": 10.3876
       },
-      "benchmarkPercentile": 0.925092,
+      "benchmarkPercentile": 0.84026,
       "metricPercentiles": {
-        "trendSlope63d": 0.856993,
-        "trendFitR2_63d": 0.641697,
-        "excessReturnVsSpy63d": 0.832282,
-        "drawdownControlScore": 0.856993,
-        "growthSpurtScore": 0.925092
+        "trendSlope63d": 0.858701,
+        "trendFitR2_63d": 0.567273,
+        "excessReturnVsSpy63d": 0.827083,
+        "drawdownControlScore": 0.861299,
+        "growthSpurtScore": 0.84026
       },
       "reasonCodes": [
-        "GROWTH_SPURT_EMERGING",
         "TREND_SLOPE_STRONG",
-        "MARKET_RELATIVE_STRENGTH"
+        "MARKET_RELATIVE_STRENGTH",
+        "RECENT_TREND_CONFIRMED",
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
       {
@@ -4927,6 +4930,28 @@
         "volume": 230200,
         "source": "yahoo-chart",
         "adjusted_close": 28.799999237060547
+      },
+      {
+        "ticker": "AII",
+        "date": "2026-12-14",
+        "open": 28.81999969482422,
+        "high": 28.860000610351562,
+        "low": 27.860000610351562,
+        "close": 28.459999084472656,
+        "volume": 154800,
+        "source": "yahoo-chart",
+        "adjusted_close": 28.459999084472656
+      },
+      {
+        "ticker": "AII",
+        "date": "2026-12-15",
+        "open": 28.170000076293945,
+        "high": 28.260000228881836,
+        "low": 27.799999237060547,
+        "close": 27.920000076293945,
+        "volume": 19209,
+        "source": "yahoo-chart",
+        "adjusted_close": 27.920000076293945
       }
     ],
     "dataStatus": {
@@ -4963,17 +4988,17 @@
       ],
       "scoringInputsAvailable": true,
       "scoringAvailable": true,
-      "officialSignal": "value-trap-risk",
+      "officialSignal": "potentially-undervalued",
       "insufficientEvidenceReason": null,
       "latestFilingDate": "2026-11-12",
-      "latestScoringDate": "2026-12-11",
+      "latestScoringDate": "2026-12-15",
       "growthSpurtAvailable": true,
-      "growthSpurtStatus": "emerging",
-      "growthSpurtScore": 69.64,
-      "growthSpurtBenchmarkPercentile": 0.925092,
-      "growthSpurtMarketDataAsOf": "2026-12-11",
-      "lastPipelineRun": "2026-12-12T23:17:15.243395+00:00",
-      "balanceSheetExperimentalSignal": "value-trap-risk",
+      "growthSpurtStatus": "not_detected",
+      "growthSpurtScore": 54.0,
+      "growthSpurtBenchmarkPercentile": 0.84026,
+      "growthSpurtMarketDataAsOf": "2026-12-15",
+      "lastPipelineRun": "2026-12-15T16:57:18.957982+00:00",
+      "balanceSheetExperimentalSignal": "potentially-undervalued",
       "balanceSheetWouldChangeSignal": false
     }
   }

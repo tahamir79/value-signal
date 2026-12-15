@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-12T12:48:14.013864+00:00",
+  "generatedAt": "2026-12-15T17:17:05.700807+00:00",
   "record": {
     "security": {
       "ticker": "BWIV",
@@ -425,49 +425,53 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "BWIV",
-      "generatedAt": "2026-12-12T12:27:27.262657+00:00",
-      "marketDataAsOf": "2026-12-11",
+      "generatedAt": "2026-12-15T16:57:18.957982+00:00",
+      "marketDataAsOf": "2026-12-14",
       "status": "not_detected",
-      "growthSpurtScore": 51.61,
+      "growthSpurtScore": 49.22,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
         "return21d": 0.00199596,
-        "return63d": 0.00702103,
+        "return63d": 0.00803212,
         "trendSlope21d": 0.0,
-        "trendSlope63d": 0.00010025,
-        "trendAnnualizedReturn63d": 0.02558476,
-        "trendFitR2_63d": 0.55745438,
-        "positiveWeekRatio63d": 0.58333333,
-        "trendResidualVolatility63d": 0.00155087,
+        "trendSlope63d": 0.00010189,
+        "trendAnnualizedReturn63d": 0.02600839,
+        "trendFitR2_63d": 0.56810511,
+        "positiveWeekRatio63d": 0.41666667,
+        "trendResidualVolatility63d": 0.00154802,
         "maxDrawdown63d": -0.00497514,
         "downsideVolatility63d": 0.00109904,
-        "excessReturnVsSpy21d": 0.07375077,
-        "excessReturnVsSpy63d": 0.0777794,
+        "excessReturnVsSpy21d": 0.08083419,
+        "excessReturnVsSpy63d": 0.08491214,
         "trendAcceleration": -5.008e-05,
-        "largestOneDayContribution63d": 0.05737452,
+        "largestOneDayContribution63d": 0.05906901,
         "percentAboveTrendLine63d": 0.50793651
       },
       "scoreBreakdown": {
-        "directionScore": 6.6679,
-        "consistencyScore": 55.2833,
-        "relativeStrengthScore": 99.0979,
+        "directionScore": 7.0173,
+        "consistencyScore": 44.6013,
+        "relativeStrengthScore": 100.0,
         "drawdownControlScore": 98.3416,
         "confirmationScore": 12.1605
       },
-      "benchmarkPercentile": 0.788021,
+      "benchmarkPercentile": 0.770909,
       "metricPercentiles": {
-        "trendSlope63d": 0.670833,
-        "trendFitR2_63d": 0.467187,
-        "excessReturnVsSpy63d": 0.729384,
-        "drawdownControlScore": 0.978646,
-        "growthSpurtScore": 0.788021
+        "trendSlope63d": 0.673247,
+        "trendFitR2_63d": 0.483636,
+        "excessReturnVsSpy63d": 0.734896,
+        "drawdownControlScore": 0.978701,
+        "growthSpurtScore": 0.770909
       },
       "reasonCodes": [
         "MARKET_RELATIVE_STRENGTH",
-        "LOW_TREND_DRAWDOWN"
+        "LOW_TREND_DRAWDOWN",
+        "TREND_TOO_VOLATILE",
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
       {
@@ -2119,6 +2123,17 @@
         "volume": 100,
         "source": "yahoo-chart",
         "adjusted_close": 10.039999961853027
+      },
+      {
+        "ticker": "BWIV",
+        "date": "2026-12-14",
+        "open": 10.039999961853027,
+        "high": 10.039999961853027,
+        "low": 10.039999961853027,
+        "close": 10.039999961853027,
+        "volume": 100,
+        "source": "yahoo-chart",
+        "adjusted_close": 10.039999961853027
       }
     ],
     "dataStatus": {
@@ -2159,13 +2174,13 @@
       "officialSignal": "insufficient-evidence",
       "insufficientEvidenceReason": "Insufficient scoring inputs",
       "latestFilingDate": "2026-11-16",
-      "latestScoringDate": "2026-12-11",
+      "latestScoringDate": "2026-12-14",
       "growthSpurtAvailable": true,
       "growthSpurtStatus": "not_detected",
-      "growthSpurtScore": 51.61,
-      "growthSpurtBenchmarkPercentile": 0.788021,
-      "growthSpurtMarketDataAsOf": "2026-12-11",
-      "lastPipelineRun": "2026-12-12T12:27:27.262657+00:00",
+      "growthSpurtScore": 49.22,
+      "growthSpurtBenchmarkPercentile": 0.770909,
+      "growthSpurtMarketDataAsOf": "2026-12-14",
+      "lastPipelineRun": "2026-12-15T16:57:18.957982+00:00",
       "balanceSheetExperimentalSignal": "neutral",
       "balanceSheetWouldChangeSignal": false
     }

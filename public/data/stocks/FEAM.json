@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-12T12:48:14.013864+00:00",
+  "generatedAt": "2026-12-15T17:17:05.700807+00:00",
   "record": {
     "security": {
       "ticker": "FEAM",
@@ -10,9 +10,9 @@
       "sector": "Unknown"
     },
     "derived": {
-      "latestPrice": 2.23,
-      "dailyChangePercent": 5.1887,
-      "marketCapBillions": 0.1107,
+      "latestPrice": 2.7,
+      "dailyChangePercent": 8.4337,
+      "marketCapBillions": 0.134,
       "liabilitiesToAssets": 0.139088,
       "latestRevenueBillions": null,
       "grossMarginPercent": null,
@@ -237,7 +237,7 @@
       "shortTermDebtShare": 1.0,
       "bookValue": 51226000.0,
       "bookValuePerShare": 1.032057,
-      "priceToBook": 2.160734,
+      "priceToBook": 2.616135,
       "retainedEarnings": -287610000.0
     },
     "balanceSheetScoringShadow": {
@@ -453,50 +453,53 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "FEAM",
-      "generatedAt": "2026-12-12T12:27:27.262657+00:00",
-      "marketDataAsOf": "2026-12-11",
+      "generatedAt": "2026-12-15T16:57:18.957982+00:00",
+      "marketDataAsOf": "2026-12-15",
       "status": "not_detected",
-      "growthSpurtScore": 47.22,
+      "growthSpurtScore": 50.25,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
-        "return21d": 0.19251338,
-        "return63d": 0.67669169,
-        "trendSlope21d": 0.02053118,
-        "trendSlope63d": -0.00877659,
-        "trendAnnualizedReturn63d": -0.89048578,
-        "trendFitR2_63d": 0.22216726,
-        "positiveWeekRatio63d": 0.41666667,
-        "trendResidualVolatility63d": 0.2295587,
+        "return21d": 0.61676654,
+        "return63d": 0.53409094,
+        "trendSlope21d": 0.02508988,
+        "trendSlope63d": -0.00885848,
+        "trendAnnualizedReturn63d": -0.8927227,
+        "trendFitR2_63d": 0.36174712,
+        "positiveWeekRatio63d": 0.5,
+        "trendResidualVolatility63d": 0.19583459,
         "maxDrawdown63d": -0.62244898,
         "downsideVolatility63d": 0.05351018,
-        "excessReturnVsSpy21d": 0.26426818,
-        "excessReturnVsSpy63d": 0.74745005,
-        "trendAcceleration": 0.03064605,
-        "largestOneDayContribution63d": 0.085942,
+        "excessReturnVsSpy21d": 0.69565357,
+        "excessReturnVsSpy63d": 0.61029882,
+        "trendAcceleration": 0.04016841,
+        "largestOneDayContribution63d": 0.05024504,
         "percentAboveTrendLine63d": 0.50793651
       },
       "scoreBreakdown": {
         "directionScore": 55.0,
-        "consistencyScore": 2.8968,
+        "consistencyScore": 15.0048,
         "relativeStrengthScore": 100.0,
         "drawdownControlScore": 0.0,
         "confirmationScore": 100.0
       },
-      "benchmarkPercentile": 0.759635,
+      "benchmarkPercentile": 0.777922,
       "metricPercentiles": {
-        "trendSlope63d": 0.208333,
-        "trendFitR2_63d": 0.253125,
-        "excessReturnVsSpy63d": 0.98904,
-        "drawdownControlScore": 0.21276,
-        "growthSpurtScore": 0.759635
+        "trendSlope63d": 0.206753,
+        "trendFitR2_63d": 0.323117,
+        "excessReturnVsSpy63d": 0.979688,
+        "drawdownControlScore": 0.214286,
+        "growthSpurtScore": 0.777922
       },
       "reasonCodes": [
         "MARKET_RELATIVE_STRENGTH",
         "RECENT_TREND_CONFIRMED",
-        "TREND_TOO_VOLATILE"
+        "TREND_TOO_VOLATILE",
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
       {
@@ -13610,6 +13613,28 @@
         "volume": 210700,
         "source": "yahoo-chart",
         "adjusted_close": 2.2300000190734863
+      },
+      {
+        "ticker": "FEAM",
+        "date": "2026-12-14",
+        "open": 2.2300000190734863,
+        "high": 2.819999933242798,
+        "low": 2.184999942779541,
+        "close": 2.490000009536743,
+        "volume": 412100,
+        "source": "yahoo-chart",
+        "adjusted_close": 2.490000009536743
+      },
+      {
+        "ticker": "FEAM",
+        "date": "2026-12-15",
+        "open": 2.494999885559082,
+        "high": 2.798099994659424,
+        "low": 2.340100049972534,
+        "close": 2.700000047683716,
+        "volume": 166428,
+        "source": "yahoo-chart",
+        "adjusted_close": 2.700000047683716
       }
     ],
     "dataStatus": {
@@ -13646,13 +13671,13 @@
       "officialSignal": "insufficient-evidence",
       "insufficientEvidenceReason": "Insufficient scoring inputs",
       "latestFilingDate": "2026-11-16",
-      "latestScoringDate": "2026-12-11",
+      "latestScoringDate": "2026-12-15",
       "growthSpurtAvailable": true,
       "growthSpurtStatus": "not_detected",
-      "growthSpurtScore": 47.22,
-      "growthSpurtBenchmarkPercentile": 0.759635,
-      "growthSpurtMarketDataAsOf": "2026-12-11",
-      "lastPipelineRun": "2026-12-12T12:27:27.262657+00:00",
+      "growthSpurtScore": 50.25,
+      "growthSpurtBenchmarkPercentile": 0.777922,
+      "growthSpurtMarketDataAsOf": "2026-12-15",
+      "lastPipelineRun": "2026-12-15T16:57:18.957982+00:00",
       "balanceSheetExperimentalSignal": "neutral",
       "balanceSheetWouldChangeSignal": false
     }
