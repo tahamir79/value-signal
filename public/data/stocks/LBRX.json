@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-12T18:56:02.724735+00:00",
+  "generatedAt": "2026-12-16T00:09:22.474913+00:00",
   "record": {
     "security": {
       "ticker": "LBRX",
@@ -10,9 +10,9 @@
       "sector": "Unknown"
     },
     "derived": {
-      "latestPrice": 41.87,
-      "dailyChangePercent": 1.4538,
-      "marketCapBillions": 1.355,
+      "latestPrice": 44.03,
+      "dailyChangePercent": 0.4563,
+      "marketCapBillions": 1.4249,
       "liabilitiesToAssets": 0.07881,
       "latestRevenueBillions": null,
       "grossMarginPercent": null,
@@ -236,7 +236,7 @@
       "shortTermDebtShare": null,
       "bookValue": 417640000.0,
       "bookValuePerShare": 12.904845,
-      "priceToBook": 3.244518,
+      "priceToBook": 3.411897,
       "retainedEarnings": -259251000.0
     },
     "balanceSheetScoringShadow": {
@@ -455,50 +455,54 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "LBRX",
-      "generatedAt": "2026-12-12T18:37:10.698055+00:00",
-      "marketDataAsOf": "2026-12-11",
+      "generatedAt": "2026-12-15T23:41:32.855436+00:00",
+      "marketDataAsOf": "2026-12-15",
       "status": "not_detected",
-      "growthSpurtScore": 35.33,
+      "growthSpurtScore": 54.0,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
-        "return21d": -0.06352047,
-        "return63d": -0.06623553,
-        "trendSlope21d": 0.00129185,
-        "trendSlope63d": 0.00199782,
-        "trendAnnualizedReturn63d": 0.65441894,
-        "trendFitR2_63d": 0.18240385,
+        "return21d": 0.02371543,
+        "return63d": 0.03429643,
+        "trendSlope21d": 0.00375941,
+        "trendSlope63d": 0.00246143,
+        "trendAnnualizedReturn63d": 0.85944788,
+        "trendFitR2_63d": 0.30841344,
         "positiveWeekRatio63d": 0.5,
-        "trendResidualVolatility63d": 0.06583137,
-        "maxDrawdown63d": -0.21003719,
-        "downsideVolatility63d": 0.02412639,
-        "excessReturnVsSpy21d": 0.00823434,
-        "excessReturnVsSpy63d": 0.00452283,
-        "trendAcceleration": -0.00054901,
-        "largestOneDayContribution63d": 0.06218757,
+        "trendResidualVolatility63d": 0.06145775,
+        "maxDrawdown63d": -0.20911843,
+        "downsideVolatility63d": 0.02459987,
+        "excessReturnVsSpy21d": 0.11094051,
+        "excessReturnVsSpy63d": 0.11886661,
+        "trendAcceleration": 0.00061386,
+        "largestOneDayContribution63d": 0.06106749,
         "percentAboveTrendLine63d": 0.50793651
       },
       "scoreBreakdown": {
-        "directionScore": 45.0,
-        "consistencyScore": 7.1825,
-        "relativeStrengthScore": 55.4399,
-        "drawdownControlScore": 29.9876,
-        "confirmationScore": 44.5099
+        "directionScore": 70.8134,
+        "consistencyScore": 11.2715,
+        "relativeStrengthScore": 100.0,
+        "drawdownControlScore": 30.2939,
+        "confirmationScore": 87.7592
       },
-      "benchmarkPercentile": 0.660136,
+      "benchmarkPercentile": 0.861546,
       "metricPercentiles": {
-        "trendSlope63d": 0.850052,
-        "trendFitR2_63d": 0.230408,
-        "excessReturnVsSpy63d": 0.606806,
-        "drawdownControlScore": 0.579937,
-        "growthSpurtScore": 0.660136
+        "trendSlope63d": 0.871996,
+        "trendFitR2_63d": 0.296238,
+        "excessReturnVsSpy63d": 0.813941,
+        "drawdownControlScore": 0.609195,
+        "growthSpurtScore": 0.861546
       },
       "reasonCodes": [
         "TREND_SLOPE_STRONG",
-        "TREND_WEAK_RELATIVE_TO_MARKET",
-        "TREND_TOO_VOLATILE"
+        "MARKET_RELATIVE_STRENGTH",
+        "RECENT_TREND_CONFIRMED",
+        "TREND_TOO_VOLATILE",
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
       {
@@ -3976,6 +3980,28 @@
         "volume": 1594200,
         "source": "yahoo-chart",
         "adjusted_close": 41.869998931884766
+      },
+      {
+        "ticker": "LBRX",
+        "date": "2026-12-14",
+        "open": 41.849998474121094,
+        "high": 44.95000076293945,
+        "low": 41.720001220703125,
+        "close": 43.83000183105469,
+        "volume": 504100,
+        "source": "yahoo-chart",
+        "adjusted_close": 43.83000183105469
+      },
+      {
+        "ticker": "LBRX",
+        "date": "2026-12-15",
+        "open": 44.13999938964844,
+        "high": 45.15999984741211,
+        "low": 43.720001220703125,
+        "close": 44.029998779296875,
+        "volume": 318143,
+        "source": "yahoo-chart",
+        "adjusted_close": 44.029998779296875
       }
     ],
     "dataStatus": {
@@ -4013,13 +4039,13 @@
       "officialSignal": "insufficient-evidence",
       "insufficientEvidenceReason": "Insufficient scoring inputs",
       "latestFilingDate": "2026-11-05",
-      "latestScoringDate": "2026-12-11",
+      "latestScoringDate": "2026-12-15",
       "growthSpurtAvailable": true,
       "growthSpurtStatus": "not_detected",
-      "growthSpurtScore": 35.33,
-      "growthSpurtBenchmarkPercentile": 0.660136,
-      "growthSpurtMarketDataAsOf": "2026-12-11",
-      "lastPipelineRun": "2026-12-12T18:37:10.698055+00:00",
+      "growthSpurtScore": 54.0,
+      "growthSpurtBenchmarkPercentile": 0.861546,
+      "growthSpurtMarketDataAsOf": "2026-12-15",
+      "lastPipelineRun": "2026-12-15T23:41:32.855436+00:00",
       "balanceSheetExperimentalSignal": "neutral",
       "balanceSheetWouldChangeSignal": false
     }

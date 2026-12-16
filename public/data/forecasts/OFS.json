@@ -2,8 +2,8 @@
   "schemaVersion": "1.0.0",
   "ticker": "OFS",
   "companyName": "OFS Capital Corp",
-  "generatedAt": "2026-12-15T17:20:13.965872+00:00",
-  "marketDataAsOf": "2026-12-11",
+  "generatedAt": "2026-12-16T00:10:39.621014+00:00",
+  "marketDataAsOf": "2026-12-15",
   "currentPrice": 3.19,
   "analystTarget": {
     "ticker": "OFS",
@@ -20,7 +20,7 @@
     "targetHorizonLabel": null,
     "provider": "unsupported",
     "sourceAsOf": null,
-    "collectedAt": "2026-12-15T17:20:13.965872+00:00",
+    "collectedAt": "2026-12-16T00:10:39.621014+00:00",
     "status": "unsupported",
     "warnings": [
       "Current project artifacts do not include analyst consensus target fields from a contracted market-data provider."
@@ -44,16 +44,16 @@
   },
   "conservativeScenario": {
     "methodology": "valuesignal_conservative_historical_scenario_v1",
-    "generatedAt": "2026-12-15T17:20:13.965872+00:00",
-    "marketDataAsOf": "2026-12-11",
+    "generatedAt": "2026-12-16T00:10:39.621014+00:00",
+    "marketDataAsOf": "2026-12-15",
     "currentPrice": 3.19,
     "horizon30Day": {
-      "returnEstimate": -0.00829181,
-      "lowerReturn": -0.07155956,
-      "upperReturn": 0.0409262,
-      "estimatedPrice": 3.1635,
-      "lowerEstimatedPrice": 2.9617,
-      "upperEstimatedPrice": 3.3206,
+      "returnEstimate": 0.00077948,
+      "lowerReturn": -0.08,
+      "upperReturn": 0.05057953,
+      "estimatedPrice": 3.1925,
+      "lowerEstimatedPrice": 2.9348,
+      "upperEstimatedPrice": 3.3513,
       "sampleCount": 104,
       "status": "available",
       "usableObservationCount": 104,
@@ -61,12 +61,12 @@
       "unavailableReason": null
     },
     "horizon90Day": {
-      "returnEstimate": -0.00048578,
-      "lowerReturn": -0.13784988,
-      "upperReturn": 0.06790166,
-      "estimatedPrice": 3.1885,
-      "lowerEstimatedPrice": 2.7503,
-      "upperEstimatedPrice": 3.4066,
+      "returnEstimate": -0.01355373,
+      "lowerReturn": -0.15,
+      "upperReturn": 0.08127808,
+      "estimatedPrice": 3.1468,
+      "lowerEstimatedPrice": 2.7115,
+      "upperEstimatedPrice": 3.4493,
       "sampleCount": 96,
       "status": "available",
       "usableObservationCount": 96,
@@ -76,7 +76,9 @@
     "status": "available",
     "sampleStepSessions": 5,
     "warnings": [
-      "Scaled-fast scenario uses 5-session sampling because the current scaled price checkpoint contains shorter price history."
+      "Scaled-fast scenario uses 5-session sampling because the current scaled price checkpoint contains shorter price history.",
+      "30-day scenario: lower return clipped to +/-8%",
+      "90-day scenario: lower return clipped to +/-15%"
     ]
   },
   "displayProjectionSource": "conservative_historical_scenario",

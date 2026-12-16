@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-12T18:56:02.724735+00:00",
+  "generatedAt": "2026-12-16T00:09:22.474913+00:00",
   "record": {
     "security": {
       "ticker": "LMRI",
@@ -10,9 +10,9 @@
       "sector": "Unknown"
     },
     "derived": {
-      "latestPrice": 15.01,
-      "dailyChangePercent": 2.9492,
-      "marketCapBillions": 1.4428,
+      "latestPrice": 15.04,
+      "dailyChangePercent": 0.602,
+      "marketCapBillions": 1.4457,
       "liabilitiesToAssets": 0.654099,
       "latestRevenueBillions": 0.7887,
       "grossMarginPercent": null,
@@ -282,7 +282,7 @@
       "shortTermDebtShare": 0.018186,
       "bookValue": 634083000.0,
       "bookValuePerShare": 6.59658,
-      "priceToBook": 2.275421,
+      "priceToBook": 2.279969,
       "retainedEarnings": -619420000.0
     },
     "balanceSheetScoringShadow": {
@@ -494,49 +494,50 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "LMRI",
-      "generatedAt": "2026-12-12T18:37:10.698055+00:00",
-      "marketDataAsOf": "2026-12-11",
-      "status": "emerging",
-      "growthSpurtScore": 61.44,
+      "generatedAt": "2026-12-15T23:41:32.855436+00:00",
+      "marketDataAsOf": "2026-12-15",
+      "status": "detected",
+      "growthSpurtScore": 78.03,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
-        "return21d": -0.05893414,
-        "return63d": 0.31782263,
-        "trendSlope21d": 0.00057468,
-        "trendSlope63d": 0.00718168,
-        "trendAnnualizedReturn63d": 5.10911768,
-        "trendFitR2_63d": 0.76466374,
-        "positiveWeekRatio63d": 0.5,
-        "trendResidualVolatility63d": 0.07160445,
-        "maxDrawdown63d": -0.16057776,
-        "downsideVolatility63d": 0.0153219,
-        "excessReturnVsSpy21d": 0.01282066,
-        "excessReturnVsSpy63d": 0.388581,
-        "trendAcceleration": -0.00396766,
-        "largestOneDayContribution63d": 0.1242526,
+        "return21d": 0.01553002,
+        "return63d": 0.29098716,
+        "trendSlope21d": 0.00181178,
+        "trendSlope63d": 0.00750004,
+        "trendAnnualizedReturn63d": 5.61943182,
+        "trendFitR2_63d": 0.82593531,
+        "positiveWeekRatio63d": 0.83333333,
+        "trendResidualVolatility63d": 0.06366135,
+        "maxDrawdown63d": -0.14236114,
+        "downsideVolatility63d": 0.01565897,
+        "excessReturnVsSpy21d": 0.1027551,
+        "excessReturnVsSpy63d": 0.37555734,
+        "trendAcceleration": -0.00435852,
+        "largestOneDayContribution63d": 0.12530602,
         "percentAboveTrendLine63d": 0.50793651
       },
       "scoreBreakdown": {
-        "directionScore": 80.0,
-        "consistencyScore": 42.1825,
-        "relativeStrengthScore": 88.109,
-        "drawdownControlScore": 46.4741,
-        "confirmationScore": 22.9872
+        "directionScore": 90.3533,
+        "consistencyScore": 67.8968,
+        "relativeStrengthScore": 100.0,
+        "drawdownControlScore": 52.5463,
+        "confirmationScore": 60.7067
       },
-      "benchmarkPercentile": 0.914838,
+      "benchmarkPercentile": 0.979624,
       "metricPercentiles": {
-        "trendSlope63d": 0.979624,
-        "trendFitR2_63d": 0.706897,
-        "excessReturnVsSpy63d": 0.962827,
-        "drawdownControlScore": 0.689655,
-        "growthSpurtScore": 0.914838
+        "trendSlope63d": 0.982759,
+        "trendFitR2_63d": 0.805643,
+        "excessReturnVsSpy63d": 0.957547,
+        "drawdownControlScore": 0.764368,
+        "growthSpurtScore": 0.979624
       },
       "reasonCodes": [
-        "GROWTH_SPURT_EMERGING",
+        "GROWTH_SPURT_DETECTED",
         "TREND_SLOPE_STRONG",
+        "TREND_CONSISTENCY_STRONG",
         "MARKET_RELATIVE_STRENGTH",
-        "TREND_TOO_VOLATILE"
+        "RECENT_TREND_CONFIRMED"
       ],
       "warnings": []
     },
@@ -3312,6 +3313,28 @@
         "volume": 368200,
         "source": "yahoo-chart",
         "adjusted_close": 15.010000228881836
+      },
+      {
+        "ticker": "LMRI",
+        "date": "2026-12-14",
+        "open": 15.050000190734863,
+        "high": 15.350000381469727,
+        "low": 14.795000076293945,
+        "close": 14.949999809265137,
+        "volume": 370500,
+        "source": "yahoo-chart",
+        "adjusted_close": 14.949999809265137
+      },
+      {
+        "ticker": "LMRI",
+        "date": "2026-12-15",
+        "open": 14.899999618530273,
+        "high": 15.274999618530273,
+        "low": 14.569999694824219,
+        "close": 15.039999961853027,
+        "volume": 806285,
+        "source": "yahoo-chart",
+        "adjusted_close": 15.039999961853027
       }
     ],
     "dataStatus": {
@@ -3346,13 +3369,13 @@
       "officialSignal": "insufficient-evidence",
       "insufficientEvidenceReason": "Insufficient scoring inputs",
       "latestFilingDate": "2026-11-12",
-      "latestScoringDate": "2026-12-11",
+      "latestScoringDate": "2026-12-15",
       "growthSpurtAvailable": true,
-      "growthSpurtStatus": "emerging",
-      "growthSpurtScore": 61.44,
-      "growthSpurtBenchmarkPercentile": 0.914838,
-      "growthSpurtMarketDataAsOf": "2026-12-11",
-      "lastPipelineRun": "2026-12-12T18:37:10.698055+00:00",
+      "growthSpurtStatus": "detected",
+      "growthSpurtScore": 78.03,
+      "growthSpurtBenchmarkPercentile": 0.979624,
+      "growthSpurtMarketDataAsOf": "2026-12-15",
+      "lastPipelineRun": "2026-12-15T23:41:32.855436+00:00",
       "balanceSheetExperimentalSignal": "neutral",
       "balanceSheetWouldChangeSignal": false
     }
