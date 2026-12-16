@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-16T03:28:33.810904+00:00",
+  "generatedAt": "2026-12-16T18:34:47.051794+00:00",
   "record": {
     "security": {
       "ticker": "ROIV",
@@ -10,9 +10,9 @@
       "sector": "Unknown"
     },
     "derived": {
-      "latestPrice": 43.94,
-      "dailyChangePercent": 0.5722,
-      "marketCapBillions": 31.8372,
+      "latestPrice": 42.77,
+      "dailyChangePercent": -1.7459,
+      "marketCapBillions": 30.9895,
       "liabilitiesToAssets": 0.07639,
       "latestRevenueBillions": 0.0083,
       "grossMarginPercent": null,
@@ -310,7 +310,7 @@
       "shortTermDebtShare": 0.03707,
       "bookValue": 4020315000.0,
       "bookValuePerShare": 5.548618,
-      "priceToBook": 7.919088,
+      "priceToBook": 7.708225,
       "retainedEarnings": -1164473000.0
     },
     "balanceSheetScoringShadow": {
@@ -525,52 +525,54 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "ROIV",
-      "generatedAt": "2026-12-16T03:07:55.049934+00:00",
-      "marketDataAsOf": "2026-12-14",
-      "status": "emerging",
-      "growthSpurtScore": 72.72,
+      "generatedAt": "2026-12-16T18:12:04.467174+00:00",
+      "marketDataAsOf": "2026-12-16",
+      "status": "not_detected",
+      "growthSpurtScore": 54.0,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
-        "return21d": 0.09877461,
-        "return63d": 0.11240503,
-        "trendSlope21d": 0.0100711,
-        "trendSlope63d": 0.00406681,
-        "trendAnnualizedReturn63d": 1.78664099,
-        "trendFitR2_63d": 0.52897178,
+        "return21d": 0.1077441,
+        "return63d": 0.06978492,
+        "trendSlope21d": 0.00739872,
+        "trendSlope63d": 0.00440321,
+        "trendAnnualizedReturn63d": 2.03317481,
+        "trendFitR2_63d": 0.62301957,
         "positiveWeekRatio63d": 0.5,
-        "trendResidualVolatility63d": 0.06549941,
-        "maxDrawdown63d": -0.16583295,
-        "downsideVolatility63d": 0.01314327,
-        "excessReturnVsSpy21d": 0.17761285,
-        "excessReturnVsSpy63d": 0.18928505,
-        "trendAcceleration": 0.00941471,
-        "largestOneDayContribution63d": 0.05281594,
+        "trendResidualVolatility63d": 0.05935377,
+        "maxDrawdown63d": -0.16142826,
+        "downsideVolatility63d": 0.01275117,
+        "excessReturnVsSpy21d": 0.17030582,
+        "excessReturnVsSpy63d": 0.15793078,
+        "trendAcceleration": 0.00567104,
+        "largestOneDayContribution63d": 0.05236393,
         "percentAboveTrendLine63d": 0.50793651
       },
       "scoreBreakdown": {
-        "directionScore": 97.7848,
-        "consistencyScore": 26.7106,
+        "directionScore": 85.3539,
+        "consistencyScore": 33.2939,
         "relativeStrengthScore": 100.0,
-        "drawdownControlScore": 44.7224,
+        "drawdownControlScore": 46.1906,
         "confirmationScore": 100.0
       },
-      "benchmarkPercentile": 0.941023,
+      "benchmarkPercentile": 0.830297,
       "metricPercentiles": {
-        "trendSlope63d": 0.915449,
-        "trendFitR2_63d": 0.474948,
-        "excessReturnVsSpy63d": 0.854298,
-        "drawdownControlScore": 0.672756,
-        "growthSpurtScore": 0.941023
+        "trendSlope63d": 0.923998,
+        "trendFitR2_63d": 0.557522,
+        "excessReturnVsSpy63d": 0.828885,
+        "drawdownControlScore": 0.697553,
+        "growthSpurtScore": 0.830297
       },
       "reasonCodes": [
-        "GROWTH_SPURT_EMERGING",
         "TREND_SLOPE_STRONG",
         "MARKET_RELATIVE_STRENGTH",
         "RECENT_TREND_CONFIRMED",
-        "TREND_TOO_VOLATILE"
+        "TREND_TOO_VOLATILE",
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
       {
@@ -14355,6 +14357,28 @@
         "volume": 9274300,
         "source": "yahoo-chart",
         "adjusted_close": 43.939998626708984
+      },
+      {
+        "ticker": "ROIV",
+        "date": "2026-12-15",
+        "open": 44.2599983215332,
+        "high": 44.46500015258789,
+        "low": 43.310001373291016,
+        "close": 43.529998779296875,
+        "volume": 8547400,
+        "source": "yahoo-chart",
+        "adjusted_close": 43.529998779296875
+      },
+      {
+        "ticker": "ROIV",
+        "date": "2026-12-16",
+        "open": 43.529998779296875,
+        "high": 43.650001525878906,
+        "low": 42.25,
+        "close": 42.77000045776367,
+        "volume": 3633565,
+        "source": "yahoo-chart",
+        "adjusted_close": 42.77000045776367
       }
     ],
     "dataStatus": {
@@ -14390,13 +14414,13 @@
       "officialSignal": "neutral",
       "insufficientEvidenceReason": null,
       "latestFilingDate": "2026-11-09",
-      "latestScoringDate": "2026-12-14",
+      "latestScoringDate": "2026-12-16",
       "growthSpurtAvailable": true,
-      "growthSpurtStatus": "emerging",
-      "growthSpurtScore": 72.72,
-      "growthSpurtBenchmarkPercentile": 0.941023,
-      "growthSpurtMarketDataAsOf": "2026-12-14",
-      "lastPipelineRun": "2026-12-16T03:07:55.049934+00:00",
+      "growthSpurtStatus": "not_detected",
+      "growthSpurtScore": 54.0,
+      "growthSpurtBenchmarkPercentile": 0.830297,
+      "growthSpurtMarketDataAsOf": "2026-12-16",
+      "lastPipelineRun": "2026-12-16T18:12:04.467174+00:00",
       "balanceSheetExperimentalSignal": "neutral",
       "balanceSheetWouldChangeSignal": false
     }

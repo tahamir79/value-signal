@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-16T03:28:33.810904+00:00",
+  "generatedAt": "2026-12-16T18:34:47.051794+00:00",
   "record": {
     "security": {
       "ticker": "SMHI",
@@ -10,9 +10,9 @@
       "sector": "Unknown"
     },
     "derived": {
-      "latestPrice": 8.11,
-      "dailyChangePercent": -1.0976,
-      "marketCapBillions": 0.2202,
+      "latestPrice": 9.255,
+      "dailyChangePercent": 0.0541,
+      "marketCapBillions": 0.2513,
       "liabilitiesToAssets": 0.603997,
       "latestRevenueBillions": 0.1738,
       "grossMarginPercent": 26.5043,
@@ -308,7 +308,7 @@
       "shortTermDebtShare": 0.0992,
       "bookValue": 243821000.0,
       "bookValuePerShare": 8.980145,
-      "priceToBook": 0.903103,
+      "priceToBook": 1.030607,
       "retainedEarnings": -230420000.0
     },
     "balanceSheetScoringShadow": {
@@ -520,49 +520,53 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "SMHI",
-      "generatedAt": "2026-12-16T03:07:55.049934+00:00",
-      "marketDataAsOf": "2026-12-14",
+      "generatedAt": "2026-12-16T18:12:04.467174+00:00",
+      "marketDataAsOf": "2026-12-16",
       "status": "not_detected",
-      "growthSpurtScore": 13.13,
+      "growthSpurtScore": 36.76,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
-        "return21d": -0.07101946,
-        "return63d": -0.15256009,
-        "trendSlope21d": 0.00540952,
-        "trendSlope63d": -0.00100368,
-        "trendAnnualizedReturn63d": -0.22347481,
-        "trendFitR2_63d": 0.09490836,
-        "positiveWeekRatio63d": 0.5,
-        "trendResidualVolatility63d": 0.06841975,
+        "return21d": 0.22097628,
+        "return63d": -0.01751592,
+        "trendSlope21d": 0.00957092,
+        "trendSlope63d": -0.00048898,
+        "trendAnnualizedReturn63d": -0.11593453,
+        "trendFitR2_63d": 0.00514317,
+        "positiveWeekRatio63d": 0.41666667,
+        "trendResidualVolatility63d": 0.07049057,
         "maxDrawdown63d": -0.28397564,
-        "downsideVolatility63d": 0.02348154,
-        "excessReturnVsSpy21d": 0.00781877,
-        "excessReturnVsSpy63d": -0.07568007,
-        "trendAcceleration": 0.00446634,
-        "largestOneDayContribution63d": 0.08683626,
+        "downsideVolatility63d": 0.02379115,
+        "excessReturnVsSpy21d": 0.283538,
+        "excessReturnVsSpy63d": 0.07062994,
+        "trendAcceleration": 0.00863089,
+        "largestOneDayContribution63d": 0.08206383,
         "percentAboveTrendLine63d": 0.50793651
       },
       "scoreBreakdown": {
-        "directionScore": 0.0,
-        "consistencyScore": 7.1825,
-        "relativeStrengthScore": 22.6757,
+        "directionScore": 20.0,
+        "consistencyScore": 2.8968,
+        "relativeStrengthScore": 96.1934,
         "drawdownControlScore": 5.3415,
-        "confirmationScore": 60.0
+        "confirmationScore": 100.0
       },
-      "benchmarkPercentile": 0.316806,
+      "benchmarkPercentile": 0.639771,
       "metricPercentiles": {
-        "trendSlope63d": 0.537578,
-        "trendFitR2_63d": 0.186326,
-        "excessReturnVsSpy63d": 0.4413,
-        "drawdownControlScore": 0.447286,
-        "growthSpurtScore": 0.316806
+        "trendSlope63d": 0.593441,
+        "trendFitR2_63d": 0.098386,
+        "excessReturnVsSpy63d": 0.660911,
+        "drawdownControlScore": 0.457574,
+        "growthSpurtScore": 0.639771
       },
       "reasonCodes": [
-        "TREND_WEAK_RELATIVE_TO_MARKET",
-        "TREND_TOO_VOLATILE"
+        "MARKET_RELATIVE_STRENGTH",
+        "RECENT_TREND_CONFIRMED",
+        "TREND_TOO_VOLATILE",
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
       {
@@ -14347,6 +14351,28 @@
         "volume": 561600,
         "source": "yahoo-chart",
         "adjusted_close": 8.109999656677246
+      },
+      {
+        "ticker": "SMHI",
+        "date": "2026-12-15",
+        "open": 9.220000267028809,
+        "high": 9.369999885559082,
+        "low": 9.210000038146973,
+        "close": 9.25,
+        "volume": 3270200,
+        "source": "yahoo-chart",
+        "adjusted_close": 9.25
+      },
+      {
+        "ticker": "SMHI",
+        "date": "2026-12-16",
+        "open": 9.279999732971191,
+        "high": 9.289999961853027,
+        "low": 9.25,
+        "close": 9.255000114440918,
+        "volume": 323043,
+        "source": "yahoo-chart",
+        "adjusted_close": 9.255000114440918
       }
     ],
     "dataStatus": {
@@ -14379,13 +14405,13 @@
       "officialSignal": "neutral",
       "insufficientEvidenceReason": null,
       "latestFilingDate": "2026-10-28",
-      "latestScoringDate": "2026-12-14",
+      "latestScoringDate": "2026-12-16",
       "growthSpurtAvailable": true,
       "growthSpurtStatus": "not_detected",
-      "growthSpurtScore": 13.13,
-      "growthSpurtBenchmarkPercentile": 0.316806,
-      "growthSpurtMarketDataAsOf": "2026-12-14",
-      "lastPipelineRun": "2026-12-16T03:07:55.049934+00:00",
+      "growthSpurtScore": 36.76,
+      "growthSpurtBenchmarkPercentile": 0.639771,
+      "growthSpurtMarketDataAsOf": "2026-12-16",
+      "lastPipelineRun": "2026-12-16T18:12:04.467174+00:00",
       "balanceSheetExperimentalSignal": "neutral",
       "balanceSheetWouldChangeSignal": false
     }
