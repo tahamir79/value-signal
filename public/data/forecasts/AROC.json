@@ -2,8 +2,8 @@
   "schemaVersion": "1.0.0",
   "ticker": "AROC",
   "companyName": "Archrock, Inc.",
-  "generatedAt": "2026-12-16T03:29:45.132143+00:00",
-  "marketDataAsOf": "2026-12-15",
+  "generatedAt": "2026-12-16T10:41:18.834837+00:00",
+  "marketDataAsOf": "2026-12-14",
   "currentPrice": 25.99,
   "analystTarget": {
     "ticker": "AROC",
@@ -20,7 +20,7 @@
     "targetHorizonLabel": null,
     "provider": "unsupported",
     "sourceAsOf": null,
-    "collectedAt": "2026-12-16T03:29:45.132143+00:00",
+    "collectedAt": "2026-12-16T10:41:18.834837+00:00",
     "status": "unsupported",
     "warnings": [
       "Current project artifacts do not include analyst consensus target fields from a contracted market-data provider."
@@ -44,16 +44,16 @@
   },
   "conservativeScenario": {
     "methodology": "valuesignal_conservative_historical_scenario_v1",
-    "generatedAt": "2026-12-16T03:29:45.132143+00:00",
-    "marketDataAsOf": "2026-12-15",
+    "generatedAt": "2026-12-16T10:41:18.834837+00:00",
+    "marketDataAsOf": "2026-12-14",
     "currentPrice": 25.99,
     "horizon30Day": {
-      "returnEstimate": -0.00325002,
-      "lowerReturn": -0.05666766,
-      "upperReturn": 0.07225472,
-      "estimatedPrice": 25.9055,
-      "lowerEstimatedPrice": 24.5172,
-      "upperEstimatedPrice": 27.8679,
+      "returnEstimate": 0.00769523,
+      "lowerReturn": -0.04984369,
+      "upperReturn": 0.08,
+      "estimatedPrice": 26.19,
+      "lowerEstimatedPrice": 24.6946,
+      "upperEstimatedPrice": 28.0692,
       "sampleCount": 104,
       "status": "available",
       "usableObservationCount": 104,
@@ -61,12 +61,12 @@
       "unavailableReason": null
     },
     "horizon90Day": {
-      "returnEstimate": 0.00918213,
-      "lowerReturn": -0.07873041,
-      "upperReturn": 0.11094296,
-      "estimatedPrice": 26.2286,
-      "lowerEstimatedPrice": 23.9438,
-      "upperEstimatedPrice": 28.8734,
+      "returnEstimate": 0.01015386,
+      "lowerReturn": -0.08703735,
+      "upperReturn": 0.12588646,
+      "estimatedPrice": 26.2539,
+      "lowerEstimatedPrice": 23.7279,
+      "upperEstimatedPrice": 29.2618,
       "sampleCount": 96,
       "status": "available",
       "usableObservationCount": 96,
@@ -76,7 +76,8 @@
     "status": "available",
     "sampleStepSessions": 5,
     "warnings": [
-      "Scaled-fast scenario uses 5-session sampling because the current scaled price checkpoint contains shorter price history."
+      "Scaled-fast scenario uses 5-session sampling because the current scaled price checkpoint contains shorter price history.",
+      "30-day scenario: upper return clipped to +/-8%"
     ]
   },
   "displayProjectionSource": "conservative_historical_scenario",

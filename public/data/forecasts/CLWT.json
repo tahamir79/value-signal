@@ -2,8 +2,8 @@
   "schemaVersion": "1.0.0",
   "ticker": "CLWT",
   "companyName": "EURO TECH HOLDINGS CO LTD",
-  "generatedAt": "2026-12-16T03:29:45.132143+00:00",
-  "marketDataAsOf": "2026-12-15",
+  "generatedAt": "2026-12-16T10:41:18.834837+00:00",
+  "marketDataAsOf": "2026-12-14",
   "currentPrice": 1.2,
   "analystTarget": {
     "ticker": "CLWT",
@@ -20,7 +20,7 @@
     "targetHorizonLabel": null,
     "provider": "unsupported",
     "sourceAsOf": null,
-    "collectedAt": "2026-12-16T03:29:45.132143+00:00",
+    "collectedAt": "2026-12-16T10:41:18.834837+00:00",
     "status": "unsupported",
     "warnings": [
       "Current project artifacts do not include analyst consensus target fields from a contracted market-data provider."
@@ -44,16 +44,16 @@
   },
   "conservativeScenario": {
     "methodology": "valuesignal_conservative_historical_scenario_v1",
-    "generatedAt": "2026-12-16T03:29:45.132143+00:00",
-    "marketDataAsOf": "2026-12-15",
+    "generatedAt": "2026-12-16T10:41:18.834837+00:00",
+    "marketDataAsOf": "2026-12-14",
     "currentPrice": 1.2,
     "horizon30Day": {
-      "returnEstimate": -0.00530303,
-      "lowerReturn": -0.07905514,
-      "upperReturn": 0.06047606,
-      "estimatedPrice": 1.1936,
-      "lowerEstimatedPrice": 1.1051,
-      "upperEstimatedPrice": 1.2726,
+      "returnEstimate": 0.0,
+      "lowerReturn": -0.08,
+      "upperReturn": 0.06041661,
+      "estimatedPrice": 1.2,
+      "lowerEstimatedPrice": 1.104,
+      "upperEstimatedPrice": 1.2725,
       "sampleCount": 104,
       "status": "available",
       "usableObservationCount": 104,
@@ -61,12 +61,12 @@
       "unavailableReason": null
     },
     "horizon90Day": {
-      "returnEstimate": -0.01918701,
-      "lowerReturn": -0.13636361,
-      "upperReturn": 0.08658502,
-      "estimatedPrice": 1.177,
-      "lowerEstimatedPrice": 1.0364,
-      "upperEstimatedPrice": 1.3039,
+      "returnEstimate": -0.02573105,
+      "lowerReturn": -0.12979407,
+      "upperReturn": 0.07611919,
+      "estimatedPrice": 1.1691,
+      "lowerEstimatedPrice": 1.0442,
+      "upperEstimatedPrice": 1.2913,
       "sampleCount": 96,
       "status": "available",
       "usableObservationCount": 96,
@@ -76,7 +76,8 @@
     "status": "available",
     "sampleStepSessions": 5,
     "warnings": [
-      "Scaled-fast scenario uses 5-session sampling because the current scaled price checkpoint contains shorter price history."
+      "Scaled-fast scenario uses 5-session sampling because the current scaled price checkpoint contains shorter price history.",
+      "30-day scenario: lower return clipped to +/-8%"
     ]
   },
   "displayProjectionSource": "conservative_historical_scenario",
