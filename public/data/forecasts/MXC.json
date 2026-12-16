@@ -2,8 +2,8 @@
   "schemaVersion": "1.0.0",
   "ticker": "MXC",
   "companyName": "MEXCO ENERGY CORP",
-  "generatedAt": "2026-12-16T10:41:18.834837+00:00",
-  "marketDataAsOf": "2026-12-15",
+  "generatedAt": "2026-12-16T15:03:49.434187+00:00",
+  "marketDataAsOf": "2026-12-16",
   "currentPrice": 9.25,
   "analystTarget": {
     "ticker": "MXC",
@@ -20,7 +20,7 @@
     "targetHorizonLabel": null,
     "provider": "unsupported",
     "sourceAsOf": null,
-    "collectedAt": "2026-12-16T10:41:18.834837+00:00",
+    "collectedAt": "2026-12-16T15:03:49.434187+00:00",
     "status": "unsupported",
     "warnings": [
       "Current project artifacts do not include analyst consensus target fields from a contracted market-data provider."
@@ -44,16 +44,16 @@
   },
   "conservativeScenario": {
     "methodology": "valuesignal_conservative_historical_scenario_v1",
-    "generatedAt": "2026-12-16T10:41:18.834837+00:00",
-    "marketDataAsOf": "2026-12-15",
+    "generatedAt": "2026-12-16T15:03:49.434187+00:00",
+    "marketDataAsOf": "2026-12-16",
     "currentPrice": 9.25,
     "horizon30Day": {
-      "returnEstimate": -0.00732444,
+      "returnEstimate": -0.00476722,
       "lowerReturn": -0.08,
-      "upperReturn": 0.07536895,
-      "estimatedPrice": 9.1822,
+      "upperReturn": 0.07775634,
+      "estimatedPrice": 9.2059,
       "lowerEstimatedPrice": 8.51,
-      "upperEstimatedPrice": 9.9472,
+      "upperEstimatedPrice": 9.9692,
       "sampleCount": 104,
       "status": "available",
       "usableObservationCount": 104,
@@ -61,12 +61,12 @@
       "unavailableReason": null
     },
     "horizon90Day": {
-      "returnEstimate": 0.035673,
-      "lowerReturn": -0.1177026,
-      "upperReturn": 0.14683924,
-      "estimatedPrice": 9.58,
-      "lowerEstimatedPrice": 8.1613,
-      "upperEstimatedPrice": 10.6083,
+      "returnEstimate": 0.03516437,
+      "lowerReturn": -0.15,
+      "upperReturn": 0.15,
+      "estimatedPrice": 9.5753,
+      "lowerEstimatedPrice": 7.8625,
+      "upperEstimatedPrice": 10.6375,
       "sampleCount": 96,
       "status": "available",
       "usableObservationCount": 96,
@@ -77,7 +77,9 @@
     "sampleStepSessions": 5,
     "warnings": [
       "Scaled-fast scenario uses 5-session sampling because the current scaled price checkpoint contains shorter price history.",
-      "30-day scenario: lower return clipped to +/-8%"
+      "30-day scenario: lower return clipped to +/-8%",
+      "90-day scenario: lower return clipped to +/-15%",
+      "90-day scenario: upper return clipped to +/-15%"
     ]
   },
   "displayProjectionSource": "conservative_historical_scenario",
