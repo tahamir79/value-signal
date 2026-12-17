@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-16T10:40:04.557160+00:00",
+  "generatedAt": "2026-12-17T03:41:38.125499+00:00",
   "record": {
     "security": {
       "ticker": "AMLX",
@@ -10,9 +10,9 @@
       "sector": "Unknown"
     },
     "derived": {
-      "latestPrice": 31.64,
-      "dailyChangePercent": 3.7377,
-      "marketCapBillions": 4.0677,
+      "latestPrice": 34.24,
+      "dailyChangePercent": 2.2395,
+      "marketCapBillions": 4.402,
       "liabilitiesToAssets": 0.042017,
       "latestRevenueBillions": null,
       "grossMarginPercent": null,
@@ -273,7 +273,7 @@
       "shortTermDebtShare": null,
       "bookValue": 753736000.0,
       "bookValuePerShare": 5.86278,
-      "priceToBook": 5.396757,
+      "priceToBook": 5.840233,
       "retainedEarnings": -881623000.0
     },
     "balanceSheetScoringShadow": {
@@ -492,51 +492,54 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "AMLX",
-      "generatedAt": "2026-12-16T10:19:53.117548+00:00",
-      "marketDataAsOf": "2026-12-14",
+      "generatedAt": "2026-12-17T03:22:44.856971+00:00",
+      "marketDataAsOf": "2026-12-16",
       "status": "not_detected",
-      "growthSpurtScore": 44.86,
+      "growthSpurtScore": 54.0,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
-        "return21d": 0.05961148,
-        "return63d": -0.04555059,
-        "trendSlope21d": 0.00779771,
-        "trendSlope63d": 0.00081194,
-        "trendAnnualizedReturn63d": 0.22704413,
-        "trendFitR2_63d": 0.0054684,
-        "positiveWeekRatio63d": 0.41666667,
-        "trendResidualVolatility63d": 0.06784678,
-        "maxDrawdown63d": -0.23335293,
-        "downsideVolatility63d": 0.02230758,
-        "excessReturnVsSpy21d": 0.13844971,
-        "excessReturnVsSpy63d": 0.03132943,
-        "trendAcceleration": 0.00922709,
-        "largestOneDayContribution63d": 0.04588495,
+        "return21d": 0.23165477,
+        "return63d": 0.00883922,
+        "trendSlope21d": 0.00994408,
+        "trendSlope63d": 0.00167507,
+        "trendAnnualizedReturn63d": 0.52518945,
+        "trendFitR2_63d": 0.10237523,
+        "positiveWeekRatio63d": 0.58333333,
+        "trendResidualVolatility63d": 0.06523188,
+        "maxDrawdown63d": -0.21151514,
+        "downsideVolatility63d": 0.02241235,
+        "excessReturnVsSpy21d": 0.29084794,
+        "excessReturnVsSpy63d": 0.09370847,
+        "trendAcceleration": 0.01028177,
+        "largestOneDayContribution63d": 0.04599693,
         "percentAboveTrendLine63d": 0.50793651
       },
       "scoreBreakdown": {
-        "directionScore": 49.1914,
-        "consistencyScore": 2.8968,
-        "relativeStrengthScore": 80.2276,
-        "drawdownControlScore": 22.2157,
+        "directionScore": 67.5781,
+        "consistencyScore": 14.3254,
+        "relativeStrengthScore": 100.0,
+        "drawdownControlScore": 29.495,
         "confirmationScore": 100.0
       },
-      "benchmarkPercentile": 0.726209,
+      "benchmarkPercentile": 0.845974,
       "metricPercentiles": {
-        "trendSlope63d": 0.75663,
-        "trendFitR2_63d": 0.087884,
-        "excessReturnVsSpy63d": 0.637122,
-        "drawdownControlScore": 0.530941,
-        "growthSpurtScore": 0.726209
+        "trendSlope63d": 0.814545,
+        "trendFitR2_63d": 0.168312,
+        "excessReturnVsSpy63d": 0.74375,
+        "drawdownControlScore": 0.572468,
+        "growthSpurtScore": 0.845974
       },
       "reasonCodes": [
         "TREND_SLOPE_STRONG",
         "MARKET_RELATIVE_STRENGTH",
         "RECENT_TREND_CONFIRMED",
-        "TREND_TOO_VOLATILE"
+        "TREND_TOO_VOLATILE",
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
       {
@@ -14156,6 +14159,28 @@
         "volume": 1039400,
         "source": "yahoo-chart",
         "adjusted_close": 31.639999389648438
+      },
+      {
+        "ticker": "AMLX",
+        "date": "2026-12-15",
+        "open": 32.220001220703125,
+        "high": 34.11000061035156,
+        "low": 32.220001220703125,
+        "close": 33.4900016784668,
+        "volume": 1518100,
+        "source": "yahoo-chart",
+        "adjusted_close": 33.4900016784668
+      },
+      {
+        "ticker": "AMLX",
+        "date": "2026-12-16",
+        "open": 33.61000061035156,
+        "high": 34.439998626708984,
+        "low": 32.86000061035156,
+        "close": 34.2400016784668,
+        "volume": 1871900,
+        "source": "yahoo-chart",
+        "adjusted_close": 34.2400016784668
       }
     ],
     "dataStatus": {
@@ -14193,13 +14218,13 @@
       "officialSignal": "insufficient-evidence",
       "insufficientEvidenceReason": "Insufficient scoring inputs",
       "latestFilingDate": "2026-11-05",
-      "latestScoringDate": "2026-12-14",
+      "latestScoringDate": "2026-12-16",
       "growthSpurtAvailable": true,
       "growthSpurtStatus": "not_detected",
-      "growthSpurtScore": 44.86,
-      "growthSpurtBenchmarkPercentile": 0.726209,
-      "growthSpurtMarketDataAsOf": "2026-12-14",
-      "lastPipelineRun": "2026-12-16T10:19:53.117548+00:00",
+      "growthSpurtScore": 54.0,
+      "growthSpurtBenchmarkPercentile": 0.845974,
+      "growthSpurtMarketDataAsOf": "2026-12-16",
+      "lastPipelineRun": "2026-12-17T03:22:44.856971+00:00",
       "balanceSheetExperimentalSignal": "neutral",
       "balanceSheetWouldChangeSignal": false
     }

@@ -1,12 +1,12 @@
 {
   "schemaVersion": "3.0.0",
-  "generatedAt": "2026-12-16T18:35:52.237576+00:00",
-  "corpusHash": "4459b7599588d32e1605e41d920b7cdfb3f9a13fb08be2e891961112f3a694f7",
+  "generatedAt": "2026-12-17T03:42:37.799260+00:00",
+  "corpusHash": "a6ef69f6a69c80e3fe28900cbbab260b1f45ea683e3261ffb13999bac5002c1a",
   "status": "partial_success",
   "indexMode": "per_ticker",
-  "documentCount": 1224988,
-  "termCount": 19221741,
-  "tickerCount": 4780,
+  "documentCount": 1225854,
+  "termCount": 19236765,
+  "tickerCount": 4783,
   "tickers": {
     "A": {
       "path": "public/data/search/A.json",
@@ -28687,6 +28687,24 @@
       "documentCount": 243,
       "termCount": 4283,
       "latestFilingDate": "2026-11-03"
+    },
+    "DRMAQ": {
+      "path": "public/data/search/DRMAQ.json",
+      "documentCount": 309,
+      "termCount": 5612,
+      "latestFilingDate": "2026-11-10"
+    },
+    "RBOT": {
+      "path": "public/data/search/RBOT.json",
+      "documentCount": 286,
+      "termCount": 4920,
+      "latestFilingDate": "2026-04-30"
+    },
+    "SLTE": {
+      "path": "public/data/search/SLTE.json",
+      "documentCount": 271,
+      "termCount": 4492,
+      "latestFilingDate": "2026-11-12"
     }
   },
   "errors": [
@@ -35085,22 +35103,43 @@
     {
       "ticker": "ZYMX",
       "message": "NO_SEARCHABLE_FILING_CHUNKS"
+    },
+    {
+      "ticker": "EAC",
+      "message": "NO_SEARCHABLE_FILING_CHUNKS"
+    },
+    {
+      "ticker": "UCAI",
+      "message": "NO_SEARCHABLE_FILING_CHUNKS"
     }
   ],
   "batchAware": true,
   "lastBatch": {
-    "generatedAt": "2026-12-16T18:35:42.183608+00:00",
+    "generatedAt": "2026-12-17T03:42:30.165457+00:00",
     "universe": "data/universe/universe.json",
     "batchSize": 50,
     "batchIndex": null,
     "force": false,
-    "selectedTickers": [],
-    "indexedTickers": [],
-    "failedTickers": [],
-    "requested": 0,
-    "indexed": 0,
-    "failed": 0,
-    "remainingUnindexed": 1459,
+    "selectedTickers": [
+      "DRMAQ",
+      "EAC",
+      "RBOT",
+      "SLTE",
+      "UCAI"
+    ],
+    "indexedTickers": [
+      "DRMAQ",
+      "RBOT",
+      "SLTE"
+    ],
+    "failedTickers": [
+      "EAC",
+      "UCAI"
+    ],
+    "requested": 5,
+    "indexed": 3,
+    "failed": 2,
+    "remainingUnindexed": 1456,
     "remainingUnattempted": 0,
     "finished": true
   }
