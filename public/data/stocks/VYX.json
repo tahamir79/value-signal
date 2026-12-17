@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-16T18:34:47.051794+00:00",
+  "generatedAt": "2026-12-17T14:49:24.758380+00:00",
   "record": {
     "security": {
       "ticker": "VYX",
@@ -10,9 +10,9 @@
       "sector": "Unknown"
     },
     "derived": {
-      "latestPrice": 8.075,
-      "dailyChangePercent": 0.6858,
-      "marketCapBillions": 1.0971,
+      "latestPrice": 8.045,
+      "dailyChangePercent": -0.8015,
+      "marketCapBillions": 1.093,
       "liabilitiesToAssets": 0.692817,
       "latestRevenueBillions": 2.687,
       "grossMarginPercent": 5.5452,
@@ -318,7 +318,7 @@
       "shortTermDebtShare": 0.0,
       "bookValue": 952000000.0,
       "bookValuePerShare": 7.007197,
-      "priceToBook": 1.152387,
+      "priceToBook": 1.148105,
       "retainedEarnings": 571000000.0
     },
     "balanceSheetScoringShadow": {
@@ -528,63 +528,56 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "VYX",
-      "generatedAt": "2026-12-16T18:12:04.467174+00:00",
-      "marketDataAsOf": "2026-12-16",
+      "generatedAt": "2026-12-17T14:33:01.826584+00:00",
+      "marketDataAsOf": "2026-12-17",
       "status": "not_detected",
-      "growthSpurtScore": 51.49,
+      "growthSpurtScore": 50.48,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
-        "return21d": -0.22355768,
-        "return63d": 0.16354463,
-        "trendSlope21d": -0.0095767,
-        "trendSlope63d": 0.00755124,
-        "trendAnnualizedReturn63d": 5.70539801,
-        "trendFitR2_63d": 0.63564363,
+        "return21d": -0.17571722,
+        "return63d": 0.19362023,
+        "trendSlope21d": -0.01295964,
+        "trendSlope63d": 0.00727143,
+        "trendAnnualizedReturn63d": 5.24886764,
+        "trendFitR2_63d": 0.57801643,
         "positiveWeekRatio63d": 0.66666667,
-        "trendResidualVolatility63d": 0.09363075,
+        "trendResidualVolatility63d": 0.09934743,
         "maxDrawdown63d": -0.25256283,
-        "downsideVolatility63d": 0.02320082,
-        "excessReturnVsSpy21d": -0.16099597,
-        "excessReturnVsSpy63d": 0.2516905,
-        "trendAcceleration": -0.02125687,
-        "largestOneDayContribution63d": 0.04825174,
+        "downsideVolatility63d": 0.02321614,
+        "excessReturnVsSpy21d": -0.14034235,
+        "excessReturnVsSpy63d": 0.26603811,
+        "trendAcceleration": -0.02473978,
+        "largestOneDayContribution63d": 0.04993943,
         "percentAboveTrendLine63d": 0.50793651
       },
       "scoreBreakdown": {
         "directionScore": 80.0,
-        "consistencyScore": 48.4633,
+        "consistencyScore": 44.4294,
         "relativeStrengthScore": 65.0,
         "drawdownControlScore": 15.8124,
         "confirmationScore": 0.0
       },
-      "benchmarkPercentile": 0.769391,
+      "benchmarkPercentile": 0.764092,
       "metricPercentiles": {
-        "trendSlope63d": 0.976575,
-        "trendFitR2_63d": 0.568974,
-        "excessReturnVsSpy63d": 0.897959,
-        "drawdownControlScore": 0.507548,
-        "growthSpurtScore": 0.769391
+        "trendSlope63d": 0.975992,
+        "trendFitR2_63d": 0.521399,
+        "excessReturnVsSpy63d": 0.90566,
+        "drawdownControlScore": 0.503132,
+        "growthSpurtScore": 0.764092
       },
       "reasonCodes": [
         "TREND_SLOPE_STRONG",
         "TREND_CONSISTENCY_STRONG",
-        "MARKET_RELATIVE_STRENGTH"
+        "MARKET_RELATIVE_STRENGTH",
+        "TREND_TOO_VOLATILE",
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
-      {
-        "ticker": "VYX",
-        "date": "2021-12-16",
-        "open": 24.20245361328125,
-        "high": 24.889570236206055,
-        "low": 23.785276412963867,
-        "close": 23.932514190673828,
-        "volume": 3427401,
-        "source": "yahoo-chart",
-        "adjusted_close": 23.932514190673828
-      },
       {
         "ticker": "VYX",
         "date": "2021-12-17",
@@ -14372,12 +14365,23 @@
         "ticker": "VYX",
         "date": "2026-12-16",
         "open": 7.900000095367432,
-        "high": 8.170000076293945,
-        "low": 7.82859992980957,
-        "close": 8.074999809265137,
-        "volume": 750671,
+        "high": 8.180000305175781,
+        "low": 7.829999923706055,
+        "close": 8.109999656677246,
+        "volume": 2064200,
         "source": "yahoo-chart",
-        "adjusted_close": 8.074999809265137
+        "adjusted_close": 8.109999656677246
+      },
+      {
+        "ticker": "VYX",
+        "date": "2026-12-17",
+        "open": 8.039999961853027,
+        "high": 8.130000114440918,
+        "low": 8.020000457763672,
+        "close": 8.045000076293945,
+        "volume": 48889,
+        "source": "yahoo-chart",
+        "adjusted_close": 8.045000076293945
       }
     ],
     "dataStatus": {
@@ -14410,13 +14414,13 @@
       "officialSignal": "neutral",
       "insufficientEvidenceReason": null,
       "latestFilingDate": "2026-11-05",
-      "latestScoringDate": "2026-12-16",
+      "latestScoringDate": "2026-12-17",
       "growthSpurtAvailable": true,
       "growthSpurtStatus": "not_detected",
-      "growthSpurtScore": 51.49,
-      "growthSpurtBenchmarkPercentile": 0.769391,
-      "growthSpurtMarketDataAsOf": "2026-12-16",
-      "lastPipelineRun": "2026-12-16T18:12:04.467174+00:00",
+      "growthSpurtScore": 50.48,
+      "growthSpurtBenchmarkPercentile": 0.764092,
+      "growthSpurtMarketDataAsOf": "2026-12-17",
+      "lastPipelineRun": "2026-12-17T14:33:01.826584+00:00",
       "balanceSheetExperimentalSignal": "neutral",
       "balanceSheetWouldChangeSignal": false
     }
