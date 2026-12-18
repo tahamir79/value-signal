@@ -2,9 +2,9 @@
   "schemaVersion": "1.0.0",
   "ticker": "SMHB",
   "companyName": "UBS AG",
-  "generatedAt": "2026-12-18T10:18:47.787406+00:00",
-  "marketDataAsOf": "2026-12-16",
-  "currentPrice": 2.73,
+  "generatedAt": "2026-12-18T14:38:54.778014+00:00",
+  "marketDataAsOf": "2026-12-17",
+  "currentPrice": 2.725,
   "analystTarget": {
     "ticker": "SMHB",
     "targetLow": null,
@@ -12,7 +12,7 @@
     "targetMedian": null,
     "targetHigh": null,
     "analystCount": null,
-    "currentPriceAtCollection": 2.73000002,
+    "currentPriceAtCollection": 2.7249999,
     "impliedReturnToMean": null,
     "horizonDays": null,
     "horizonLabel": null,
@@ -20,7 +20,7 @@
     "targetHorizonLabel": null,
     "provider": "unsupported",
     "sourceAsOf": null,
-    "collectedAt": "2026-12-18T10:18:47.787406+00:00",
+    "collectedAt": "2026-12-18T14:38:54.778014+00:00",
     "status": "unsupported",
     "warnings": [
       "Current project artifacts do not include analyst consensus target fields from a contracted market-data provider."
@@ -30,58 +30,59 @@
     "returnEstimate": 0.0,
     "lowerReturn": -0.04877058,
     "upperReturn": 0.0512711,
-    "estimatedPrice": 2.73,
-    "lowerEstimatedPrice": 2.5969,
-    "upperEstimatedPrice": 2.87
+    "estimatedPrice": 2.725,
+    "lowerEstimatedPrice": 2.5921,
+    "upperEstimatedPrice": 2.8647
   },
   "horizon90Day": {
     "returnEstimate": 0.0,
     "lowerReturn": -0.04877058,
     "upperReturn": 0.0512711,
-    "estimatedPrice": 2.73,
-    "lowerEstimatedPrice": 2.5969,
-    "upperEstimatedPrice": 2.87
+    "estimatedPrice": 2.725,
+    "lowerEstimatedPrice": 2.5921,
+    "upperEstimatedPrice": 2.8647
   },
   "conservativeScenario": {
     "methodology": "valuesignal_conservative_historical_scenario_v1",
-    "generatedAt": "2026-12-18T10:18:47.787406+00:00",
-    "marketDataAsOf": "2026-12-16",
-    "currentPrice": 2.73,
+    "generatedAt": "2026-12-18T14:38:54.778014+00:00",
+    "marketDataAsOf": "2026-12-17",
+    "currentPrice": 2.725,
     "horizon30Day": {
-      "returnEstimate": -0.00071136,
-      "lowerReturn": -0.08,
-      "upperReturn": 0.05702918,
-      "estimatedPrice": 2.7281,
-      "lowerEstimatedPrice": 2.5116,
-      "upperEstimatedPrice": 2.8857,
-      "sampleCount": 104,
-      "status": "available",
-      "usableObservationCount": 104,
+      "returnEstimate": null,
+      "lowerReturn": null,
+      "upperReturn": null,
+      "estimatedPrice": null,
+      "lowerEstimatedPrice": null,
+      "upperEstimatedPrice": null,
+      "sampleCount": 0,
+      "status": "insufficient_data",
+      "usableObservationCount": 0,
       "requiredObservationCount": 24,
-      "unavailableReason": null
+      "unavailableReason": "Not enough 30-day history: 0 of 24 required observations."
     },
     "horizon90Day": {
-      "returnEstimate": -0.02555683,
-      "lowerReturn": -0.11451358,
-      "upperReturn": 0.08005702,
-      "estimatedPrice": 2.6602,
-      "lowerEstimatedPrice": 2.4174,
-      "upperEstimatedPrice": 2.9486,
-      "sampleCount": 96,
-      "status": "available",
-      "usableObservationCount": 96,
+      "returnEstimate": null,
+      "lowerReturn": null,
+      "upperReturn": null,
+      "estimatedPrice": null,
+      "lowerEstimatedPrice": null,
+      "upperEstimatedPrice": null,
+      "sampleCount": 0,
+      "status": "insufficient_data",
+      "usableObservationCount": 0,
       "requiredObservationCount": 12,
-      "unavailableReason": null
+      "unavailableReason": "Not enough 90-day history: 0 of 12 required observations."
     },
-    "status": "available",
+    "status": "insufficient_data",
     "sampleStepSessions": 5,
     "warnings": [
       "Scaled-fast scenario uses 5-session sampling because the current scaled price checkpoint contains shorter price history.",
-      "30-day scenario: lower return clipped to +/-8%"
+      "Not enough 30-day history: 0 of 24 required observations.",
+      "Not enough 90-day history: 0 of 12 required observations."
     ]
   },
-  "displayProjectionSource": "conservative_historical_scenario",
-  "displayProjectionReason": "Selected forecast model is a baseline benchmark; displaying the conservative historical scenario.",
+  "displayProjectionSource": "unavailable",
+  "displayProjectionReason": "Scaled-fast scenario uses 5-session sampling because the current scaled price checkpoint contains shorter price history.",
   "model30Day": {
     "name": "zero-return baseline",
     "version": "1.0.0",
