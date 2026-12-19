@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-18T10:16:52.273774+00:00",
+  "generatedAt": "2026-12-19T09:47:52.766918+00:00",
   "record": {
     "security": {
       "ticker": "FOUR",
@@ -10,9 +10,9 @@
       "sector": "Unknown"
     },
     "derived": {
-      "latestPrice": 38.96,
-      "dailyChangePercent": 2.6614,
-      "marketCapBillions": 2.9198,
+      "latestPrice": 40.98,
+      "dailyChangePercent": 5.1848,
+      "marketCapBillions": 3.0712,
       "liabilitiesToAssets": 0.833157,
       "latestRevenueBillions": 4.18,
       "grossMarginPercent": 6.6603,
@@ -320,7 +320,7 @@
       "shortTermDebtShare": 0.105984,
       "bookValue": 1453000000.0,
       "bookValuePerShare": 19.387824,
-      "priceToBook": 2.009509,
+      "priceToBook": 2.113698,
       "retainedEarnings": -690000000.0
     },
     "balanceSheetScoringShadow": {
@@ -532,50 +532,53 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "FOUR",
-      "generatedAt": "2026-12-18T09:56:53.895927+00:00",
-      "marketDataAsOf": "2026-12-17",
+      "generatedAt": "2026-12-19T09:28:53.850841+00:00",
+      "marketDataAsOf": "2026-12-18",
       "status": "not_detected",
-      "growthSpurtScore": 31.6,
+      "growthSpurtScore": 43.71,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
-        "return21d": -0.05916447,
-        "return63d": -0.0005131,
-        "trendSlope21d": -0.00518262,
-        "trendSlope63d": 0.00183195,
-        "trendAnnualizedReturn63d": 0.58669317,
-        "trendFitR2_63d": 0.27060016,
-        "positiveWeekRatio63d": 0.41666667,
-        "trendResidualVolatility63d": 0.05337709,
+        "return21d": 0.00465797,
+        "return63d": 0.0408941,
+        "trendSlope21d": -0.00541383,
+        "trendSlope63d": 0.00182979,
+        "trendAnnualizedReturn63d": 0.58582675,
+        "trendFitR2_63d": 0.26775877,
+        "positiveWeekRatio63d": 0.5,
+        "trendResidualVolatility63d": 0.05343757,
         "maxDrawdown63d": -0.18258792,
-        "downsideVolatility63d": 0.01711281,
-        "excessReturnVsSpy21d": -0.041006,
-        "excessReturnVsSpy63d": 0.05534951,
-        "trendAcceleration": -0.00886074,
-        "largestOneDayContribution63d": 0.04979303,
+        "downsideVolatility63d": 0.01696796,
+        "excessReturnVsSpy21d": 0.00525849,
+        "excessReturnVsSpy63d": 0.09744025,
+        "trendAcceleration": -0.00911013,
+        "largestOneDayContribution63d": 0.04846325,
         "percentAboveTrendLine63d": 0.50793651
       },
       "scoreBreakdown": {
-        "directionScore": 45.0,
-        "consistencyScore": 4.929,
-        "relativeStrengthScore": 54.9857,
+        "directionScore": 60.0328,
+        "consistencyScore": 8.9938,
+        "relativeStrengthScore": 84.8006,
         "drawdownControlScore": 39.1374,
-        "confirmationScore": 0.0
+        "confirmationScore": 6.2106
       },
-      "benchmarkPercentile": 0.588959,
+      "benchmarkPercentile": 0.731433,
       "metricPercentiles": {
-        "trendSlope63d": 0.840921,
-        "trendFitR2_63d": 0.284668,
-        "excessReturnVsSpy63d": 0.688155,
-        "drawdownControlScore": 0.669283,
-        "growthSpurtScore": 0.588959
+        "trendSlope63d": 0.839435,
+        "trendFitR2_63d": 0.284519,
+        "excessReturnVsSpy63d": 0.794025,
+        "drawdownControlScore": 0.673117,
+        "growthSpurtScore": 0.731433
       },
       "reasonCodes": [
         "TREND_SLOPE_STRONG",
-        "TREND_WEAK_RELATIVE_TO_MARKET",
-        "TREND_TOO_VOLATILE"
+        "MARKET_RELATIVE_STRENGTH",
+        "TREND_TOO_VOLATILE",
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
       {
@@ -14371,6 +14374,17 @@
         "volume": 1575900,
         "source": "yahoo-chart",
         "adjusted_close": 38.959999084472656
+      },
+      {
+        "ticker": "FOUR",
+        "date": "2026-12-18",
+        "open": 39.040000915527344,
+        "high": 41.314998626708984,
+        "low": 38.880001068115234,
+        "close": 40.97999954223633,
+        "volume": 2169800,
+        "source": "yahoo-chart",
+        "adjusted_close": 40.97999954223633
       }
     ],
     "dataStatus": {
@@ -14407,13 +14421,13 @@
       "officialSignal": "value-trap-risk",
       "insufficientEvidenceReason": null,
       "latestFilingDate": "2026-11-05",
-      "latestScoringDate": "2026-12-17",
+      "latestScoringDate": "2026-12-18",
       "growthSpurtAvailable": true,
       "growthSpurtStatus": "not_detected",
-      "growthSpurtScore": 31.6,
-      "growthSpurtBenchmarkPercentile": 0.588959,
-      "growthSpurtMarketDataAsOf": "2026-12-17",
-      "lastPipelineRun": "2026-12-18T09:56:53.895927+00:00",
+      "growthSpurtScore": 43.71,
+      "growthSpurtBenchmarkPercentile": 0.731433,
+      "growthSpurtMarketDataAsOf": "2026-12-18",
+      "lastPipelineRun": "2026-12-19T09:28:53.850841+00:00",
       "balanceSheetExperimentalSignal": "value-trap-risk",
       "balanceSheetWouldChangeSignal": false
     }
