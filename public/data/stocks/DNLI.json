@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-18T03:01:12.734456+00:00",
+  "generatedAt": "2026-12-19T02:45:48.100714+00:00",
   "record": {
     "security": {
       "ticker": "DNLI",
@@ -10,9 +10,9 @@
       "sector": "Unknown"
     },
     "derived": {
-      "latestPrice": 23.43,
-      "dailyChangePercent": -2.0485,
-      "marketCapBillions": 3.7556,
+      "latestPrice": 22.39,
+      "dailyChangePercent": -3.5745,
+      "marketCapBillions": 3.5889,
       "liabilitiesToAssets": 0.262451,
       "latestRevenueBillions": 0.0214,
       "grossMarginPercent": null,
@@ -282,7 +282,7 @@
       "shortTermDebtShare": null,
       "bookValue": 926387000.0,
       "bookValuePerShare": 5.779424,
-      "priceToBook": 4.054037,
+      "priceToBook": 3.874089,
       "retainedEarnings": -2237398000.0
     },
     "balanceSheetScoringShadow": {
@@ -498,52 +498,54 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "DNLI",
-      "generatedAt": "2026-12-18T02:37:24.303611+00:00",
-      "marketDataAsOf": "2026-12-16",
-      "status": "emerging",
-      "growthSpurtScore": 69.35,
+      "generatedAt": "2026-12-19T02:28:01.837118+00:00",
+      "marketDataAsOf": "2026-12-18",
+      "status": "not_detected",
+      "growthSpurtScore": 54.0,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
-        "return21d": 0.2959071,
-        "return63d": 0.16393449,
-        "trendSlope21d": 0.01255989,
-        "trendSlope63d": 0.00215607,
-        "trendAnnualizedReturn63d": 0.7217285,
-        "trendFitR2_63d": 0.22365306,
-        "positiveWeekRatio63d": 0.58333333,
-        "trendResidualVolatility63d": 0.07013168,
+        "return21d": 0.21684782,
+        "return63d": 0.09379581,
+        "trendSlope21d": 0.00874766,
+        "trendSlope63d": 0.00252902,
+        "trendAnnualizedReturn63d": 0.89139101,
+        "trendFitR2_63d": 0.29093238,
+        "positiveWeekRatio63d": 0.66666667,
+        "trendResidualVolatility63d": 0.06970329,
         "maxDrawdown63d": -0.18472221,
-        "downsideVolatility63d": 0.01535297,
-        "excessReturnVsSpy21d": 0.35510027,
-        "excessReturnVsSpy63d": 0.24880374,
-        "trendAcceleration": 0.01438536,
-        "largestOneDayContribution63d": 0.053025,
+        "downsideVolatility63d": 0.01528916,
+        "excessReturnVsSpy21d": 0.23199435,
+        "excessReturnVsSpy63d": 0.16407374,
+        "trendAcceleration": 0.01078171,
+        "largestOneDayContribution63d": 0.05484273,
         "percentAboveTrendLine63d": 0.50793651
       },
       "scoreBreakdown": {
-        "directionScore": 100.0,
-        "consistencyScore": 14.3254,
+        "directionScore": 92.3571,
+        "consistencyScore": 24.3335,
         "relativeStrengthScore": 100.0,
         "drawdownControlScore": 38.4259,
         "confirmationScore": 100.0
       },
-      "benchmarkPercentile": 0.938638,
+      "benchmarkPercentile": 0.839063,
       "metricPercentiles": {
-        "trendSlope63d": 0.837754,
-        "trendFitR2_63d": 0.24077,
-        "excessReturnVsSpy63d": 0.904588,
-        "drawdownControlScore": 0.642746,
-        "growthSpurtScore": 0.938638
+        "trendSlope63d": 0.859896,
+        "trendFitR2_63d": 0.289062,
+        "excessReturnVsSpy63d": 0.84238,
+        "drawdownControlScore": 0.638021,
+        "growthSpurtScore": 0.839063
       },
       "reasonCodes": [
-        "GROWTH_SPURT_EMERGING",
         "TREND_SLOPE_STRONG",
         "MARKET_RELATIVE_STRENGTH",
         "RECENT_TREND_CONFIRMED",
-        "TREND_TOO_VOLATILE"
+        "TREND_TOO_VOLATILE",
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
       {
@@ -14328,6 +14330,28 @@
         "volume": 1838700,
         "source": "yahoo-chart",
         "adjusted_close": 23.43000030517578
+      },
+      {
+        "ticker": "DNLI",
+        "date": "2026-12-17",
+        "open": 23.790000915527344,
+        "high": 24.149999618530273,
+        "low": 23.15999984741211,
+        "close": 23.219999313354492,
+        "volume": 1917200,
+        "source": "yahoo-chart",
+        "adjusted_close": 23.219999313354492
+      },
+      {
+        "ticker": "DNLI",
+        "date": "2026-12-18",
+        "open": 22.950000762939453,
+        "high": 23.350000381469727,
+        "low": 22.350000381469727,
+        "close": 22.389999389648438,
+        "volume": 2722100,
+        "source": "yahoo-chart",
+        "adjusted_close": 22.389999389648438
       }
     ],
     "dataStatus": {
@@ -14364,13 +14388,13 @@
       "officialSignal": "insufficient-evidence",
       "insufficientEvidenceReason": "Insufficient scoring inputs",
       "latestFilingDate": "2026-11-03",
-      "latestScoringDate": "2026-12-16",
+      "latestScoringDate": "2026-12-18",
       "growthSpurtAvailable": true,
-      "growthSpurtStatus": "emerging",
-      "growthSpurtScore": 69.35,
-      "growthSpurtBenchmarkPercentile": 0.938638,
-      "growthSpurtMarketDataAsOf": "2026-12-16",
-      "lastPipelineRun": "2026-12-18T02:37:24.303611+00:00",
+      "growthSpurtStatus": "not_detected",
+      "growthSpurtScore": 54.0,
+      "growthSpurtBenchmarkPercentile": 0.839063,
+      "growthSpurtMarketDataAsOf": "2026-12-18",
+      "lastPipelineRun": "2026-12-19T02:28:01.837118+00:00",
       "balanceSheetExperimentalSignal": "neutral",
       "balanceSheetWouldChangeSignal": false
     }

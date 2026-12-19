@@ -1,12 +1,12 @@
 {
   "schemaVersion": "3.0.0",
-  "generatedAt": "2026-12-18T14:38:18.546337+00:00",
-  "corpusHash": "a6ef69f6a69c80e3fe28900cbbab260b1f45ea683e3261ffb13999bac5002c1a",
+  "generatedAt": "2026-12-19T02:46:41.304243+00:00",
+  "corpusHash": "69a84dc2b0c59809df0f4d8c251c9ff7f0579afcadd7a53e430df908dc60367e",
   "status": "partial_success",
   "indexMode": "per_ticker",
-  "documentCount": 1225854,
-  "termCount": 19236765,
-  "tickerCount": 4783,
+  "documentCount": 1225943,
+  "termCount": 19239241,
+  "tickerCount": 4785,
   "tickers": {
     "A": {
       "path": "public/data/search/A.json",
@@ -28705,6 +28705,18 @@
       "documentCount": 271,
       "termCount": 4492,
       "latestFilingDate": "2026-11-12"
+    },
+    "IVHI": {
+      "path": "public/data/search/IVHI.json",
+      "documentCount": 88,
+      "termCount": 2448,
+      "latestFilingDate": "2026-11-23"
+    },
+    "NTAQ": {
+      "path": "public/data/search/NTAQ.json",
+      "documentCount": 1,
+      "termCount": 28,
+      "latestFilingDate": "2026-11-16"
     }
   },
   "errors": [
@@ -35111,22 +35123,47 @@
     {
       "ticker": "UCAI",
       "message": "NO_SEARCHABLE_FILING_CHUNKS"
+    },
+    {
+      "ticker": "ALIM",
+      "message": "NO_SEARCHABLE_FILING_CHUNKS"
+    },
+    {
+      "ticker": "RNAB",
+      "message": "NO_SEARCHABLE_FILING_CHUNKS"
+    },
+    {
+      "ticker": "ZACA",
+      "message": "NO_SEARCHABLE_FILING_CHUNKS"
     }
   ],
   "batchAware": true,
   "lastBatch": {
-    "generatedAt": "2026-12-18T14:38:07.202070+00:00",
+    "generatedAt": "2026-12-19T02:46:32.446962+00:00",
     "universe": "data/universe/universe.json",
     "batchSize": 50,
     "batchIndex": null,
     "force": false,
-    "selectedTickers": [],
-    "indexedTickers": [],
-    "failedTickers": [],
-    "requested": 0,
-    "indexed": 0,
-    "failed": 0,
-    "remainingUnindexed": 1456,
+    "selectedTickers": [
+      "ALIM",
+      "IVHI",
+      "NTAQ",
+      "RNAB",
+      "ZACA"
+    ],
+    "indexedTickers": [
+      "IVHI",
+      "NTAQ"
+    ],
+    "failedTickers": [
+      "ALIM",
+      "RNAB",
+      "ZACA"
+    ],
+    "requested": 5,
+    "indexed": 2,
+    "failed": 3,
+    "remainingUnindexed": 1451,
     "remainingUnattempted": 0,
     "finished": true
   }
