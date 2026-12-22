@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-19T02:45:48.100714+00:00",
+  "generatedAt": "2026-12-22T04:17:44.876030+00:00",
   "record": {
     "security": {
       "ticker": "ANNA",
@@ -10,9 +10,9 @@
       "sector": "Unknown"
     },
     "derived": {
-      "latestPrice": 2.44,
-      "dailyChangePercent": 0.8264,
-      "marketCapBillions": 0.0112,
+      "latestPrice": 2.83,
+      "dailyChangePercent": 9.6899,
+      "marketCapBillions": 0.013,
       "liabilitiesToAssets": 0.354737,
       "latestRevenueBillions": 0.025,
       "grossMarginPercent": null,
@@ -240,7 +240,7 @@
       "shortTermDebtShare": null,
       "bookValue": 72684889.0,
       "bookValuePerShare": 15.835788,
-      "priceToBook": 0.154081,
+      "priceToBook": 0.178709,
       "retainedEarnings": -181015601.0
     },
     "balanceSheetScoringShadow": {
@@ -461,50 +461,53 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "ANNA",
-      "generatedAt": "2026-12-19T02:28:01.837118+00:00",
-      "marketDataAsOf": "2026-12-17",
+      "generatedAt": "2026-12-22T04:04:26.828758+00:00",
+      "marketDataAsOf": "2026-12-21",
       "status": "not_detected",
-      "growthSpurtScore": 27.73,
+      "growthSpurtScore": 43.24,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
-        "return21d": 0.40229888,
-        "return63d": -0.25382261,
-        "trendSlope21d": 0.01770145,
-        "trendSlope63d": -0.00574438,
-        "trendAnnualizedReturn63d": -0.764862,
-        "trendFitR2_63d": 0.47861755,
-        "positiveWeekRatio63d": 0.41666667,
-        "trendResidualVolatility63d": 0.10102291,
-        "maxDrawdown63d": -0.40549829,
-        "downsideVolatility63d": 0.03452671,
-        "excessReturnVsSpy21d": 0.42045734,
-        "excessReturnVsSpy63d": -0.19796,
-        "trendAcceleration": 0.02489405,
-        "largestOneDayContribution63d": 0.08881272,
+        "return21d": 0.56353592,
+        "return63d": 0.03284668,
+        "trendSlope21d": 0.01988226,
+        "trendSlope63d": -0.00516576,
+        "trendAnnualizedReturn63d": -0.7279509,
+        "trendFitR2_63d": 0.29459056,
+        "positiveWeekRatio63d": 0.58333333,
+        "trendResidualVolatility63d": 0.11656891,
+        "maxDrawdown63d": -0.3731884,
+        "downsideVolatility63d": 0.0349316,
+        "excessReturnVsSpy21d": 0.53839893,
+        "excessReturnVsSpy63d": 0.08394083,
+        "trendAcceleration": 0.02782017,
+        "largestOneDayContribution63d": 0.08491658,
         "percentAboveTrendLine63d": 0.50793651
       },
       "scoreBreakdown": {
-        "directionScore": 20.0,
-        "consistencyScore": 18.9001,
-        "relativeStrengthScore": 35.0,
+        "directionScore": 29.5803,
+        "consistencyScore": 17.4467,
+        "relativeStrengthScore": 100.0,
         "drawdownControlScore": 0.0,
         "confirmationScore": 100.0
       },
-      "benchmarkPercentile": 0.485417,
+      "benchmarkPercentile": 0.719481,
       "metricPercentiles": {
-        "trendSlope63d": 0.289062,
-        "trendFitR2_63d": 0.423958,
-        "excessReturnVsSpy63d": 0.288622,
-        "drawdownControlScore": 0.2125,
-        "growthSpurtScore": 0.485417
+        "trendSlope63d": 0.304935,
+        "trendFitR2_63d": 0.293506,
+        "excessReturnVsSpy63d": 0.764583,
+        "drawdownControlScore": 0.20987,
+        "growthSpurtScore": 0.719481
       },
       "reasonCodes": [
-        "TREND_WEAK_RELATIVE_TO_MARKET",
+        "MARKET_RELATIVE_STRENGTH",
         "RECENT_TREND_CONFIRMED",
-        "TREND_TOO_VOLATILE"
+        "TREND_TOO_VOLATILE",
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
       {
@@ -13827,6 +13830,28 @@
         "volume": 94200,
         "source": "yahoo-chart",
         "adjusted_close": 2.440000057220459
+      },
+      {
+        "ticker": "ANNA",
+        "date": "2026-12-18",
+        "open": 2.4700000286102295,
+        "high": 2.619999885559082,
+        "low": 2.430000066757202,
+        "close": 2.5799999237060547,
+        "volume": 153200,
+        "source": "yahoo-chart",
+        "adjusted_close": 2.5799999237060547
+      },
+      {
+        "ticker": "ANNA",
+        "date": "2026-12-21",
+        "open": 2.5999999046325684,
+        "high": 2.8299999237060547,
+        "low": 2.5799999237060547,
+        "close": 2.8299999237060547,
+        "volume": 206900,
+        "source": "yahoo-chart",
+        "adjusted_close": 2.8299999237060547
       }
     ],
     "dataStatus": {
@@ -13864,13 +13889,13 @@
       "officialSignal": "neutral",
       "insufficientEvidenceReason": null,
       "latestFilingDate": "2026-11-12",
-      "latestScoringDate": "2026-12-17",
+      "latestScoringDate": "2026-12-21",
       "growthSpurtAvailable": true,
       "growthSpurtStatus": "not_detected",
-      "growthSpurtScore": 27.73,
-      "growthSpurtBenchmarkPercentile": 0.485417,
-      "growthSpurtMarketDataAsOf": "2026-12-17",
-      "lastPipelineRun": "2026-12-19T02:28:01.837118+00:00",
+      "growthSpurtScore": 43.24,
+      "growthSpurtBenchmarkPercentile": 0.719481,
+      "growthSpurtMarketDataAsOf": "2026-12-21",
+      "lastPipelineRun": "2026-12-22T04:04:26.828758+00:00",
       "balanceSheetExperimentalSignal": "neutral",
       "balanceSheetWouldChangeSignal": false
     }

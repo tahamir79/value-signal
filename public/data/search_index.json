@@ -1,12 +1,12 @@
 {
   "schemaVersion": "3.0.0",
-  "generatedAt": "2026-12-19T13:47:33.234001+00:00",
-  "corpusHash": "69a84dc2b0c59809df0f4d8c251c9ff7f0579afcadd7a53e430df908dc60367e",
+  "generatedAt": "2026-12-22T04:18:54.403871+00:00",
+  "corpusHash": "42cb3c61b83191f191c689ab55dcd666d276f4f8de458f9cb04ba7bd3917fda9",
   "status": "partial_success",
   "indexMode": "per_ticker",
-  "documentCount": 1225943,
-  "termCount": 19239241,
-  "tickerCount": 4785,
+  "documentCount": 1226071,
+  "termCount": 19241953,
+  "tickerCount": 4786,
   "tickers": {
     "A": {
       "path": "public/data/search/A.json",
@@ -28717,6 +28717,12 @@
       "documentCount": 1,
       "termCount": 28,
       "latestFilingDate": "2026-11-16"
+    },
+    "INNID": {
+      "path": "public/data/search/INNID.json",
+      "documentCount": 128,
+      "termCount": 2712,
+      "latestFilingDate": "2013-11-12"
     }
   },
   "errors": [
@@ -35135,22 +35141,39 @@
     {
       "ticker": "ZACA",
       "message": "NO_SEARCHABLE_FILING_CHUNKS"
+    },
+    {
+      "ticker": "CNDR",
+      "message": "NO_SEARCHABLE_FILING_CHUNKS"
+    },
+    {
+      "ticker": "CYTOF",
+      "message": "NO_SEARCHABLE_FILING_CHUNKS"
     }
   ],
   "batchAware": true,
   "lastBatch": {
-    "generatedAt": "2026-12-19T13:47:23.161218+00:00",
+    "generatedAt": "2026-12-22T04:18:44.285434+00:00",
     "universe": "data/universe/universe.json",
     "batchSize": 50,
     "batchIndex": null,
     "force": false,
-    "selectedTickers": [],
-    "indexedTickers": [],
-    "failedTickers": [],
-    "requested": 0,
-    "indexed": 0,
-    "failed": 0,
-    "remainingUnindexed": 1451,
+    "selectedTickers": [
+      "CNDR",
+      "CYTOF",
+      "INNID"
+    ],
+    "indexedTickers": [
+      "INNID"
+    ],
+    "failedTickers": [
+      "CNDR",
+      "CYTOF"
+    ],
+    "requested": 3,
+    "indexed": 1,
+    "failed": 2,
+    "remainingUnindexed": 1441,
     "remainingUnattempted": 0,
     "finished": true
   }
