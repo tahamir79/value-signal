@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-19T13:46:29.893736+00:00",
+  "generatedAt": "2026-12-22T15:37:21.109629+00:00",
   "record": {
     "security": {
       "ticker": "SPTX",
@@ -10,9 +10,9 @@
       "sector": "Unknown"
     },
     "derived": {
-      "latestPrice": 20.7,
-      "dailyChangePercent": -7.4654,
-      "marketCapBillions": 1.1081,
+      "latestPrice": 22.0,
+      "dailyChangePercent": 0.1822,
+      "marketCapBillions": 1.1777,
       "liabilitiesToAssets": 0.048295,
       "latestRevenueBillions": null,
       "grossMarginPercent": null,
@@ -236,7 +236,7 @@
       "shortTermDebtShare": null,
       "bookValue": 397455000.0,
       "bookValuePerShare": 7.424826,
-      "priceToBook": 2.787944,
+      "priceToBook": 2.963033,
       "retainedEarnings": -228511000.0
     },
     "balanceSheetScoringShadow": {
@@ -455,51 +455,54 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "SPTX",
-      "generatedAt": "2026-12-19T13:29:14.714456+00:00",
-      "marketDataAsOf": "2026-12-18",
+      "generatedAt": "2026-12-22T15:15:47.794593+00:00",
+      "marketDataAsOf": "2026-12-22",
       "status": "not_detected",
-      "growthSpurtScore": 46.16,
+      "growthSpurtScore": 54.0,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
-        "return21d": 0.13052984,
-        "return63d": -0.01988637,
-        "trendSlope21d": 0.00400368,
-        "trendSlope63d": 0.00107861,
-        "trendAnnualizedReturn63d": 0.31233889,
-        "trendFitR2_63d": 0.06219037,
+        "return21d": 0.21883662,
+        "return63d": 0.03334895,
+        "trendSlope21d": 0.00288108,
+        "trendSlope63d": 0.00170735,
+        "trendAnnualizedReturn63d": 0.53764438,
+        "trendFitR2_63d": 0.17951429,
         "positiveWeekRatio63d": 0.41666667,
-        "trendResidualVolatility63d": 0.07297888,
-        "maxDrawdown63d": -0.28182223,
-        "downsideVolatility63d": 0.0285769,
-        "excessReturnVsSpy21d": 0.13113036,
-        "excessReturnVsSpy63d": 0.03665979,
-        "trendAcceleration": 0.00266524,
-        "largestOneDayContribution63d": 0.06540669,
+        "trendResidualVolatility63d": 0.06879278,
+        "maxDrawdown63d": -0.25278812,
+        "downsideVolatility63d": 0.02895555,
+        "excessReturnVsSpy21d": 0.16094899,
+        "excessReturnVsSpy63d": 0.08292962,
+        "trendAcceleration": 0.00119991,
+        "largestOneDayContribution63d": 0.06523899,
         "percentAboveTrendLine63d": 0.50793651
       },
       "scoreBreakdown": {
-        "directionScore": 60.1579,
+        "directionScore": 74.7268,
         "consistencyScore": 2.8968,
-        "relativeStrengthScore": 82.393,
-        "drawdownControlScore": 6.0593,
+        "relativeStrengthScore": 100.0,
+        "drawdownControlScore": 15.7373,
         "confirmationScore": 100.0
       },
-      "benchmarkPercentile": 0.726277,
+      "benchmarkPercentile": 0.825884,
       "metricPercentiles": {
-        "trendSlope63d": 0.776851,
-        "trendFitR2_63d": 0.151199,
-        "excessReturnVsSpy63d": 0.625786,
-        "drawdownControlScore": 0.457769,
-        "growthSpurtScore": 0.726277
+        "trendSlope63d": 0.81185,
+        "trendFitR2_63d": 0.239605,
+        "excessReturnVsSpy63d": 0.741379,
+        "drawdownControlScore": 0.490644,
+        "growthSpurtScore": 0.825884
       },
       "reasonCodes": [
         "TREND_SLOPE_STRONG",
         "MARKET_RELATIVE_STRENGTH",
         "RECENT_TREND_CONFIRMED",
-        "TREND_TOO_VOLATILE"
+        "TREND_TOO_VOLATILE",
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
       {
@@ -2272,6 +2275,28 @@
         "volume": 943800,
         "source": "yahoo-chart",
         "adjusted_close": 20.700000762939453
+      },
+      {
+        "ticker": "SPTX",
+        "date": "2026-12-21",
+        "open": 20.5,
+        "high": 21.989999771118164,
+        "low": 19.209999084472656,
+        "close": 21.959999084472656,
+        "volume": 377800,
+        "source": "yahoo-chart",
+        "adjusted_close": 21.959999084472656
+      },
+      {
+        "ticker": "SPTX",
+        "date": "2026-12-22",
+        "open": 21.989999771118164,
+        "high": 22.239999771118164,
+        "low": 20.73590087890625,
+        "close": 22.0,
+        "volume": 15050,
+        "source": "yahoo-chart",
+        "adjusted_close": 22.0
       }
     ],
     "dataStatus": {
@@ -2309,13 +2334,13 @@
       "officialSignal": "insufficient-evidence",
       "insufficientEvidenceReason": "Insufficient scoring inputs",
       "latestFilingDate": "2026-11-02",
-      "latestScoringDate": "2026-12-18",
+      "latestScoringDate": "2026-12-22",
       "growthSpurtAvailable": true,
       "growthSpurtStatus": "not_detected",
-      "growthSpurtScore": 46.16,
-      "growthSpurtBenchmarkPercentile": 0.726277,
-      "growthSpurtMarketDataAsOf": "2026-12-18",
-      "lastPipelineRun": "2026-12-19T13:29:14.714456+00:00",
+      "growthSpurtScore": 54.0,
+      "growthSpurtBenchmarkPercentile": 0.825884,
+      "growthSpurtMarketDataAsOf": "2026-12-22",
+      "lastPipelineRun": "2026-12-22T15:15:47.794593+00:00",
       "balanceSheetExperimentalSignal": "neutral",
       "balanceSheetWouldChangeSignal": false
     }

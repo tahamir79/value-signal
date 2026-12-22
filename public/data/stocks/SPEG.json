@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-19T13:46:29.893736+00:00",
+  "generatedAt": "2026-12-22T15:37:21.109629+00:00",
   "record": {
     "security": {
       "ticker": "SPEG",
@@ -10,8 +10,8 @@
       "sector": "Unknown"
     },
     "derived": {
-      "latestPrice": 10.52,
-      "dailyChangePercent": 0.0,
+      "latestPrice": 10.45,
+      "dailyChangePercent": -0.6654,
       "marketCapBillions": null,
       "liabilitiesToAssets": 0.057783,
       "latestRevenueBillions": null,
@@ -425,52 +425,53 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "SPEG",
-      "generatedAt": "2026-12-19T13:29:14.714456+00:00",
-      "marketDataAsOf": "2026-12-18",
-      "status": "emerging",
-      "growthSpurtScore": 59.74,
+      "generatedAt": "2026-12-22T15:15:47.794593+00:00",
+      "marketDataAsOf": "2026-12-22",
+      "status": "not_detected",
+      "growthSpurtScore": 48.92,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
-        "return21d": 0.00477557,
-        "return63d": 0.01348751,
-        "trendSlope21d": 0.00023821,
-        "trendSlope63d": 0.00020108,
-        "trendAnnualizedReturn63d": 0.05197704,
-        "trendFitR2_63d": 0.94587792,
-        "positiveWeekRatio63d": 0.83333333,
-        "trendResidualVolatility63d": 0.00087731,
-        "maxDrawdown63d": -0.00191943,
-        "downsideVolatility63d": 0.00051156,
-        "excessReturnVsSpy21d": 0.00537608,
-        "excessReturnVsSpy63d": 0.07003367,
-        "trendAcceleration": 5.113e-05,
-        "largestOneDayContribution63d": 0.1396824,
+        "return21d": -0.00191026,
+        "return63d": 0.00577473,
+        "trendSlope21d": 0.00019332,
+        "trendSlope63d": 0.00019604,
+        "trendAnnualizedReturn63d": 0.05064176,
+        "trendFitR2_63d": 0.88325304,
+        "positiveWeekRatio63d": 0.66666667,
+        "trendResidualVolatility63d": 0.00125179,
+        "maxDrawdown63d": -0.00665405,
+        "downsideVolatility63d": 0.00209914,
+        "excessReturnVsSpy21d": -0.05979789,
+        "excessReturnVsSpy63d": 0.05535541,
+        "trendAcceleration": 2.253e-05,
+        "largestOneDayContribution63d": 0.19432391,
         "percentAboveTrendLine63d": 0.50793651
       },
       "scoreBreakdown": {
-        "directionScore": 13.8003,
-        "consistencyScore": 87.5778,
-        "relativeStrengthScore": 80.8032,
-        "drawdownControlScore": 99.3602,
-        "confirmationScore": 26.4071
+        "directionScore": 8.1954,
+        "consistencyScore": 76.0131,
+        "relativeStrengthScore": 54.9881,
+        "drawdownControlScore": 97.782,
+        "confirmationScore": 17.9581
       },
-      "benchmarkPercentile": 0.900678,
+      "benchmarkPercentile": 0.747141,
       "metricPercentiles": {
-        "trendSlope63d": 0.692909,
-        "trendFitR2_63d": 0.977581,
-        "excessReturnVsSpy63d": 0.717243,
-        "drawdownControlScore": 0.994786,
-        "growthSpurtScore": 0.900678
+        "trendSlope63d": 0.691268,
+        "trendFitR2_63d": 0.909563,
+        "excessReturnVsSpy63d": 0.661442,
+        "drawdownControlScore": 0.966736,
+        "growthSpurtScore": 0.747141
       },
       "reasonCodes": [
-        "GROWTH_SPURT_EMERGING",
         "TREND_CONSISTENCY_STRONG",
-        "MARKET_RELATIVE_STRENGTH",
+        "TREND_WEAK_RELATIVE_TO_MARKET",
         "LOW_TREND_DRAWDOWN",
-        "RECENT_TREND_CONFIRMED"
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
       {
@@ -4025,6 +4026,28 @@
         "volume": 2000,
         "source": "yahoo-chart",
         "adjusted_close": 10.520000457763672
+      },
+      {
+        "ticker": "SPEG",
+        "date": "2026-12-21",
+        "open": 10.520000457763672,
+        "high": 10.520000457763672,
+        "low": 10.520000457763672,
+        "close": 10.520000457763672,
+        "volume": 39900,
+        "source": "yahoo-chart",
+        "adjusted_close": 10.520000457763672
+      },
+      {
+        "ticker": "SPEG",
+        "date": "2026-12-22",
+        "open": 10.449999809265137,
+        "high": 10.449999809265137,
+        "low": 10.449999809265137,
+        "close": 10.449999809265137,
+        "volume": 1043,
+        "source": "yahoo-chart",
+        "adjusted_close": 10.449999809265137
       }
     ],
     "dataStatus": {
@@ -4065,13 +4088,13 @@
       "officialSignal": "insufficient-evidence",
       "insufficientEvidenceReason": "Insufficient scoring inputs",
       "latestFilingDate": "2026-11-16",
-      "latestScoringDate": "2026-12-18",
+      "latestScoringDate": "2026-12-22",
       "growthSpurtAvailable": true,
-      "growthSpurtStatus": "emerging",
-      "growthSpurtScore": 59.74,
-      "growthSpurtBenchmarkPercentile": 0.900678,
-      "growthSpurtMarketDataAsOf": "2026-12-18",
-      "lastPipelineRun": "2026-12-19T13:29:14.714456+00:00",
+      "growthSpurtStatus": "not_detected",
+      "growthSpurtScore": 48.92,
+      "growthSpurtBenchmarkPercentile": 0.747141,
+      "growthSpurtMarketDataAsOf": "2026-12-22",
+      "lastPipelineRun": "2026-12-22T15:15:47.794593+00:00",
       "balanceSheetExperimentalSignal": "neutral",
       "balanceSheetWouldChangeSignal": false
     }

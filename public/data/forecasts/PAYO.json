@@ -2,8 +2,8 @@
   "schemaVersion": "1.0.0",
   "ticker": "PAYO",
   "companyName": "Payoneer Global Inc.",
-  "generatedAt": "2026-12-22T11:00:07.592466+00:00",
-  "marketDataAsOf": "2026-12-18",
+  "generatedAt": "2026-12-22T15:38:59.992114+00:00",
+  "marketDataAsOf": "2026-12-22",
   "currentPrice": 7.22,
   "analystTarget": {
     "ticker": "PAYO",
@@ -20,7 +20,7 @@
     "targetHorizonLabel": null,
     "provider": "unsupported",
     "sourceAsOf": null,
-    "collectedAt": "2026-12-22T11:00:07.592466+00:00",
+    "collectedAt": "2026-12-22T15:38:59.992114+00:00",
     "status": "unsupported",
     "warnings": [
       "Current project artifacts do not include analyst consensus target fields from a contracted market-data provider."
@@ -44,16 +44,16 @@
   },
   "conservativeScenario": {
     "methodology": "valuesignal_conservative_historical_scenario_v1",
-    "generatedAt": "2026-12-22T11:00:07.592466+00:00",
-    "marketDataAsOf": "2026-12-18",
+    "generatedAt": "2026-12-22T15:38:59.992114+00:00",
+    "marketDataAsOf": "2026-12-22",
     "currentPrice": 7.22,
     "horizon30Day": {
-      "returnEstimate": -0.00114035,
-      "lowerReturn": -0.05506514,
-      "upperReturn": 0.02254137,
-      "estimatedPrice": 7.2118,
-      "lowerEstimatedPrice": 6.8224,
-      "upperEstimatedPrice": 7.3827,
+      "returnEstimate": 0.00056582,
+      "lowerReturn": -0.05652171,
+      "upperReturn": 0.03255119,
+      "estimatedPrice": 7.2241,
+      "lowerEstimatedPrice": 6.8119,
+      "upperEstimatedPrice": 7.455,
       "sampleCount": 104,
       "status": "available",
       "usableObservationCount": 104,
@@ -61,12 +61,12 @@
       "unavailableReason": null
     },
     "horizon90Day": {
-      "returnEstimate": -0.03044597,
-      "lowerReturn": -0.14125075,
-      "upperReturn": 0.01379392,
-      "estimatedPrice": 7.0002,
-      "lowerEstimatedPrice": 6.2002,
-      "upperEstimatedPrice": 7.3196,
+      "returnEstimate": -0.03242755,
+      "lowerReturn": -0.15,
+      "upperReturn": 0.01966703,
+      "estimatedPrice": 6.9859,
+      "lowerEstimatedPrice": 6.137,
+      "upperEstimatedPrice": 7.362,
       "sampleCount": 96,
       "status": "available",
       "usableObservationCount": 96,
@@ -76,7 +76,8 @@
     "status": "available",
     "sampleStepSessions": 5,
     "warnings": [
-      "Scaled-fast scenario uses 5-session sampling because the current scaled price checkpoint contains shorter price history."
+      "Scaled-fast scenario uses 5-session sampling because the current scaled price checkpoint contains shorter price history.",
+      "90-day scenario: lower return clipped to +/-15%"
     ]
   },
   "displayProjectionSource": "conservative_historical_scenario",
