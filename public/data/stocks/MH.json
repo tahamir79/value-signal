@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-23T10:46:21.015628+00:00",
+  "generatedAt": "2026-12-24T11:02:49.389638+00:00",
   "record": {
     "security": {
       "ticker": "MH",
@@ -10,9 +10,9 @@
       "sector": "Unknown"
     },
     "derived": {
-      "latestPrice": 12.85,
-      "dailyChangePercent": -1.9832,
-      "marketCapBillions": 2.4585,
+      "latestPrice": 12.9,
+      "dailyChangePercent": -0.9977,
+      "marketCapBillions": 2.4681,
       "liabilitiesToAssets": 0.846394,
       "latestRevenueBillions": 2.1028,
       "grossMarginPercent": 80.9234,
@@ -296,7 +296,7 @@
       "shortTermDebtShare": 0.005212,
       "bookValue": 877071000.0,
       "bookValuePerShare": 4.584199,
-      "priceToBook": 2.803107,
+      "priceToBook": 2.814014,
       "retainedEarnings": -1101641000.0
     },
     "balanceSheetScoringShadow": {
@@ -508,50 +508,53 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "MH",
-      "generatedAt": "2026-12-23T10:30:15.904528+00:00",
-      "marketDataAsOf": "2026-12-21",
+      "generatedAt": "2026-12-24T10:42:39.278385+00:00",
+      "marketDataAsOf": "2026-12-23",
       "status": "not_detected",
-      "growthSpurtScore": 30.64,
+      "growthSpurtScore": 29.21,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
-        "return21d": 0.0871405,
-        "return63d": -0.05096009,
-        "trendSlope21d": 0.00082162,
-        "trendSlope63d": -0.0009547,
-        "trendAnnualizedReturn63d": -0.21383241,
-        "trendFitR2_63d": 0.03989429,
-        "positiveWeekRatio63d": 0.33333333,
-        "trendResidualVolatility63d": 0.07290687,
+        "return21d": 0.02707,
+        "return63d": -0.05770635,
+        "trendSlope21d": 0.00019738,
+        "trendSlope63d": -0.00057356,
+        "trendAnnualizedReturn63d": -0.13457723,
+        "trendFitR2_63d": 0.03536688,
+        "positiveWeekRatio63d": 0.75,
+        "trendResidualVolatility63d": 0.07349621,
         "maxDrawdown63d": -0.27770274,
-        "downsideVolatility63d": 0.02610019,
-        "excessReturnVsSpy21d": 0.06200351,
-        "excessReturnVsSpy63d": 0.00013406,
-        "trendAcceleration": 0.00397355,
-        "largestOneDayContribution63d": 0.08197569,
+        "downsideVolatility63d": 0.02485215,
+        "excessReturnVsSpy21d": 0.00693332,
+        "excessReturnVsSpy63d": -0.01815175,
+        "trendAcceleration": 0.00312341,
+        "largestOneDayContribution63d": 0.08490731,
         "percentAboveTrendLine63d": 0.50793651
       },
       "scoreBreakdown": {
-        "directionScore": 20.0,
-        "consistencyScore": 2.8968,
-        "relativeStrengthScore": 67.5545,
+        "directionScore": 18.0467,
+        "consistencyScore": 28.6111,
+        "relativeStrengthScore": 45.6592,
         "drawdownControlScore": 7.4324,
-        "confirmationScore": 92.8648
+        "confirmationScore": 63.9885
       },
-      "benchmarkPercentile": 0.557121,
+      "benchmarkPercentile": 0.539343,
       "metricPercentiles": {
-        "trendSlope63d": 0.58216,
-        "trendFitR2_63d": 0.124674,
-        "excessReturnVsSpy63d": 0.597701,
-        "drawdownControlScore": 0.462702,
-        "growthSpurtScore": 0.557121
+        "trendSlope63d": 0.608129,
+        "trendFitR2_63d": 0.115685,
+        "excessReturnVsSpy63d": 0.569937,
+        "drawdownControlScore": 0.458572,
+        "growthSpurtScore": 0.539343
       },
       "reasonCodes": [
-        "MARKET_RELATIVE_STRENGTH",
+        "TREND_WEAK_RELATIVE_TO_MARKET",
         "RECENT_TREND_CONFIRMED",
-        "TREND_TOO_VOLATILE"
+        "TREND_TOO_VOLATILE",
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
       {
@@ -4469,6 +4472,28 @@
         "volume": 466200,
         "source": "yahoo-chart",
         "adjusted_close": 12.850000381469727
+      },
+      {
+        "ticker": "MH",
+        "date": "2026-12-22",
+        "open": 12.979999542236328,
+        "high": 13.14799976348877,
+        "low": 12.75,
+        "close": 13.029999732971191,
+        "volume": 268800,
+        "source": "yahoo-chart",
+        "adjusted_close": 13.029999732971191
+      },
+      {
+        "ticker": "MH",
+        "date": "2026-12-23",
+        "open": 13.09000015258789,
+        "high": 13.180000305175781,
+        "low": 12.854999542236328,
+        "close": 12.899999618530273,
+        "volume": 179800,
+        "source": "yahoo-chart",
+        "adjusted_close": 12.899999618530273
       }
     ],
     "dataStatus": {
@@ -4504,13 +4529,13 @@
       "officialSignal": "neutral",
       "insufficientEvidenceReason": null,
       "latestFilingDate": "2026-11-05",
-      "latestScoringDate": "2026-12-21",
+      "latestScoringDate": "2026-12-23",
       "growthSpurtAvailable": true,
       "growthSpurtStatus": "not_detected",
-      "growthSpurtScore": 30.64,
-      "growthSpurtBenchmarkPercentile": 0.557121,
-      "growthSpurtMarketDataAsOf": "2026-12-21",
-      "lastPipelineRun": "2026-12-23T10:30:15.904528+00:00",
+      "growthSpurtScore": 29.21,
+      "growthSpurtBenchmarkPercentile": 0.539343,
+      "growthSpurtMarketDataAsOf": "2026-12-23",
+      "lastPipelineRun": "2026-12-24T10:42:39.278385+00:00",
       "balanceSheetExperimentalSignal": "neutral",
       "balanceSheetWouldChangeSignal": false
     }
