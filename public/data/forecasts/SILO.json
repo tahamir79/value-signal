@@ -2,8 +2,8 @@
   "schemaVersion": "1.0.0",
   "ticker": "SILO",
   "companyName": "Silo Pharma, Inc.",
-  "generatedAt": "2026-12-24T11:03:56.551712+00:00",
-  "marketDataAsOf": "2026-12-23",
+  "generatedAt": "2026-12-24T15:27:34.934717+00:00",
+  "marketDataAsOf": "2026-12-24",
   "currentPrice": 1.69,
   "analystTarget": {
     "ticker": "SILO",
@@ -20,7 +20,7 @@
     "targetHorizonLabel": null,
     "provider": "unsupported",
     "sourceAsOf": null,
-    "collectedAt": "2026-12-24T11:03:56.551712+00:00",
+    "collectedAt": "2026-12-24T15:27:34.934717+00:00",
     "status": "unsupported",
     "warnings": [
       "Current project artifacts do not include analyst consensus target fields from a contracted market-data provider."
@@ -44,16 +44,16 @@
   },
   "conservativeScenario": {
     "methodology": "valuesignal_conservative_historical_scenario_v1",
-    "generatedAt": "2026-12-24T11:03:56.551712+00:00",
-    "marketDataAsOf": "2026-12-23",
+    "generatedAt": "2026-12-24T15:27:34.934717+00:00",
+    "marketDataAsOf": "2026-12-24",
     "currentPrice": 1.69,
     "horizon30Day": {
-      "returnEstimate": -0.07387616,
+      "returnEstimate": -0.07445085,
       "lowerReturn": -0.08,
-      "upperReturn": 0.05881529,
-      "estimatedPrice": 1.5651,
+      "upperReturn": 0.08,
+      "estimatedPrice": 1.5642,
       "lowerEstimatedPrice": 1.5548,
-      "upperEstimatedPrice": 1.7894,
+      "upperEstimatedPrice": 1.8252,
       "sampleCount": 104,
       "status": "available",
       "usableObservationCount": 104,
@@ -63,10 +63,10 @@
     "horizon90Day": {
       "returnEstimate": -0.15,
       "lowerReturn": -0.15,
-      "upperReturn": 0.1148794,
+      "upperReturn": 0.15,
       "estimatedPrice": 1.4365,
       "lowerEstimatedPrice": 1.4365,
-      "upperEstimatedPrice": 1.8841,
+      "upperEstimatedPrice": 1.9435,
       "sampleCount": 96,
       "status": "available",
       "usableObservationCount": 96,
@@ -78,8 +78,10 @@
     "warnings": [
       "Scaled-fast scenario uses 5-session sampling because the current scaled price checkpoint contains shorter price history.",
       "30-day scenario: lower return clipped to +/-8%",
+      "30-day scenario: upper return clipped to +/-8%",
       "90-day scenario: lower return clipped to +/-15%",
-      "90-day scenario: base return clipped to +/-15%"
+      "90-day scenario: base return clipped to +/-15%",
+      "90-day scenario: upper return clipped to +/-15%"
     ]
   },
   "displayProjectionSource": "conservative_historical_scenario",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-23T15:27:17.861903+00:00",
+  "generatedAt": "2026-12-24T15:25:37.084712+00:00",
   "record": {
     "security": {
       "ticker": "YDES",
@@ -10,8 +10,8 @@
       "sector": "Unknown"
     },
     "derived": {
-      "latestPrice": 7.825,
-      "dailyChangePercent": -1.1995,
+      "latestPrice": 7.42,
+      "dailyChangePercent": 4.8023,
       "marketCapBillions": null,
       "liabilitiesToAssets": null,
       "latestRevenueBillions": null,
@@ -335,50 +335,53 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "YDES",
-      "generatedAt": "2026-12-23T15:06:50.944960+00:00",
-      "marketDataAsOf": "2026-12-23",
+      "generatedAt": "2026-12-24T15:02:57.262050+00:00",
+      "marketDataAsOf": "2026-12-24",
       "status": "not_detected",
-      "growthSpurtScore": 50.08,
+      "growthSpurtScore": 48.3,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
-        "return21d": 0.6200828,
-        "return63d": 1.42260055,
-        "trendSlope21d": 0.02470692,
-        "trendSlope63d": -0.0001657,
-        "trendAnnualizedReturn63d": -0.04089565,
+        "return21d": 0.36146795,
+        "return63d": 0.29493893,
+        "trendSlope21d": 0.02381435,
+        "trendSlope63d": -0.00017168,
+        "trendAnnualizedReturn63d": -0.04233974,
         "trendFitR2_63d": 0.0,
-        "positiveWeekRatio63d": 0.58333333,
-        "trendResidualVolatility63d": 0.15938821,
+        "positiveWeekRatio63d": 0.5,
+        "trendResidualVolatility63d": 0.15902257,
         "maxDrawdown63d": -0.47718866,
-        "downsideVolatility63d": 0.06931092,
-        "excessReturnVsSpy21d": 0.55791923,
-        "excessReturnVsSpy63d": 1.46833966,
-        "trendAcceleration": 0.03202332,
-        "largestOneDayContribution63d": 0.05770656,
+        "downsideVolatility63d": 0.06743269,
+        "excessReturnVsSpy21d": 0.32981052,
+        "excessReturnVsSpy63d": 0.33359222,
+        "trendAcceleration": 0.03214686,
+        "largestOneDayContribution63d": 0.06170521,
         "percentAboveTrendLine63d": 0.50793651
       },
       "scoreBreakdown": {
         "directionScore": 55.0,
-        "consistencyScore": 14.3254,
+        "consistencyScore": 7.1825,
         "relativeStrengthScore": 100.0,
         "drawdownControlScore": 0.0,
         "confirmationScore": 100.0
       },
-      "benchmarkPercentile": 0.765211,
+      "benchmarkPercentile": 0.747004,
       "metricPercentiles": {
-        "trendSlope63d": 0.629225,
-        "trendFitR2_63d": 0.043682,
-        "excessReturnVsSpy63d": 0.99477,
-        "drawdownControlScore": 0.211648,
-        "growthSpurtScore": 0.765211
+        "trendSlope63d": 0.621157,
+        "trendFitR2_63d": 0.045597,
+        "excessReturnVsSpy63d": 0.93033,
+        "drawdownControlScore": 0.214956,
+        "growthSpurtScore": 0.747004
       },
       "reasonCodes": [
         "MARKET_RELATIVE_STRENGTH",
         "RECENT_TREND_CONFIRMED",
-        "TREND_TOO_VOLATILE"
+        "TREND_TOO_VOLATILE",
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
       {
@@ -4046,14 +4049,36 @@
       },
       {
         "ticker": "YDES",
+        "date": "2026-12-22",
+        "open": 7.809999942779541,
+        "high": 8.0,
+        "low": 7.449999809265137,
+        "close": 7.699999809265137,
+        "volume": 21200,
+        "source": "yahoo-chart",
+        "adjusted_close": 7.699999809265137
+      },
+      {
+        "ticker": "YDES",
         "date": "2026-12-23",
         "open": 7.679999828338623,
         "high": 7.989999771118164,
-        "low": 7.679999828338623,
-        "close": 7.824999809265137,
-        "volume": 9414,
+        "low": 7.039999961853027,
+        "close": 7.079999923706055,
+        "volume": 43000,
         "source": "yahoo-chart",
-        "adjusted_close": 7.824999809265137
+        "adjusted_close": 7.079999923706055
+      },
+      {
+        "ticker": "YDES",
+        "date": "2026-12-24",
+        "open": 7.699999809265137,
+        "high": 7.699999809265137,
+        "low": 7.019999980926514,
+        "close": 7.420000076293945,
+        "volume": 2509,
+        "source": "yahoo-chart",
+        "adjusted_close": 7.420000076293945
       }
     ],
     "dataStatus": {
@@ -4093,13 +4118,13 @@
       "officialSignal": "insufficient-evidence",
       "insufficientEvidenceReason": "Insufficient scoring inputs",
       "latestFilingDate": null,
-      "latestScoringDate": "2026-12-23",
+      "latestScoringDate": "2026-12-24",
       "growthSpurtAvailable": true,
       "growthSpurtStatus": "not_detected",
-      "growthSpurtScore": 50.08,
-      "growthSpurtBenchmarkPercentile": 0.765211,
-      "growthSpurtMarketDataAsOf": "2026-12-23",
-      "lastPipelineRun": "2026-12-23T15:06:50.944960+00:00",
+      "growthSpurtScore": 48.3,
+      "growthSpurtBenchmarkPercentile": 0.747004,
+      "growthSpurtMarketDataAsOf": "2026-12-24",
+      "lastPipelineRun": "2026-12-24T15:02:57.262050+00:00",
       "balanceSheetExperimentalSignal": "insufficient-evidence",
       "balanceSheetWouldChangeSignal": false
     }

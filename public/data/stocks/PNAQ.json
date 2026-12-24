@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-23T15:27:17.861903+00:00",
+  "generatedAt": "2026-12-24T15:25:37.084712+00:00",
   "record": {
     "security": {
       "ticker": "PNAQ",
@@ -10,7 +10,7 @@
       "sector": "Unknown"
     },
     "derived": {
-      "latestPrice": 9.9,
+      "latestPrice": 9.94,
       "dailyChangePercent": 0.0,
       "marketCapBillions": null,
       "liabilitiesToAssets": 0.053401,
@@ -415,51 +415,54 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "PNAQ",
-      "generatedAt": "2026-12-23T15:06:50.944960+00:00",
-      "marketDataAsOf": "2026-12-21",
+      "generatedAt": "2026-12-24T15:02:57.262050+00:00",
+      "marketDataAsOf": "2026-12-24",
       "status": "not_detected",
-      "growthSpurtScore": 33.12,
+      "growthSpurtScore": 39.37,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
-        "return21d": 0.00814663,
-        "return63d": null,
-        "trendSlope21d": 0.00027901,
-        "trendSlope63d": 0.0001262,
-        "trendAnnualizedReturn63d": 0.03231397,
-        "trendFitR2_63d": 0.17785638,
-        "positiveWeekRatio63d": 0.41666667,
-        "trendResidualVolatility63d": 0.00471902,
-        "maxDrawdown63d": -0.01809039,
-        "downsideVolatility63d": 0.00317462,
-        "excessReturnVsSpy21d": -0.01699036,
-        "excessReturnVsSpy63d": null,
-        "trendAcceleration": 0.00034373,
-        "largestOneDayContribution63d": 0.10918824,
-        "percentAboveTrendLine63d": 0.50819672
+        "return21d": 0.00811358,
+        "return63d": -0.00100505,
+        "trendSlope21d": 0.00025202,
+        "trendSlope63d": 0.00015768,
+        "trendAnnualizedReturn63d": 0.04053649,
+        "trendFitR2_63d": 0.30995616,
+        "positiveWeekRatio63d": 0.5,
+        "trendResidualVolatility63d": 0.00433753,
+        "maxDrawdown63d": -0.01213346,
+        "downsideVolatility63d": 0.00229421,
+        "excessReturnVsSpy21d": -0.02354385,
+        "excessReturnVsSpy63d": 0.03764824,
+        "trendAcceleration": 0.00025202,
+        "largestOneDayContribution63d": 0.07920773,
+        "percentAboveTrendLine63d": 0.50793651
       },
       "scoreBreakdown": {
-        "directionScore": 14.7473,
-        "consistencyScore": 21.1938,
-        "relativeStrengthScore": 28.762,
-        "drawdownControlScore": 93.9699,
-        "confirmationScore": 35.4599
+        "directionScore": 10.6209,
+        "consistencyScore": 29.8022,
+        "relativeStrengthScore": 54.9942,
+        "drawdownControlScore": 95.9555,
+        "confirmationScore": 33.4191
       },
-      "benchmarkPercentile": 0.595424,
+      "benchmarkPercentile": 0.66962,
       "metricPercentiles": {
-        "trendSlope63d": 0.666147,
-        "trendFitR2_63d": 0.236089,
-        "excessReturnVsSpy63d": null,
-        "drawdownControlScore": 0.950078,
-        "growthSpurtScore": 0.595424
+        "trendSlope63d": 0.676394,
+        "trendFitR2_63d": 0.334549,
+        "excessReturnVsSpy63d": 0.63384,
+        "drawdownControlScore": 0.955706,
+        "growthSpurtScore": 0.66962
       },
       "reasonCodes": [
         "TREND_WEAK_RELATIVE_TO_MARKET",
         "LOW_TREND_DRAWDOWN",
         "RECENT_TREND_CONFIRMED",
-        "TREND_TOO_VOLATILE"
+        "TREND_TOO_VOLATILE",
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
       {
@@ -1132,6 +1135,39 @@
         "volume": 17500,
         "source": "yahoo-chart",
         "adjusted_close": 9.899999618530273
+      },
+      {
+        "ticker": "PNAQ",
+        "date": "2026-12-22",
+        "open": 9.899999618530273,
+        "high": 9.899999618530273,
+        "low": 9.899999618530273,
+        "close": 9.899999618530273,
+        "volume": 0,
+        "source": "yahoo-chart",
+        "adjusted_close": 9.899999618530273
+      },
+      {
+        "ticker": "PNAQ",
+        "date": "2026-12-23",
+        "open": 9.9399995803833,
+        "high": 9.9399995803833,
+        "low": 9.9399995803833,
+        "close": 9.9399995803833,
+        "volume": 3300,
+        "source": "yahoo-chart",
+        "adjusted_close": 9.9399995803833
+      },
+      {
+        "ticker": "PNAQ",
+        "date": "2026-12-24",
+        "open": 9.939000129699707,
+        "high": 9.9399995803833,
+        "low": 9.9399995803833,
+        "close": 9.9399995803833,
+        "volume": 4,
+        "source": "yahoo-chart",
+        "adjusted_close": 9.9399995803833
       }
     ],
     "dataStatus": {
@@ -1171,13 +1207,13 @@
       "officialSignal": "insufficient-evidence",
       "insufficientEvidenceReason": "Insufficient scoring inputs",
       "latestFilingDate": "2026-11-12",
-      "latestScoringDate": "2026-12-21",
+      "latestScoringDate": "2026-12-24",
       "growthSpurtAvailable": true,
       "growthSpurtStatus": "not_detected",
-      "growthSpurtScore": 33.12,
-      "growthSpurtBenchmarkPercentile": 0.595424,
-      "growthSpurtMarketDataAsOf": "2026-12-21",
-      "lastPipelineRun": "2026-12-23T15:06:50.944960+00:00",
+      "growthSpurtScore": 39.37,
+      "growthSpurtBenchmarkPercentile": 0.66962,
+      "growthSpurtMarketDataAsOf": "2026-12-24",
+      "lastPipelineRun": "2026-12-24T15:02:57.262050+00:00",
       "balanceSheetExperimentalSignal": "insufficient-evidence",
       "balanceSheetWouldChangeSignal": false
     }
