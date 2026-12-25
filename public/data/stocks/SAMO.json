@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-24T15:25:37.084712+00:00",
+  "generatedAt": "2026-12-25T15:16:29.023981+00:00",
   "record": {
     "security": {
       "ticker": "SAMO",
@@ -415,51 +415,54 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "SAMO",
-      "generatedAt": "2026-12-24T15:02:57.262050+00:00",
-      "marketDataAsOf": "2026-12-23",
+      "generatedAt": "2026-12-25T15:02:09.234300+00:00",
+      "marketDataAsOf": "2026-12-24",
       "status": "not_detected",
-      "growthSpurtScore": 40.39,
+      "growthSpurtScore": 40.29,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
         "return21d": 0.00508649,
         "return63d": 0.00816326,
-        "trendSlope21d": 0.00025374,
-        "trendSlope63d": 7.259e-05,
-        "trendAnnualizedReturn63d": 0.01846145,
-        "trendFitR2_63d": 0.37355452,
-        "positiveWeekRatio63d": 0.41666667,
-        "trendResidualVolatility63d": 0.00210799,
+        "trendSlope21d": 0.00026062,
+        "trendSlope63d": 8.733e-05,
+        "trendAnnualizedReturn63d": 0.02225089,
+        "trendFitR2_63d": 0.42248521,
+        "positiveWeekRatio63d": 0.33333333,
+        "trendResidualVolatility63d": 0.0021167,
         "maxDrawdown63d": -0.00507616,
         "downsideVolatility63d": 0.00153345,
-        "excessReturnVsSpy21d": -0.01505019,
-        "excessReturnVsSpy63d": 0.04771786,
-        "trendAcceleration": 0.00025374,
-        "largestOneDayContribution63d": 0.12528037,
-        "percentAboveTrendLine63d": 0.50793651
+        "excessReturnVsSpy21d": -0.02811326,
+        "excessReturnVsSpy63d": 0.04537935,
+        "trendAcceleration": 0.00026062,
+        "largestOneDayContribution63d": 0.13546274,
+        "percentAboveTrendLine63d": 0.52380952
       },
       "scoreBreakdown": {
-        "directionScore": 8.1456,
-        "consistencyScore": 30.7791,
-        "relativeStrengthScore": 62.8009,
+        "directionScore": 8.6328,
+        "consistencyScore": 34.9947,
+        "relativeStrengthScore": 56.1358,
         "drawdownControlScore": 98.3079,
-        "confirmationScore": 29.469
+        "confirmationScore": 29.813
       },
-      "benchmarkPercentile": 0.678478,
+      "benchmarkPercentile": 0.679501,
       "metricPercentiles": {
-        "trendSlope63d": 0.659719,
-        "trendFitR2_63d": 0.386139,
-        "excessReturnVsSpy63d": 0.662651,
-        "drawdownControlScore": 0.97655,
-        "growthSpurtScore": 0.678478
+        "trendSlope63d": 0.664412,
+        "trendFitR2_63d": 0.414672,
+        "excessReturnVsSpy63d": 0.663527,
+        "drawdownControlScore": 0.976327,
+        "growthSpurtScore": 0.679501
       },
       "reasonCodes": [
-        "MARKET_RELATIVE_STRENGTH",
+        "TREND_WEAK_RELATIVE_TO_MARKET",
         "LOW_TREND_DRAWDOWN",
         "RECENT_TREND_CONFIRMED",
-        "TREND_TOO_VOLATILE"
+        "TREND_TOO_VOLATILE",
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
       {
@@ -1352,6 +1355,17 @@
         "volume": 0,
         "source": "yahoo-chart",
         "adjusted_close": 9.880000114440918
+      },
+      {
+        "ticker": "SAMO",
+        "date": "2026-12-24",
+        "open": 9.880000114440918,
+        "high": 9.880000114440918,
+        "low": 9.880000114440918,
+        "close": 9.880000114440918,
+        "volume": 0,
+        "source": "yahoo-chart",
+        "adjusted_close": 9.880000114440918
       }
     ],
     "dataStatus": {
@@ -1391,13 +1405,13 @@
       "officialSignal": "insufficient-evidence",
       "insufficientEvidenceReason": "Insufficient scoring inputs",
       "latestFilingDate": "2026-11-16",
-      "latestScoringDate": "2026-12-23",
+      "latestScoringDate": "2026-12-24",
       "growthSpurtAvailable": true,
       "growthSpurtStatus": "not_detected",
-      "growthSpurtScore": 40.39,
-      "growthSpurtBenchmarkPercentile": 0.678478,
-      "growthSpurtMarketDataAsOf": "2026-12-23",
-      "lastPipelineRun": "2026-12-24T15:02:57.262050+00:00",
+      "growthSpurtScore": 40.29,
+      "growthSpurtBenchmarkPercentile": 0.679501,
+      "growthSpurtMarketDataAsOf": "2026-12-24",
+      "lastPipelineRun": "2026-12-25T15:02:09.234300+00:00",
       "balanceSheetExperimentalSignal": "insufficient-evidence",
       "balanceSheetWouldChangeSignal": false
     }
