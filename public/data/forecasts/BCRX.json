@@ -2,8 +2,8 @@
   "schemaVersion": "1.0.0",
   "ticker": "BCRX",
   "companyName": "BIOCRYST PHARMACEUTICALS INC",
-  "generatedAt": "2026-12-24T15:27:34.934717+00:00",
-  "marketDataAsOf": "2026-12-23",
+  "generatedAt": "2026-12-25T03:36:24.191814+00:00",
+  "marketDataAsOf": "2026-12-24",
   "currentPrice": 7.1,
   "analystTarget": {
     "ticker": "BCRX",
@@ -20,7 +20,7 @@
     "targetHorizonLabel": null,
     "provider": "unsupported",
     "sourceAsOf": null,
-    "collectedAt": "2026-12-24T15:27:34.934717+00:00",
+    "collectedAt": "2026-12-25T03:36:24.191814+00:00",
     "status": "unsupported",
     "warnings": [
       "Current project artifacts do not include analyst consensus target fields from a contracted market-data provider."
@@ -44,16 +44,16 @@
   },
   "conservativeScenario": {
     "methodology": "valuesignal_conservative_historical_scenario_v1",
-    "generatedAt": "2026-12-24T15:27:34.934717+00:00",
-    "marketDataAsOf": "2026-12-23",
+    "generatedAt": "2026-12-25T03:36:24.191814+00:00",
+    "marketDataAsOf": "2026-12-24",
     "currentPrice": 7.1,
     "horizon30Day": {
-      "returnEstimate": -0.02042298,
-      "lowerReturn": -0.07791332,
-      "upperReturn": 0.06095704,
-      "estimatedPrice": 6.955,
-      "lowerEstimatedPrice": 6.5468,
-      "upperEstimatedPrice": 7.5328,
+      "returnEstimate": -0.01740697,
+      "lowerReturn": -0.08,
+      "upperReturn": 0.06532634,
+      "estimatedPrice": 6.9764,
+      "lowerEstimatedPrice": 6.532,
+      "upperEstimatedPrice": 7.5638,
       "sampleCount": 104,
       "status": "available",
       "usableObservationCount": 104,
@@ -61,12 +61,12 @@
       "unavailableReason": null
     },
     "horizon90Day": {
-      "returnEstimate": -0.00929144,
-      "lowerReturn": -0.13828754,
-      "upperReturn": 0.12222995,
-      "estimatedPrice": 7.034,
-      "lowerEstimatedPrice": 6.1182,
-      "upperEstimatedPrice": 7.9678,
+      "returnEstimate": 0.00651139,
+      "lowerReturn": -0.15,
+      "upperReturn": 0.123968,
+      "estimatedPrice": 7.1462,
+      "lowerEstimatedPrice": 6.035,
+      "upperEstimatedPrice": 7.9802,
       "sampleCount": 96,
       "status": "available",
       "usableObservationCount": 96,
@@ -76,7 +76,9 @@
     "status": "available",
     "sampleStepSessions": 5,
     "warnings": [
-      "Scaled-fast scenario uses 5-session sampling because the current scaled price checkpoint contains shorter price history."
+      "Scaled-fast scenario uses 5-session sampling because the current scaled price checkpoint contains shorter price history.",
+      "30-day scenario: lower return clipped to +/-8%",
+      "90-day scenario: lower return clipped to +/-15%"
     ]
   },
   "displayProjectionSource": "conservative_historical_scenario",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-24T03:53:57.257313+00:00",
+  "generatedAt": "2026-12-25T03:34:36.239239+00:00",
   "record": {
     "security": {
       "ticker": "FDSB",
@@ -10,9 +10,9 @@
       "sector": "Unknown"
     },
     "derived": {
-      "latestPrice": 17.0,
-      "dailyChangePercent": 1.1303,
-      "marketCapBillions": 0.0884,
+      "latestPrice": 17.49,
+      "dailyChangePercent": 0.0572,
+      "marketCapBillions": 0.0909,
       "liabilitiesToAssets": 0.762845,
       "latestRevenueBillions": 0.0006,
       "grossMarginPercent": null,
@@ -206,7 +206,7 @@
       "shortTermDebtShare": null,
       "bookValue": 127367000.0,
       "bookValuePerShare": 24.50396,
-      "priceToBook": 0.693765,
+      "priceToBook": 0.713762,
       "retainedEarnings": 87274000.0
     },
     "balanceSheetScoringShadow": {
@@ -432,50 +432,54 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "FDSB",
-      "generatedAt": "2026-12-24T03:32:44.651985+00:00",
-      "marketDataAsOf": "2026-12-22",
+      "generatedAt": "2026-12-25T03:18:23.175944+00:00",
+      "marketDataAsOf": "2026-12-24",
       "status": "not_detected",
-      "growthSpurtScore": 23.13,
+      "growthSpurtScore": 38.22,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
-        "return21d": -0.00117511,
-        "return63d": -0.06336086,
-        "trendSlope21d": -0.00041904,
-        "trendSlope63d": -0.00055907,
-        "trendAnnualizedReturn63d": -0.13141041,
-        "trendFitR2_63d": 0.28243782,
-        "positiveWeekRatio63d": 0.5,
-        "trendResidualVolatility63d": 0.01519989,
-        "maxDrawdown63d": -0.07126826,
-        "downsideVolatility63d": 0.00746054,
-        "excessReturnVsSpy21d": -0.06099712,
-        "excessReturnVsSpy63d": -0.01551806,
-        "trendAcceleration": -0.00052998,
-        "largestOneDayContribution63d": 0.08173882,
+        "return21d": 0.02520518,
+        "return63d": -0.0146479,
+        "trendSlope21d": 0.00038288,
+        "trendSlope63d": -0.00041767,
+        "trendAnnualizedReturn63d": -0.09990198,
+        "trendFitR2_63d": 0.15712093,
+        "positiveWeekRatio63d": 0.25,
+        "trendResidualVolatility63d": 0.01585092,
+        "maxDrawdown63d": -0.06602709,
+        "downsideVolatility63d": 0.00704989,
+        "excessReturnVsSpy21d": -0.00799457,
+        "excessReturnVsSpy63d": 0.02256819,
+        "trendAcceleration": 0.00017023,
+        "largestOneDayContribution63d": 0.08151078,
         "percentAboveTrendLine63d": 0.50793651
       },
       "scoreBreakdown": {
-        "directionScore": 0.0,
-        "consistencyScore": 23.926,
-        "relativeStrengthScore": 26.1958,
-        "drawdownControlScore": 76.2439,
-        "confirmationScore": 4.7002
+        "directionScore": 16.8035,
+        "consistencyScore": 17.1329,
+        "relativeStrengthScore": 55.6707,
+        "drawdownControlScore": 77.991,
+        "confirmationScore": 60.6244
       },
-      "benchmarkPercentile": 0.401145,
+      "benchmarkPercentile": 0.6658,
       "metricPercentiles": {
-        "trendSlope63d": 0.611863,
-        "trendFitR2_63d": 0.296046,
-        "excessReturnVsSpy63d": 0.568075,
-        "drawdownControlScore": 0.899063,
-        "growthSpurtScore": 0.401145
+        "trendSlope63d": 0.623181,
+        "trendFitR2_63d": 0.20738,
+        "excessReturnVsSpy63d": 0.630537,
+        "drawdownControlScore": 0.908524,
+        "growthSpurtScore": 0.6658
       },
       "reasonCodes": [
         "TREND_WEAK_RELATIVE_TO_MARKET",
         "LOW_TREND_DRAWDOWN",
-        "TREND_TOO_VOLATILE"
+        "RECENT_TREND_CONFIRMED",
+        "TREND_TOO_VOLATILE",
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
       {
@@ -7088,6 +7092,28 @@
         "volume": 300,
         "source": "yahoo-chart",
         "adjusted_close": 17.0
+      },
+      {
+        "ticker": "FDSB",
+        "date": "2026-12-23",
+        "open": 16.899999618530273,
+        "high": 17.479999542236328,
+        "low": 16.799999237060547,
+        "close": 17.479999542236328,
+        "volume": 2000,
+        "source": "yahoo-chart",
+        "adjusted_close": 17.479999542236328
+      },
+      {
+        "ticker": "FDSB",
+        "date": "2026-12-24",
+        "open": 17.5,
+        "high": 17.5,
+        "low": 17.489999771118164,
+        "close": 17.489999771118164,
+        "volume": 300,
+        "source": "yahoo-chart",
+        "adjusted_close": 17.489999771118164
       }
     ],
     "dataStatus": {
@@ -7127,13 +7153,13 @@
       "officialSignal": "quality-watchlist",
       "insufficientEvidenceReason": null,
       "latestFilingDate": "2026-11-10",
-      "latestScoringDate": "2026-12-22",
+      "latestScoringDate": "2026-12-24",
       "growthSpurtAvailable": true,
       "growthSpurtStatus": "not_detected",
-      "growthSpurtScore": 23.13,
-      "growthSpurtBenchmarkPercentile": 0.401145,
-      "growthSpurtMarketDataAsOf": "2026-12-22",
-      "lastPipelineRun": "2026-12-24T03:32:44.651985+00:00",
+      "growthSpurtScore": 38.22,
+      "growthSpurtBenchmarkPercentile": 0.6658,
+      "growthSpurtMarketDataAsOf": "2026-12-24",
+      "lastPipelineRun": "2026-12-25T03:18:23.175944+00:00",
       "balanceSheetExperimentalSignal": "quality-watchlist",
       "balanceSheetWouldChangeSignal": false
     }
