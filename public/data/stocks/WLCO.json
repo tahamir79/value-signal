@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-29T16:23:46.849975+00:00",
+  "generatedAt": "2026-12-30T15:50:01.704664+00:00",
   "record": {
     "security": {
       "ticker": "WLCO",
@@ -415,50 +415,54 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "WLCO",
-      "generatedAt": "2026-12-29T16:00:36.796670+00:00",
-      "marketDataAsOf": "2026-12-28",
+      "generatedAt": "2026-12-30T15:27:41.701699+00:00",
+      "marketDataAsOf": "2026-12-29",
       "status": "not_detected",
-      "growthSpurtScore": 42.72,
+      "growthSpurtScore": 43.34,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
         "return21d": 0.00507101,
-        "return63d": 0.00916499,
-        "trendSlope21d": 0.00014423,
-        "trendSlope63d": 0.00015056,
-        "trendAnnualizedReturn63d": 0.03866932,
-        "trendFitR2_63d": 0.53034776,
-        "positiveWeekRatio63d": 0.5,
-        "trendResidualVolatility63d": 0.00239553,
+        "return63d": 0.00813834,
+        "trendSlope21d": 0.00011218,
+        "trendSlope63d": 0.00015823,
+        "trendAnnualizedReturn63d": 0.04067849,
+        "trendFitR2_63d": 0.54971799,
+        "positiveWeekRatio63d": 0.41666667,
+        "trendResidualVolatility63d": 0.00239378,
         "maxDrawdown63d": -0.00909083,
         "downsideVolatility63d": 0.00236513,
-        "excessReturnVsSpy21d": -0.02881761,
-        "excessReturnVsSpy63d": 0.04132497,
-        "trendAcceleration": 9.576e-05,
-        "largestOneDayContribution63d": 0.13750495,
-        "percentAboveTrendLine63d": 0.52380952
+        "excessReturnVsSpy21d": -0.00914042,
+        "excessReturnVsSpy63d": 0.04154525,
+        "trendAcceleration": 4.873e-05,
+        "largestOneDayContribution63d": 0.14243637,
+        "percentAboveTrendLine63d": 0.50793651
       },
       "scoreBreakdown": {
-        "directionScore": 11.0256,
-        "consistencyScore": 46.7294,
-        "relativeStrengthScore": 54.1806,
+        "directionScore": 10.9844,
+        "consistencyScore": 43.0066,
+        "relativeStrengthScore": 62.8788,
         "drawdownControlScore": 96.9697,
-        "confirmationScore": 23.4881
+        "confirmationScore": 21.7358
       },
-      "benchmarkPercentile": 0.6875,
+      "benchmarkPercentile": 0.681653,
       "metricPercentiles": {
-        "trendSlope63d": 0.6639,
-        "trendFitR2_63d": 0.514004,
-        "excessReturnVsSpy63d": 0.645985,
-        "drawdownControlScore": 0.957988,
-        "growthSpurtScore": 0.6875
+        "trendSlope63d": 0.66684,
+        "trendFitR2_63d": 0.539501,
+        "excessReturnVsSpy63d": 0.643156,
+        "drawdownControlScore": 0.9579,
+        "growthSpurtScore": 0.681653
       },
       "reasonCodes": [
-        "TREND_WEAK_RELATIVE_TO_MARKET",
+        "MARKET_RELATIVE_STRENGTH",
         "LOW_TREND_DRAWDOWN",
-        "RECENT_TREND_CONFIRMED"
+        "RECENT_TREND_CONFIRMED",
+        "TREND_TOO_VOLATILE",
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
       {
@@ -1538,6 +1542,17 @@
         "volume": 0,
         "source": "yahoo-chart",
         "adjusted_close": 9.90999984741211
+      },
+      {
+        "ticker": "WLCO",
+        "date": "2026-12-29",
+        "open": 9.90999984741211,
+        "high": 9.90999984741211,
+        "low": 9.90999984741211,
+        "close": 9.90999984741211,
+        "volume": 0,
+        "source": "yahoo-chart",
+        "adjusted_close": 9.90999984741211
       }
     ],
     "dataStatus": {
@@ -1578,13 +1593,13 @@
       "officialSignal": "insufficient-evidence",
       "insufficientEvidenceReason": "Insufficient scoring inputs",
       "latestFilingDate": "2026-11-12",
-      "latestScoringDate": "2026-12-28",
+      "latestScoringDate": "2026-12-29",
       "growthSpurtAvailable": true,
       "growthSpurtStatus": "not_detected",
-      "growthSpurtScore": 42.72,
-      "growthSpurtBenchmarkPercentile": 0.6875,
-      "growthSpurtMarketDataAsOf": "2026-12-28",
-      "lastPipelineRun": "2026-12-29T16:00:36.796670+00:00",
+      "growthSpurtScore": 43.34,
+      "growthSpurtBenchmarkPercentile": 0.681653,
+      "growthSpurtMarketDataAsOf": "2026-12-29",
+      "lastPipelineRun": "2026-12-30T15:27:41.701699+00:00",
       "balanceSheetExperimentalSignal": "neutral",
       "balanceSheetWouldChangeSignal": false
     }
