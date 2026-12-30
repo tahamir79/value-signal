@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-29T05:03:44.401616+00:00",
+  "generatedAt": "2026-12-30T03:59:55.041960+00:00",
   "record": {
     "security": {
       "ticker": "CICC",
@@ -10,9 +10,9 @@
       "sector": "Unknown"
     },
     "derived": {
-      "latestPrice": 23.85,
-      "dailyChangePercent": 0.2522,
-      "marketCapBillions": 1.1735,
+      "latestPrice": 23.82,
+      "dailyChangePercent": -0.1258,
+      "marketCapBillions": 1.172,
       "liabilitiesToAssets": 0.58227,
       "latestRevenueBillions": null,
       "grossMarginPercent": null,
@@ -204,7 +204,7 @@
       "shortTermDebtShare": null,
       "bookValue": 649465000.0,
       "bookValuePerShare": 13.199783,
-      "priceToBook": 1.806848,
+      "priceToBook": 1.804575,
       "retainedEarnings": -337361000.0
     },
     "balanceSheetScoringShadow": {
@@ -427,51 +427,54 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "CICC",
-      "generatedAt": "2026-12-29T04:49:57.615089+00:00",
-      "marketDataAsOf": "2026-12-28",
+      "generatedAt": "2026-12-30T03:40:51.276809+00:00",
+      "marketDataAsOf": "2026-12-29",
       "status": "not_detected",
-      "growthSpurtScore": 40.66,
+      "growthSpurtScore": 46.03,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
-        "return21d": 0.0105171,
-        "return63d": -0.00274097,
-        "trendSlope21d": 0.00106726,
-        "trendSlope63d": -0.00026465,
-        "trendAnnualizedReturn63d": -0.06451738,
-        "trendFitR2_63d": 0.33550737,
-        "positiveWeekRatio63d": 0.5,
-        "trendResidualVolatility63d": 0.00703245,
+        "return21d": 0.01134679,
+        "return63d": -0.00235931,
+        "trendSlope21d": 0.0011081,
+        "trendSlope63d": -0.00025258,
+        "trendAnnualizedReturn63d": -0.06166674,
+        "trendFitR2_63d": 0.31321007,
+        "positiveWeekRatio63d": 0.66666667,
+        "trendResidualVolatility63d": 0.00713786,
         "maxDrawdown63d": -0.03688697,
-        "downsideVolatility63d": 0.00392493,
-        "excessReturnVsSpy21d": -0.02337151,
-        "excessReturnVsSpy63d": 0.02941902,
-        "trendAcceleration": 0.00147946,
-        "largestOneDayContribution63d": 0.05735237,
+        "downsideVolatility63d": 0.00396993,
+        "excessReturnVsSpy21d": -0.00286464,
+        "excessReturnVsSpy63d": 0.0310476,
+        "trendAcceleration": 0.00156218,
+        "largestOneDayContribution63d": 0.05770306,
         "percentAboveTrendLine63d": 0.50793651
       },
       "scoreBreakdown": {
-        "directionScore": 7.0114,
-        "consistencyScore": 30.6108,
-        "relativeStrengthScore": 51.7264,
+        "directionScore": 7.5645,
+        "consistencyScore": 43.2974,
+        "relativeStrengthScore": 61.3598,
         "drawdownControlScore": 87.7043,
-        "confirmationScore": 74.0228
+        "confirmationScore": 75.1291
       },
-      "benchmarkPercentile": 0.685744,
+      "benchmarkPercentile": 0.730349,
       "metricPercentiles": {
-        "trendSlope63d": 0.635276,
-        "trendFitR2_63d": 0.340791,
-        "excessReturnVsSpy63d": 0.633943,
-        "drawdownControlScore": 0.949011,
-        "growthSpurtScore": 0.685744
+        "trendSlope63d": 0.635606,
+        "trendFitR2_63d": 0.321187,
+        "excessReturnVsSpy63d": 0.631661,
+        "drawdownControlScore": 0.948985,
+        "growthSpurtScore": 0.730349
       },
       "reasonCodes": [
-        "TREND_WEAK_RELATIVE_TO_MARKET",
+        "MARKET_RELATIVE_STRENGTH",
         "LOW_TREND_DRAWDOWN",
         "RECENT_TREND_CONFIRMED",
-        "TREND_TOO_VOLATILE"
+        "TREND_TOO_VOLATILE",
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
       {
@@ -2887,12 +2890,23 @@
         "ticker": "CICC",
         "date": "2026-12-28",
         "open": 23.6299991607666,
-        "high": 23.88990020751953,
-        "low": 23.63010025024414,
+        "high": 23.889999389648438,
+        "low": 23.6299991607666,
         "close": 23.850000381469727,
-        "volume": 2449,
+        "volume": 2400,
         "source": "yahoo-chart",
         "adjusted_close": 23.850000381469727
+      },
+      {
+        "ticker": "CICC",
+        "date": "2026-12-29",
+        "open": 23.850000381469727,
+        "high": 23.81999969482422,
+        "low": 23.70009994506836,
+        "close": 23.81999969482422,
+        "volume": 8573,
+        "source": "yahoo-chart",
+        "adjusted_close": 23.81999969482422
       }
     ],
     "dataStatus": {
@@ -2932,13 +2946,13 @@
       "officialSignal": "insufficient-evidence",
       "insufficientEvidenceReason": "Insufficient scoring inputs",
       "latestFilingDate": "2026-11-05",
-      "latestScoringDate": "2026-12-28",
+      "latestScoringDate": "2026-12-29",
       "growthSpurtAvailable": true,
       "growthSpurtStatus": "not_detected",
-      "growthSpurtScore": 40.66,
-      "growthSpurtBenchmarkPercentile": 0.685744,
-      "growthSpurtMarketDataAsOf": "2026-12-28",
-      "lastPipelineRun": "2026-12-29T04:49:57.615089+00:00",
+      "growthSpurtScore": 46.03,
+      "growthSpurtBenchmarkPercentile": 0.730349,
+      "growthSpurtMarketDataAsOf": "2026-12-29",
+      "lastPipelineRun": "2026-12-30T03:40:51.276809+00:00",
       "balanceSheetExperimentalSignal": "neutral",
       "balanceSheetWouldChangeSignal": false
     }
