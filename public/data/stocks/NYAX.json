@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-29T11:40:28.021727+00:00",
+  "generatedAt": "2026-12-30T11:15:17.903137+00:00",
   "record": {
     "security": {
       "ticker": "NYAX",
@@ -10,8 +10,8 @@
       "sector": "Unknown"
     },
     "derived": {
-      "latestPrice": 52.65,
-      "dailyChangePercent": -0.7353,
+      "latestPrice": 52.25,
+      "dailyChangePercent": -0.7597,
       "marketCapBillions": null,
       "liabilitiesToAssets": null,
       "latestRevenueBillions": null,
@@ -335,51 +335,54 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "NYAX",
-      "generatedAt": "2026-12-29T11:25:21.786380+00:00",
-      "marketDataAsOf": "2026-12-28",
-      "status": "emerging",
-      "growthSpurtScore": 73.43,
+      "generatedAt": "2026-12-30T11:01:18.475819+00:00",
+      "marketDataAsOf": "2026-12-29",
+      "status": "not_detected",
+      "growthSpurtScore": 54.0,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
-        "return21d": 0.12451948,
-        "return63d": 0.17890734,
-        "trendSlope21d": -0.00019044,
-        "trendSlope63d": 0.00168311,
-        "trendAnnualizedReturn63d": 0.52828166,
-        "trendFitR2_63d": 0.44382844,
-        "positiveWeekRatio63d": 0.66666667,
-        "trendResidualVolatility63d": 0.03667623,
+        "return21d": 0.03057198,
+        "return63d": 0.17231322,
+        "trendSlope21d": 1.404e-05,
+        "trendSlope63d": 0.00163087,
+        "trendAnnualizedReturn63d": 0.50829317,
+        "trendFitR2_63d": 0.43215642,
+        "positiveWeekRatio63d": 0.5,
+        "trendResidualVolatility63d": 0.03624551,
         "maxDrawdown63d": -0.1199518,
-        "downsideVolatility63d": 0.01890233,
-        "excessReturnVsSpy21d": 0.09063086,
-        "excessReturnVsSpy63d": 0.21106732,
-        "trendAcceleration": -0.00181258,
-        "largestOneDayContribution63d": 0.05502689,
-        "percentAboveTrendLine63d": 0.50793651
+        "downsideVolatility63d": 0.01888633,
+        "excessReturnVsSpy21d": 0.01636055,
+        "excessReturnVsSpy63d": 0.20572013,
+        "trendAcceleration": -0.00151443,
+        "largestOneDayContribution63d": 0.05735586,
+        "percentAboveTrendLine63d": 0.49206349
       },
       "scoreBreakdown": {
         "directionScore": 100.0,
-        "consistencyScore": 41.6994,
-        "relativeStrengthScore": 100.0,
+        "consistencyScore": 25.9597,
+        "relativeStrengthScore": 89.6577,
         "drawdownControlScore": 60.0161,
-        "confirmationScore": 40.0
+        "confirmationScore": 40.5616
       },
-      "benchmarkPercentile": 0.946958,
+      "benchmarkPercentile": 0.854763,
       "metricPercentiles": {
-        "trendSlope63d": 0.827873,
-        "trendFitR2_63d": 0.423297,
-        "excessReturnVsSpy63d": 0.891032,
-        "drawdownControlScore": 0.807592,
-        "growthSpurtScore": 0.946958
+        "trendSlope63d": 0.827173,
+        "trendFitR2_63d": 0.415409,
+        "excessReturnVsSpy63d": 0.883612,
+        "drawdownControlScore": 0.806871,
+        "growthSpurtScore": 0.854763
       },
       "reasonCodes": [
-        "GROWTH_SPURT_EMERGING",
         "TREND_SLOPE_STRONG",
         "MARKET_RELATIVE_STRENGTH",
-        "TREND_TOO_VOLATILE"
+        "RECENT_TREND_CONFIRMED",
+        "TREND_TOO_VOLATILE",
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
       {
@@ -12162,6 +12165,17 @@
         "volume": 12000,
         "source": "yahoo-chart",
         "adjusted_close": 52.650001525878906
+      },
+      {
+        "ticker": "NYAX",
+        "date": "2026-12-29",
+        "open": 52.45000076293945,
+        "high": 53.19900131225586,
+        "low": 52.25,
+        "close": 52.25,
+        "volume": 2400,
+        "source": "yahoo-chart",
+        "adjusted_close": 52.25
       }
     ],
     "dataStatus": {
@@ -12201,13 +12215,13 @@
       "officialSignal": "insufficient-evidence",
       "insufficientEvidenceReason": "Insufficient scoring inputs",
       "latestFilingDate": null,
-      "latestScoringDate": "2026-12-28",
+      "latestScoringDate": "2026-12-29",
       "growthSpurtAvailable": true,
-      "growthSpurtStatus": "emerging",
-      "growthSpurtScore": 73.43,
-      "growthSpurtBenchmarkPercentile": 0.946958,
-      "growthSpurtMarketDataAsOf": "2026-12-28",
-      "lastPipelineRun": "2026-12-29T11:25:21.786380+00:00",
+      "growthSpurtStatus": "not_detected",
+      "growthSpurtScore": 54.0,
+      "growthSpurtBenchmarkPercentile": 0.854763,
+      "growthSpurtMarketDataAsOf": "2026-12-29",
+      "lastPipelineRun": "2026-12-30T11:01:18.475819+00:00",
       "balanceSheetExperimentalSignal": "insufficient-evidence",
       "balanceSheetWouldChangeSignal": false
     }
