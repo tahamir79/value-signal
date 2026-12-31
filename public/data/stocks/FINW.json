@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-30T11:15:17.903137+00:00",
+  "generatedAt": "2026-12-31T11:33:56.438210+00:00",
   "record": {
     "security": {
       "ticker": "FINW",
@@ -10,9 +10,9 @@
       "sector": "Unknown"
     },
     "derived": {
-      "latestPrice": 15.16,
-      "dailyChangePercent": 7.747,
-      "marketCapBillions": 0.2071,
+      "latestPrice": 14.68,
+      "dailyChangePercent": -3.1662,
+      "marketCapBillions": 0.2005,
       "liabilitiesToAssets": 0.782902,
       "latestRevenueBillions": null,
       "grossMarginPercent": null,
@@ -193,7 +193,7 @@
       "shortTermDebtShare": null,
       "bookValue": 208050000.0,
       "bookValuePerShare": 15.229678,
-      "priceToBook": 0.995425,
+      "priceToBook": 0.963907,
       "retainedEarnings": 146308000.0
     },
     "balanceSheetScoringShadow": {
@@ -420,65 +420,56 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "FINW",
-      "generatedAt": "2026-12-30T11:01:18.475819+00:00",
-      "marketDataAsOf": "2026-12-29",
-      "status": "emerging",
-      "growthSpurtScore": 72.37,
+      "generatedAt": "2026-12-31T11:20:24.790484+00:00",
+      "marketDataAsOf": "2026-12-30",
+      "status": "not_detected",
+      "growthSpurtScore": 54.0,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
-        "return21d": 0.05350935,
-        "return63d": 0.34635875,
-        "trendSlope21d": -0.0003753,
-        "trendSlope63d": 0.00466094,
-        "trendAnnualizedReturn63d": 2.23670797,
-        "trendFitR2_63d": 0.62938384,
-        "positiveWeekRatio63d": 0.41666667,
-        "trendResidualVolatility63d": 0.07882697,
+        "return21d": 0.02513971,
+        "return63d": 0.31777377,
+        "trendSlope21d": 0.0,
+        "trendSlope63d": 0.00460003,
+        "trendAnnualizedReturn63d": 2.18740904,
+        "trendFitR2_63d": 0.62221898,
+        "positiveWeekRatio63d": 0.5,
+        "trendResidualVolatility63d": 0.07916127,
         "maxDrawdown63d": -0.07859077,
-        "downsideVolatility63d": 0.00827675,
-        "excessReturnVsSpy21d": 0.03929791,
-        "excessReturnVsSpy63d": 0.37976566,
-        "trendAcceleration": -0.00884668,
-        "largestOneDayContribution63d": 0.22011403,
+        "downsideVolatility63d": 0.0089197,
+        "excessReturnVsSpy21d": 0.02641031,
+        "excessReturnVsSpy63d": 0.35795219,
+        "trendAcceleration": -0.00865314,
+        "largestOneDayContribution63d": 0.21458122,
         "percentAboveTrendLine63d": 0.50793651
       },
       "scoreBreakdown": {
-        "directionScore": 100.0,
-        "consistencyScore": 29.4537,
-        "relativeStrengthScore": 99.6928,
+        "directionScore": 96.7598,
+        "consistencyScore": 33.2379,
+        "relativeStrengthScore": 94.0545,
         "drawdownControlScore": 73.8031,
-        "confirmationScore": 40.0
+        "confirmationScore": 33.5196
       },
-      "benchmarkPercentile": 0.945341,
+      "benchmarkPercentile": 0.8482,
       "metricPercentiles": {
-        "trendSlope63d": 0.946382,
-        "trendFitR2_63d": 0.590318,
-        "excessReturnVsSpy63d": 0.959812,
-        "drawdownControlScore": 0.887559,
-        "growthSpurtScore": 0.945341
+        "trendSlope63d": 0.94627,
+        "trendFitR2_63d": 0.580595,
+        "excessReturnVsSpy63d": 0.954522,
+        "drawdownControlScore": 0.888367,
+        "growthSpurtScore": 0.8482
       },
       "reasonCodes": [
-        "GROWTH_SPURT_EMERGING",
         "TREND_SLOPE_STRONG",
         "MARKET_RELATIVE_STRENGTH",
         "LOW_TREND_DRAWDOWN",
-        "TREND_TOO_VOLATILE"
+        "TREND_TOO_VOLATILE",
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
-      {
-        "ticker": "FINW",
-        "date": "2021-12-30",
-        "open": 13.529999732971191,
-        "high": 13.779999732971191,
-        "low": 13.300000190734863,
-        "close": 13.479999542236328,
-        "volume": 18500,
-        "source": "yahoo-chart",
-        "adjusted_close": 13.479999542236328
-      },
       {
         "ticker": "FINW",
         "date": "2021-12-31",
@@ -14261,6 +14252,17 @@
         "volume": 118900,
         "source": "yahoo-chart",
         "adjusted_close": 15.15999984741211
+      },
+      {
+        "ticker": "FINW",
+        "date": "2026-12-30",
+        "open": 15.260000228881836,
+        "high": 15.260000228881836,
+        "low": 14.446000099182129,
+        "close": 14.680000305175781,
+        "volume": 57800,
+        "source": "yahoo-chart",
+        "adjusted_close": 14.680000305175781
       }
     ],
     "dataStatus": {
@@ -14300,13 +14302,13 @@
       "officialSignal": "value-trap-risk",
       "insufficientEvidenceReason": "Insufficient scoring inputs",
       "latestFilingDate": "2026-11-10",
-      "latestScoringDate": "2026-12-29",
+      "latestScoringDate": "2026-12-30",
       "growthSpurtAvailable": true,
-      "growthSpurtStatus": "emerging",
-      "growthSpurtScore": 72.37,
-      "growthSpurtBenchmarkPercentile": 0.945341,
-      "growthSpurtMarketDataAsOf": "2026-12-29",
-      "lastPipelineRun": "2026-12-30T11:01:18.475819+00:00",
+      "growthSpurtStatus": "not_detected",
+      "growthSpurtScore": 54.0,
+      "growthSpurtBenchmarkPercentile": 0.8482,
+      "growthSpurtMarketDataAsOf": "2026-12-30",
+      "lastPipelineRun": "2026-12-31T11:20:24.790484+00:00",
       "balanceSheetExperimentalSignal": "value-trap-risk",
       "balanceSheetWouldChangeSignal": false
     }
