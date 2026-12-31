@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "ticker": "SVAQ",
   "companyName": "EigenQ Holdings, Inc",
-  "generatedAt": "2026-12-31T11:35:07.826551+00:00",
+  "generatedAt": "2026-12-31T16:00:27.997789+00:00",
   "marketDataAsOf": "2026-12-28",
   "currentPrice": 6.93,
   "analystTarget": {
@@ -20,7 +20,7 @@
     "targetHorizonLabel": null,
     "provider": "unsupported",
     "sourceAsOf": null,
-    "collectedAt": "2026-12-31T11:35:07.826551+00:00",
+    "collectedAt": "2026-12-31T16:00:27.997789+00:00",
     "status": "unsupported",
     "warnings": [
       "Current project artifacts do not include analyst consensus target fields from a contracted market-data provider."
@@ -44,43 +44,45 @@
   },
   "conservativeScenario": {
     "methodology": "valuesignal_conservative_historical_scenario_v1",
-    "generatedAt": "2026-12-31T11:35:07.826551+00:00",
+    "generatedAt": "2026-12-31T16:00:27.997789+00:00",
     "marketDataAsOf": "2026-12-28",
     "currentPrice": 6.93,
     "horizon30Day": {
-      "returnEstimate": 0.00217295,
-      "lowerReturn": 0.00101012,
-      "upperReturn": 0.00698787,
-      "estimatedPrice": 6.9451,
-      "lowerEstimatedPrice": 6.937,
-      "upperEstimatedPrice": 6.9784,
-      "sampleCount": 40,
-      "status": "available",
-      "usableObservationCount": 40,
+      "returnEstimate": null,
+      "lowerReturn": null,
+      "upperReturn": null,
+      "estimatedPrice": null,
+      "lowerEstimatedPrice": null,
+      "upperEstimatedPrice": null,
+      "sampleCount": 0,
+      "status": "insufficient_data",
+      "usableObservationCount": 0,
       "requiredObservationCount": 24,
-      "unavailableReason": null
+      "unavailableReason": "Not enough 30-day history: 0 of 24 required observations."
     },
     "horizon90Day": {
-      "returnEstimate": 0.00774754,
-      "lowerReturn": 0.00505052,
-      "upperReturn": 0.01626897,
-      "estimatedPrice": 6.9837,
-      "lowerEstimatedPrice": 6.965,
-      "upperEstimatedPrice": 7.0427,
-      "sampleCount": 32,
-      "status": "available",
-      "usableObservationCount": 32,
+      "returnEstimate": null,
+      "lowerReturn": null,
+      "upperReturn": null,
+      "estimatedPrice": null,
+      "lowerEstimatedPrice": null,
+      "upperEstimatedPrice": null,
+      "sampleCount": 0,
+      "status": "insufficient_data",
+      "usableObservationCount": 0,
       "requiredObservationCount": 12,
-      "unavailableReason": null
+      "unavailableReason": "Not enough 90-day history: 0 of 12 required observations."
     },
-    "status": "available",
+    "status": "insufficient_data",
     "sampleStepSessions": 5,
     "warnings": [
-      "Scaled-fast scenario uses 5-session sampling because the current scaled price checkpoint contains shorter price history."
+      "Scaled-fast scenario uses 5-session sampling because the current scaled price checkpoint contains shorter price history.",
+      "Not enough 30-day history: 0 of 24 required observations.",
+      "Not enough 90-day history: 0 of 12 required observations."
     ]
   },
-  "displayProjectionSource": "conservative_historical_scenario",
-  "displayProjectionReason": "Selected forecast model is a baseline benchmark; displaying the conservative historical scenario.",
+  "displayProjectionSource": "unavailable",
+  "displayProjectionReason": "Scaled-fast scenario uses 5-session sampling because the current scaled price checkpoint contains shorter price history.",
   "model30Day": {
     "name": "zero-return baseline",
     "version": "1.0.0",
