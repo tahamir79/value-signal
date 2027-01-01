@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-31T11:33:56.438210+00:00",
+  "generatedAt": "2027-01-01T11:40:54.060862+00:00",
   "record": {
     "security": {
       "ticker": "MFP",
@@ -10,9 +10,9 @@
       "sector": "Unknown"
     },
     "derived": {
-      "latestPrice": 50.77,
-      "dailyChangePercent": 0.6942,
-      "marketCapBillions": 2.2933,
+      "latestPrice": 49.21,
+      "dailyChangePercent": -3.0727,
+      "marketCapBillions": 2.2229,
       "liabilitiesToAssets": null,
       "latestRevenueBillions": 0.6993,
       "grossMarginPercent": 35.3639,
@@ -284,7 +284,7 @@
       "shortTermDebtShare": 0.017269,
       "bookValue": 809900000.0,
       "bookValuePerShare": 17.929544,
-      "priceToBook": 2.831639,
+      "priceToBook": 2.744632,
       "retainedEarnings": 20900000.0
     },
     "balanceSheetScoringShadow": {
@@ -497,52 +497,54 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "MFP",
-      "generatedAt": "2026-12-31T11:20:24.790484+00:00",
-      "marketDataAsOf": "2026-12-30",
-      "status": "detected",
-      "growthSpurtScore": 85.21,
+      "generatedAt": "2027-01-01T11:29:42.546423+00:00",
+      "marketDataAsOf": "2026-12-31",
+      "status": "not_detected",
+      "growthSpurtScore": 54.0,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
-        "return21d": 0.08251597,
-        "return63d": 0.24375308,
-        "trendSlope21d": 0.00536372,
-        "trendSlope63d": 0.00381522,
-        "trendAnnualizedReturn63d": 1.61544951,
-        "trendFitR2_63d": 0.75628102,
-        "positiveWeekRatio63d": 0.66666667,
-        "trendResidualVolatility63d": 0.03870372,
+        "return21d": 0.02842217,
+        "return63d": 0.1843562,
+        "trendSlope21d": 0.00559406,
+        "trendSlope63d": 0.00386391,
+        "trendAnnualizedReturn63d": 1.64773665,
+        "trendFitR2_63d": 0.76639425,
+        "positiveWeekRatio63d": 0.41666667,
+        "trendResidualVolatility63d": 0.03822399,
         "maxDrawdown63d": -0.10778446,
-        "downsideVolatility63d": 0.01729542,
-        "excessReturnVsSpy21d": 0.08378657,
-        "excessReturnVsSpy63d": 0.28393149,
-        "trendAcceleration": 0.00171608,
-        "largestOneDayContribution63d": 0.08842182,
+        "downsideVolatility63d": 0.01703091,
+        "excessReturnVsSpy21d": 0.04639321,
+        "excessReturnVsSpy63d": 0.23438499,
+        "trendAcceleration": 0.00166193,
+        "largestOneDayContribution63d": 0.08691453,
         "percentAboveTrendLine63d": 0.50793651
       },
       "scoreBreakdown": {
-        "directionScore": 100.0,
-        "consistencyScore": 62.3942,
+        "directionScore": 98.9481,
+        "consistencyScore": 43.9972,
         "relativeStrengthScore": 100.0,
         "drawdownControlScore": 64.0718,
-        "confirmationScore": 100.0
+        "confirmationScore": 97.8962
       },
-      "benchmarkPercentile": 0.989567,
+      "benchmarkPercentile": 0.846094,
       "metricPercentiles": {
-        "trendSlope63d": 0.925926,
-        "trendFitR2_63d": 0.729264,
-        "excessReturnVsSpy63d": 0.930998,
-        "drawdownControlScore": 0.830464,
-        "growthSpurtScore": 0.989567
+        "trendSlope63d": 0.929167,
+        "trendFitR2_63d": 0.742188,
+        "excessReturnVsSpy63d": 0.909138,
+        "drawdownControlScore": 0.832292,
+        "growthSpurtScore": 0.846094
       },
       "reasonCodes": [
-        "GROWTH_SPURT_DETECTED",
         "TREND_SLOPE_STRONG",
-        "TREND_CONSISTENCY_STRONG",
         "MARKET_RELATIVE_STRENGTH",
-        "RECENT_TREND_CONFIRMED"
+        "RECENT_TREND_CONFIRMED",
+        "TREND_TOO_VOLATILE",
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
       {
@@ -1974,6 +1976,17 @@
         "volume": 366000,
         "source": "yahoo-chart",
         "adjusted_close": 50.77000045776367
+      },
+      {
+        "ticker": "MFP",
+        "date": "2026-12-31",
+        "open": 50.369998931884766,
+        "high": 51.34000015258789,
+        "low": 48.7599983215332,
+        "close": 49.209999084472656,
+        "volume": 542900,
+        "source": "yahoo-chart",
+        "adjusted_close": 49.209999084472656
       }
     ],
     "dataStatus": {
@@ -2010,13 +2023,13 @@
       "officialSignal": "insufficient-evidence",
       "insufficientEvidenceReason": "Insufficient scoring inputs",
       "latestFilingDate": "2026-11-17",
-      "latestScoringDate": "2026-12-30",
+      "latestScoringDate": "2026-12-31",
       "growthSpurtAvailable": true,
-      "growthSpurtStatus": "detected",
-      "growthSpurtScore": 85.21,
-      "growthSpurtBenchmarkPercentile": 0.989567,
-      "growthSpurtMarketDataAsOf": "2026-12-30",
-      "lastPipelineRun": "2026-12-31T11:20:24.790484+00:00",
+      "growthSpurtStatus": "not_detected",
+      "growthSpurtScore": 54.0,
+      "growthSpurtBenchmarkPercentile": 0.846094,
+      "growthSpurtMarketDataAsOf": "2026-12-31",
+      "lastPipelineRun": "2027-01-01T11:29:42.546423+00:00",
       "balanceSheetExperimentalSignal": "insufficient-evidence",
       "balanceSheetWouldChangeSignal": false
     }

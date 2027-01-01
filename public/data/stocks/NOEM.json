@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-31T11:33:56.438210+00:00",
+  "generatedAt": "2027-01-01T11:40:54.060862+00:00",
   "record": {
     "security": {
       "ticker": "NOEM",
@@ -436,50 +436,53 @@
     "growthSpurt": {
       "schemaVersion": "1.0.0",
       "ticker": "NOEM",
-      "generatedAt": "2026-12-31T11:20:24.790484+00:00",
-      "marketDataAsOf": "2026-12-30",
+      "generatedAt": "2027-01-01T11:29:42.546423+00:00",
+      "marketDataAsOf": "2026-12-31",
       "status": "not_detected",
-      "growthSpurtScore": 36.12,
+      "growthSpurtScore": 37.15,
       "primaryWindowSessions": 63,
       "confirmationWindowSessions": 21,
       "metrics": {
         "return21d": -0.0016968,
-        "return63d": 0.0009452,
+        "return63d": 0.0,
         "trendSlope21d": 0.0,
         "trendSlope63d": 0.0,
         "trendAnnualizedReturn63d": 0.0,
         "trendFitR2_63d": 0.0,
-        "positiveWeekRatio63d": 0.5,
+        "positiveWeekRatio63d": 0.41666667,
         "trendResidualVolatility63d": 0.00441125,
         "maxDrawdown63d": -0.01315793,
-        "downsideVolatility63d": 0.00409541,
-        "excessReturnVsSpy21d": -0.0004262,
-        "excessReturnVsSpy63d": 0.04112361,
+        "downsideVolatility63d": 0.00439262,
+        "excessReturnVsSpy21d": 0.01627425,
+        "excessReturnVsSpy63d": 0.05002879,
         "trendAcceleration": 0.0,
-        "largestOneDayContribution63d": 0.11177947,
+        "largestOneDayContribution63d": 0.12070653,
         "percentAboveTrendLine63d": 0.58730159
       },
       "scoreBreakdown": {
-        "directionScore": 0.2757,
-        "consistencyScore": 29.5467,
-        "relativeStrengthScore": 66.52,
+        "directionScore": 0.0,
+        "consistencyScore": 25.261,
+        "relativeStrengthScore": 77.4442,
         "drawdownControlScore": 95.614,
         "confirmationScore": 10.0
       },
-      "benchmarkPercentile": 0.660407,
+      "benchmarkPercentile": 0.659375,
       "metricPercentiles": {
-        "trendSlope63d": 0.661189,
-        "trendFitR2_63d": 0.03782,
-        "excessReturnVsSpy63d": 0.659174,
-        "drawdownControlScore": 0.957225,
-        "growthSpurtScore": 0.660407
+        "trendSlope63d": 0.6625,
+        "trendFitR2_63d": 0.040885,
+        "excessReturnVsSpy63d": 0.671018,
+        "drawdownControlScore": 0.956771,
+        "growthSpurtScore": 0.659375
       },
       "reasonCodes": [
         "MARKET_RELATIVE_STRENGTH",
         "LOW_TREND_DRAWDOWN",
-        "TREND_TOO_VOLATILE"
+        "TREND_TOO_VOLATILE",
+        "ONE_DAY_SPIKE_DOMINATED"
       ],
-      "warnings": []
+      "warnings": [
+        "ONE_DAY_SPIKE_DOMINATED"
+      ]
     },
     "priceHistory": [
       {
@@ -5882,6 +5885,17 @@
         "volume": 0,
         "source": "yahoo-chart",
         "adjusted_close": 10.59000015258789
+      },
+      {
+        "ticker": "NOEM",
+        "date": "2026-12-31",
+        "open": 10.59000015258789,
+        "high": 10.59000015258789,
+        "low": 10.59000015258789,
+        "close": 10.59000015258789,
+        "volume": 0,
+        "source": "yahoo-chart",
+        "adjusted_close": 10.59000015258789
       }
     ],
     "dataStatus": {
@@ -5920,18 +5934,18 @@
       ],
       "scoringInputsAvailable": true,
       "scoringAvailable": false,
-      "officialSignal": "value-trap-risk",
+      "officialSignal": "insufficient-evidence",
       "insufficientEvidenceReason": "Insufficient scoring inputs",
       "latestFilingDate": "2026-11-13",
-      "latestScoringDate": "2026-12-30",
+      "latestScoringDate": "2026-12-31",
       "growthSpurtAvailable": true,
       "growthSpurtStatus": "not_detected",
-      "growthSpurtScore": 36.12,
-      "growthSpurtBenchmarkPercentile": 0.660407,
-      "growthSpurtMarketDataAsOf": "2026-12-30",
-      "lastPipelineRun": "2026-12-31T11:20:24.790484+00:00",
-      "balanceSheetExperimentalSignal": "value-trap-risk",
-      "balanceSheetWouldChangeSignal": true
+      "growthSpurtScore": 37.15,
+      "growthSpurtBenchmarkPercentile": 0.659375,
+      "growthSpurtMarketDataAsOf": "2026-12-31",
+      "lastPipelineRun": "2027-01-01T11:29:42.546423+00:00",
+      "balanceSheetExperimentalSignal": "neutral",
+      "balanceSheetWouldChangeSignal": false
     }
   }
 }
