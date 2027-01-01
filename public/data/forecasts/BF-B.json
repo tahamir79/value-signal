@@ -2,8 +2,8 @@
   "schemaVersion": "1.0.0",
   "ticker": "BF-B",
   "companyName": "BROWN FORMAN CORP",
-  "generatedAt": "2026-12-31T16:00:27.997789+00:00",
-  "marketDataAsOf": "2026-12-30",
+  "generatedAt": "2027-01-01T04:21:39.853508+00:00",
+  "marketDataAsOf": "2026-12-31",
   "currentPrice": 26.98,
   "analystTarget": {
     "ticker": "BF-B",
@@ -20,7 +20,7 @@
     "targetHorizonLabel": null,
     "provider": "unsupported",
     "sourceAsOf": null,
-    "collectedAt": "2026-12-31T16:00:27.997789+00:00",
+    "collectedAt": "2027-01-01T04:21:39.853508+00:00",
     "status": "unsupported",
     "warnings": [
       "Current project artifacts do not include analyst consensus target fields from a contracted market-data provider."
@@ -44,16 +44,16 @@
   },
   "conservativeScenario": {
     "methodology": "valuesignal_conservative_historical_scenario_v1",
-    "generatedAt": "2026-12-31T16:00:27.997789+00:00",
-    "marketDataAsOf": "2026-12-30",
+    "generatedAt": "2027-01-01T04:21:39.853508+00:00",
+    "marketDataAsOf": "2026-12-31",
     "currentPrice": 26.98,
     "horizon30Day": {
-      "returnEstimate": 0.004051,
-      "lowerReturn": -0.06667229,
-      "upperReturn": 0.06789546,
-      "estimatedPrice": 27.0893,
-      "lowerEstimatedPrice": 25.1812,
-      "upperEstimatedPrice": 28.8118,
+      "returnEstimate": -0.00410576,
+      "lowerReturn": -0.06536322,
+      "upperReturn": 0.08,
+      "estimatedPrice": 26.8692,
+      "lowerEstimatedPrice": 25.2165,
+      "upperEstimatedPrice": 29.1384,
       "sampleCount": 104,
       "status": "available",
       "usableObservationCount": 104,
@@ -61,12 +61,12 @@
       "unavailableReason": null
     },
     "horizon90Day": {
-      "returnEstimate": -0.00547069,
-      "lowerReturn": -0.10587329,
-      "upperReturn": 0.06512663,
-      "estimatedPrice": 26.8324,
-      "lowerEstimatedPrice": 24.1235,
-      "upperEstimatedPrice": 28.7371,
+      "returnEstimate": -0.00875428,
+      "lowerReturn": -0.10937946,
+      "upperReturn": 0.06982359,
+      "estimatedPrice": 26.7438,
+      "lowerEstimatedPrice": 24.0289,
+      "upperEstimatedPrice": 28.8638,
       "sampleCount": 96,
       "status": "available",
       "usableObservationCount": 96,
@@ -76,7 +76,8 @@
     "status": "available",
     "sampleStepSessions": 5,
     "warnings": [
-      "Scaled-fast scenario uses 5-session sampling because the current scaled price checkpoint contains shorter price history."
+      "Scaled-fast scenario uses 5-session sampling because the current scaled price checkpoint contains shorter price history.",
+      "30-day scenario: upper return clipped to +/-8%"
     ]
   },
   "displayProjectionSource": "conservative_historical_scenario",
